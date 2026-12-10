@@ -184,7 +184,7 @@ function cardHtml(w) {
       <div class="word-row"><h2 class="word">${esc(w.word)}</h2>
         <span class="word-audio"><button class="speak-button" data-speak="${esc(w.word)}" aria-label="${esc(label)}" title="${esc(label)}" type="button"><span aria-hidden="true">🔊</span></button><span class="speech-status" role="status" aria-live="polite"></span></span>
         <span class="ipa">${esc(w.ipa)}</span></div>
-      <div class="grammar">${esc(w.grammar.label[state.lang] || w.grammar.label.ja)}${w.grammar.plural ? ` · pl. ${esc(w.grammar.plural)}` : ""}${w.grammar.pattern ? ` · ${esc(w.grammar.pattern)}` : ""}</div>
+      <div class="grammar">${esc(w.grammar.label[state.lang] || w.grammar.label.ja)}${w.grammar.gender ? ` · ${w.grammar.gender === "masculine" ? "m. (el)" : "f. (la)"}` : ""}${w.grammar.plural ? ` · pl. ${esc(w.grammar.plural)}` : ""}${w.grammar.pattern ? ` · ${esc(w.grammar.pattern)}` : ""}</div>
       <div class="badges"><span class="badge level">${esc(w.level)}</span><span class="badge">${esc(String(w.frequency || "").replaceAll("_", " "))}</span>${usage.map((u) => `<span class="badge usage">${esc(u)}</span>`).join("")}</div>
     </div>
     <button class="bookmark ${state.bookmarks.has(w.id) ? "on" : ""}" data-bookmark="${esc(w.id)}" aria-label="ブックマーク" type="button">★</button></header>

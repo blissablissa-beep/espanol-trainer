@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = "espanol-trainer-v3";
+const CACHE = "espanol-trainer-v4";
 const ASSETS = [
   "./",
   "./index.html",
