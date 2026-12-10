@@ -7,7 +7,7 @@
 <title>Español Trainer</title>
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icon.svg">
-<link rel="stylesheet" href="./styles.css?v=1">
+<link rel="stylesheet" href="./styles.css?v=2">
 </head>
 <body>
 <header class="topbar">
@@ -30,6 +30,7 @@
     <nav class="tabs" aria-label="表示モード">
       <button class="tab active" data-mode="today" type="button"><b class="tab-label" id="todayLabel">Today</b><span class="tab-count" id="todayCount">0</span></button>
       <button class="tab" data-mode="dictionary" type="button"><b class="tab-label" id="dictionaryLabel">Dictionary</b><span class="tab-count" id="dictionaryCount">0</span></button>
+      <button class="tab" data-mode="review" type="button"><b class="tab-label" id="reviewLabel">Review</b><span class="tab-count" id="reviewCount">0</span></button>
       <button class="tab" data-mode="bookmarks" type="button">★<b class="tab-label" id="bookmarkLabel">ブックマーク</b><span class="tab-count" id="bookmarkCount">0</span></button>
     </nav>
     <div class="tools">
@@ -40,6 +41,8 @@
   <section id="filterPanel" class="filter-panel" aria-label="辞書フィルター" hidden>
     <div id="levelFilters" class="filter-row"></div>
     <div id="posFilters" class="filter-row"></div>
+    <div id="gradeFilters" class="filter-row"></div>
+    <div id="sortFilters" class="filter-row"></div>
   </section>
   <div id="status" class="status" aria-live="polite"></div>
   <section id="cards" class="cards" aria-label="語彙カード"></section>
@@ -47,6 +50,6 @@
 <template id="emptyTemplate">
   <div class="empty"><div>◇</div><h2>該当する単語がありません</h2><p>検索条件またはフィルターを変更してください。</p></div>
 </template>
-<script src="./app.js?v=1" defer></script>
+<script src="./app.js?v=2" defer></script>
 </body>
 </html>

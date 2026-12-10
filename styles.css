@@ -52,3 +52,8 @@ details{margin-top:10px}summary{cursor:pointer;font-weight:600}
 .mini-badge{background:var(--accent);color:#fff;border-radius:999px;padding:2px 9px}
 .back-link{border:0;background:transparent;color:var(--accent);cursor:pointer;font:inherit;padding:0}
 .empty{text-align:center;color:var(--muted);padding:50px 0}
+.grade-badge{border-radius:999px;padding:2px 9px;color:#26221c;background:var(--chip)}
+.grade-badge.grade-again{background:#f3c1c1}.grade-badge.grade-hard{background:#f6ddae}
+.grade-badge.grade-good{background:#cfe3c0}.grade-badge.grade-known{background:#bcd8ea}
+.grade.active{background:var(--gold);color:#26221c;border-color:var(--gold)}
+.index-meta{align-items:center;flex-wrap:wrap;justify-content:flex-end}

@@ -2,6 +2,8 @@
 const PEOPLE = ["yo", "tú", "él / ella / usted", "nosotros / nosotras", "vosotros / vosotras", "ellos / ellas / ustedes"];
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const POS_FILTERS = ["all", "verb", "noun", "adjective", "adverb", "other"];
+const GRADE_FILTERS = ["all", "unrated", "again", "hard", "good", "known"];
+const GRADE_ORDER = { again: 0, hard: 1, good: 2, known: 3 };
 const DATA_FILES = ["./data/words.json", "./data/words2.json", "./data/words3.json"];
 
 const I18N = {
@@ -17,8 +19,10 @@ const I18N = {
     minimal: "Minimal pair", synonyms: "類義語", equiv: "他言語の相当語",
     collocations: "コロケーション", examples: "例文", conjugation: "活用",
     rate: "このカードの理解度", known: "定着", again: "もう一度", hard: "難しい", good: "理解",
-    today: "Today", dictionary: "Dictionary", bookmarks: "ブックマーク", words: "語",
+    today: "Today", dictionary: "Dictionary", review: "Review", bookmarks: "ブックマーク", words: "語",
     back: "単語一覧へ戻る", allLevels: "全レベル", allTypes: "全品詞",
+    allGrades: "すべて", unrated: "未評価", sortAlpha: "ABC順", sortGrade: "理解度順",
+    noReview: "今日の復習はありません", noReviewSub: "理解度を付けた単語が、期限の日にここへ並びます。",
     typeLabels: { verb: "動詞", noun: "名詞", adjective: "形容詞", adverb: "副詞・副詞句", other: "その他" }
   },
   es: {
@@ -33,8 +37,10 @@ const I18N = {
     minimal: "Contraste mínimo", synonyms: "Sinónimos", equiv: "Equivalentes",
     collocations: "Colocaciones", examples: "Ejemplos", conjugation: "Conjugación",
     rate: "¿Cuánto conoces esta palabra?", known: "Aprendida", again: "Repetir", hard: "Difícil", good: "Entendida",
-    today: "Hoy", dictionary: "Diccionario", bookmarks: "Favoritos", words: "palabras",
+    today: "Hoy", dictionary: "Diccionario", review: "Repaso", bookmarks: "Favoritos", words: "palabras",
     back: "Volver a la lista", allLevels: "Todos los niveles", allTypes: "Todas las categorías",
+    allGrades: "Todas", unrated: "Sin valorar", sortAlpha: "Orden alfabético", sortGrade: "Por nivel de dominio",
+    noReview: "No hay repasos para hoy", noReviewSub: "Las palabras valoradas aparecerán aquí cuando llegue su fecha.",
     typeLabels: { verb: "Verbos", noun: "Sustantivos", adjective: "Adjetivos", adverb: "Adverbios y locuciones", other: "Otros" }
   }
 };
@@ -42,7 +48,7 @@ const I18N = {
 const state = {
   words: [], mode: "today",
   lang: localStorage.getItem("esn_lang") || "ja",
-  query: "", level: "all", pos: "all",
+  query: "", level: "all", pos: "all", grade: "all", sort: "alpha",
   todayOverride: null, currentWordId: null,
   bookmarks: new Set(JSON.parse(localStorage.getItem("esn_bookmarks") || "[]")),
   progress: JSON.parse(localStorage.getItem("esn_progress") || "{}")
@@ -101,16 +107,34 @@ function searchable(w) {
     ...(w.examples || []).flatMap((e) => [e.es, e.ja])].join(" ").toLocaleLowerCase();
 }
 
+const gradeOf = (w) => state.progress[w.id]?.grade || null;
+
+function reviewWords(now = Date.now()) {
+  return state.words
+    .filter((w) => {
+      const p = state.progress[w.id];
+      return p && typeof p.due === "number" && p.due <= now;
+    })
+    .sort((a, b) => state.progress[a.id].due - state.progress[b.id].due);
+}
+
 function indexWords() {
   let ws = state.mode === "bookmarks" ? state.words.filter((w) => state.bookmarks.has(w.id)) : [...state.words];
   if (state.level !== "all") ws = ws.filter((w) => w.level === state.level);
   if (state.pos !== "all") ws = ws.filter((w) => normalizePos(w) === state.pos);
+  if (state.grade === "unrated") ws = ws.filter((w) => !gradeOf(w));
+  else if (state.grade !== "all") ws = ws.filter((w) => gradeOf(w) === state.grade);
   const q = state.query.toLocaleLowerCase();
   if (q) ws = ws.filter((w) => searchable(w).includes(q));
   return ws.sort((a, b) => {
     if (q) {
       const rank = (w) => w.word.toLocaleLowerCase() === q ? 0 : w.word.toLocaleLowerCase().startsWith(q) ? 1 : 2;
       if (rank(a) !== rank(b)) return rank(a) - rank(b);
+    }
+    if (state.sort === "grade") {
+      const ga = GRADE_ORDER[gradeOf(a)] ?? 4;
+      const gb = GRADE_ORDER[gradeOf(b)] ?? 4;
+      if (ga !== gb) return ga - gb;
     }
     return a.word.localeCompare(b.word, "es", { sensitivity: "base" });
   });
@@ -172,7 +196,7 @@ function cardHtml(w) {
       ${section(text.collocations, chipList(w.collocations))}
       ${section(text.examples, examples)}
       ${verbSection}
-      <div class="grade-box"><span>${text.rate}</span><div class="grades">${["again","hard","good","known"].map((g) => `<button class="grade" data-grade="${g}" data-id="${esc(w.id)}" type="button">${text[g]}</button>`).join("")}</div></div>
+      <div class="grade-box"><span>${text.rate}</span><div class="grades">${["again","hard","good","known"].map((g) => `<button class="grade ${gradeOf(w) === g ? "active" : ""}" data-grade="${g}" data-id="${esc(w.id)}" type="button">${text[g]}</button>`).join("")}</div></div>
     </div></article>`;
 }
 
@@ -182,7 +206,7 @@ function indexHtml(ws) {
   return `<div class="word-index" role="list">${ws.map((w) => `
     <a class="word-link" href="#word=${encodeURIComponent(w.id)}" role="listitem">
       <span class="index-word">${esc(w.word)}</span><span class="index-ipa">${esc(w.ipa)}</span>
-      <span class="index-meta"><span class="mini-badge">${esc(w.level)}</span><span>${esc(text.typeLabels[normalizePos(w)])}</span></span>
+      <span class="index-meta">${gradeOf(w) ? `<span class="grade-badge grade-${gradeOf(w)}">${esc(text[gradeOf(w)])}</span>` : ""}<span class="mini-badge">${esc(w.level)}</span><span>${esc(text.typeLabels[normalizePos(w)])}</span></span>
       <span class="index-arrow" aria-hidden="true">›</span></a>`).join("")}</div>`;
 }
 
@@ -192,6 +216,10 @@ function renderFilters() {
     `<button class="filter-chip ${state.level === l ? "active" : ""}" data-level="${l}" type="button">${l === "all" ? text.allLevels : l}</button>`).join("");
   $("#posFilters").innerHTML = POS_FILTERS.map((p) =>
     `<button class="filter-chip ${state.pos === p ? "active" : ""}" data-pos="${p}" type="button">${p === "all" ? text.allTypes : text.typeLabels[p]}</button>`).join("");
+  $("#gradeFilters").innerHTML = GRADE_FILTERS.map((g) =>
+    `<button class="filter-chip ${state.grade === g ? "active" : ""}" data-grade-filter="${g}" type="button">${g === "all" ? text.allGrades : text[g]}</button>`).join("");
+  $("#sortFilters").innerHTML = [["alpha", text.sortAlpha], ["grade", text.sortGrade]].map(([s, label]) =>
+    `<button class="filter-chip ${state.sort === s ? "active" : ""}" data-sort="${s}" type="button">${label}</button>`).join("");
 }
 
 const routedId = () => location.hash.startsWith("#word=") ? decodeURIComponent(location.hash.slice(6)) : null;
@@ -210,9 +238,11 @@ function render() {
   $("#langBtn").textContent = state.lang.toUpperCase();
   $("#todayLabel").textContent = text.today;
   $("#dictionaryLabel").textContent = text.dictionary;
+  $("#reviewLabel").textContent = text.review;
   $("#bookmarkLabel").textContent = text.bookmarks;
   $("#todayCount").textContent = Math.min(5, state.words.length);
   $("#dictionaryCount").textContent = state.words.length;
+  $("#reviewCount").textContent = reviewWords().length;
   $("#bookmarkCount").textContent = state.bookmarks.size;
   document.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b.dataset.mode === state.mode));
 
@@ -223,9 +253,15 @@ function render() {
     return;
   }
   const showIndex = state.mode !== "today" || Boolean(state.query);
-  $("#filterPanel").hidden = !showIndex;
+  $("#filterPanel").hidden = !showIndex || state.mode === "review";
   $("#shuffleBtn").hidden = state.mode !== "today" || Boolean(state.query);
-  if (showIndex) {
+  if (state.mode === "review") {
+    const q = state.query.toLocaleLowerCase();
+    const ws = reviewWords().filter((w) => !q || searchable(w).includes(q));
+    $("#status").textContent = `${ws.length} ${text.words}`;
+    $("#cards").innerHTML = ws.length ? indexHtml(ws)
+      : `<div class="empty"><div>◇</div><h2>${text.noReview}</h2><p>${text.noReviewSub}</p></div>`;
+  } else if (showIndex) {
     renderFilters();
     const ws = indexWords();
     $("#status").textContent = `${ws.length} ${text.words}`;
@@ -291,6 +327,10 @@ document.addEventListener("click", (event) => {
   if (lvl) { state.level = lvl.dataset.level; render(); return; }
   const pos = event.target.closest("[data-pos]");
   if (pos) { state.pos = pos.dataset.pos; render(); return; }
+  const gradeFilter = event.target.closest("[data-grade-filter]");
+  if (gradeFilter) { state.grade = gradeFilter.dataset.gradeFilter; render(); return; }
+  const sort = event.target.closest("[data-sort]");
+  if (sort) { state.sort = sort.dataset.sort; render(); return; }
   if (event.target.closest("#backToIndex")) { clearRoute(); render(); }
 });
 
