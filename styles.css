@@ -57,3 +57,15 @@ details{margin-top:10px}summary{cursor:pointer;font-weight:600}
 .grade-badge.grade-good{background:#cfe3c0}.grade-badge.grade-known{background:#bcd8ea}
 .grade.active{background:var(--gold);color:#26221c;border-color:var(--gold)}
 .index-meta{align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.appendix-link{text-decoration:none;display:inline-block}
+.toc{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 22px;margin:10px 0 18px}
+.toc ol{margin:0;padding-left:22px;display:grid;gap:6px}
+.toc a{color:var(--ink);text-decoration:none}
+.toc a:hover{color:var(--accent)}
+.apx{margin-bottom:18px;scroll-margin-top:80px}
+.apx h2{margin:0 0 12px;font-size:22px;color:var(--accent)}
+.apx ul{margin:8px 0;padding-left:20px;display:grid;gap:6px;line-height:1.65}
+.apx p{line-height:1.65}
+.apx .conj-table{display:block;overflow-x:auto;max-width:100%}
+.it-note{background:var(--chip);border-radius:12px;padding:12px 16px;margin:14px 0 0;line-height:1.65}
+.apx-back{text-align:center;margin:26px 0 0}
