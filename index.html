@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#aa151b">
+<title>Español Trainer</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon.svg">
+<link rel="stylesheet" href="./styles.css?v=1">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="flag" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span><b>Español</b> Trainer</span>
+  </div>
+  <div class="header-actions">
+    <button id="langBtn" class="pill" type="button" aria-label="表示言語を切り替える">JA</button>
+    <button id="themeBtn" class="icon-btn" type="button" aria-label="配色を切り替える">◐</button>
+  </div>
+</header>
+<main class="shell">
+  <section class="intro">
+    <p class="eyebrow">TU VOCABULARIO, PASO A PASO</p>
+    <h1>言葉の輪郭まで、<br><em>一枚で。</em></h1>
+    <p id="introText">意味だけでなく、語感・語源・結びつき・活用まで。使えるスペイン語を静かに積み上げます。</p>
+  </section>
+  <section class="controls" aria-label="カード操作">
+    <nav class="tabs" aria-label="表示モード">
+      <button class="tab active" data-mode="today" type="button"><b class="tab-label" id="todayLabel">Today</b><span class="tab-count" id="todayCount">0</span></button>
+      <button class="tab" data-mode="dictionary" type="button"><b class="tab-label" id="dictionaryLabel">Dictionary</b><span class="tab-count" id="dictionaryCount">0</span></button>
+      <button class="tab" data-mode="bookmarks" type="button">★<b class="tab-label" id="bookmarkLabel">ブックマーク</b><span class="tab-count" id="bookmarkCount">0</span></button>
+    </nav>
+    <div class="tools">
+      <label class="search"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="単語・意味・例文を検索" autocomplete="off"></label>
+      <button id="shuffleBtn" class="tool-btn" type="button">↝<span>Shuffle</span></button>
+    </div>
+  </section>
+  <section id="filterPanel" class="filter-panel" aria-label="辞書フィルター" hidden>
+    <div id="levelFilters" class="filter-row"></div>
+    <div id="posFilters" class="filter-row"></div>
+  </section>
+  <div id="status" class="status" aria-live="polite"></div>
+  <section id="cards" class="cards" aria-label="語彙カード"></section>
+</main>
+<template id="emptyTemplate">
+  <div class="empty"><div>◇</div><h2>該当する単語がありません</h2><p>検索条件またはフィルターを変更してください。</p></div>
+</template>
+<script src="./app.js?v=1" defer></script>
+</body>
+</html>

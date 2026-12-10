@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#f7f2e9"/>
+  <rect x="56" y="96" width="400" height="80" fill="#aa151b"/>
+  <rect x="56" y="176" width="400" height="160" fill="#f1bf00"/>
+  <rect x="56" y="336" width="400" height="80" fill="#aa151b"/>
+  <text x="256" y="300" font-family="Georgia, serif" font-size="150" font-weight="bold" fill="#aa151b" text-anchor="middle">Ñ</text>
+</svg>

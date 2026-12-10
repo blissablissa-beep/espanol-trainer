@@ -1,0 +1,4877 @@
+[
+  {
+    "id": "ser",
+    "sid": "2026-00001",
+    "word": "ser",
+    "ipa": "/seɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "sido",
+      "gerundPresent": "siendo",
+      "pattern": "ser + sustantivo/adjetivo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜である（本質・性質・身分・出身・時刻）"
+      ],
+      "es": [
+        "Expresa identidad, origen, cualidades esenciales, profesión y la hora."
+      ]
+    },
+    "nuance": {
+      "ja": "恒常的な性質や素性を述べるときの「である」。estarと対で覚えるのが検定の要。",
+      "es": "Se usa para la identidad y las cualidades permanentes, en contraste con estar."
+    },
+    "etymology": {
+      "ja": "ラテン語 esse（存在する）と sedere（座る）の混交に由来する。",
+      "es": "Procede de la fusión del latín esse y sedere."
+    },
+    "minimal": [
+      {
+        "word": "ser",
+        "ja": "本質・恒常的な性質",
+        "es": "本質・恒常的な性質"
+      },
+      {
+        "word": "estar",
+        "ja": "状態・場所・一時的な様子",
+        "es": "状態・場所・一時的な様子"
+      }
+    ],
+    "synonyms": [
+      "resultar",
+      "constituir"
+    ],
+    "equivalents": {
+      "en": [
+        "to be"
+      ],
+      "de": [
+        "sein"
+      ],
+      "fr": [
+        "être"
+      ],
+      "pt": [
+        "ser"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ser de Madrid",
+        "ja": "マドリード出身である"
+      },
+      {
+        "es": "ser capaz de",
+        "ja": "〜できる"
+      },
+      {
+        "es": "es decir",
+        "ja": "つまり"
+      },
+      {
+        "es": "ser las tres",
+        "ja": "3時である"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Soy estudiante de español.",
+        "ja": "私はスペイン語の学生です。"
+      },
+      {
+        "es": "Ella es muy amable.",
+        "ja": "彼女はとても親切だ。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "soy",
+          "eres",
+          "es",
+          "somos",
+          "sois",
+          "son"
+        ],
+        "Pretérito indefinido": [
+          "fui",
+          "fuiste",
+          "fue",
+          "fuimos",
+          "fuisteis",
+          "fueron"
+        ],
+        "Futuro simple": [
+          "seré",
+          "serás",
+          "será",
+          "seremos",
+          "seréis",
+          "serán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "sea",
+          "seas",
+          "sea",
+          "seamos",
+          "seáis",
+          "sean"
+        ]
+      }
+    }
+  },
+  {
+    "id": "estar",
+    "sid": "2026-00002",
+    "word": "estar",
+    "ipa": "/esˈtaɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "estado",
+      "gerundPresent": "estando",
+      "pattern": "estar + adjetivo / en + lugar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜である（状態・場所）、〜している"
+      ],
+      "es": [
+        "Expresa estado, ubicación y acciones en curso con el gerundio."
+      ]
+    },
+    "nuance": {
+      "ja": "一時的な状態・場所・進行を表す。serとの使い分けが最重要ポイント。",
+      "es": "Indica estado o ubicación temporales, frente a la esencia de ser."
+    },
+    "etymology": {
+      "ja": "ラテン語 stare（立っている）に由来する。",
+      "es": "Del latín stare, «estar de pie»."
+    },
+    "minimal": [
+      {
+        "word": "estar",
+        "ja": "状態・場所",
+        "es": "状態・場所"
+      },
+      {
+        "word": "ser",
+        "ja": "本質・性質",
+        "es": "本質・性質"
+      },
+      {
+        "word": "haber",
+        "ja": "存在（hay）",
+        "es": "存在（hay）"
+      }
+    ],
+    "synonyms": [
+      "encontrarse",
+      "hallarse"
+    ],
+    "equivalents": {
+      "en": [
+        "to be (state/location)"
+      ],
+      "de": [
+        "sich befinden"
+      ],
+      "fr": [
+        "être (état)"
+      ],
+      "pt": [
+        "estar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar cansado",
+        "ja": "疲れている"
+      },
+      {
+        "es": "estar en casa",
+        "ja": "家にいる"
+      },
+      {
+        "es": "estar de acuerdo",
+        "ja": "賛成である"
+      },
+      {
+        "es": "estar a punto de",
+        "ja": "まさに〜しようとしている"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hoy estoy muy cansado.",
+        "ja": "今日はとても疲れている。"
+      },
+      {
+        "es": "El libro está en la mesa.",
+        "ja": "本は机の上にある。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "estoy",
+          "estás",
+          "está",
+          "estamos",
+          "estáis",
+          "están"
+        ],
+        "Pretérito indefinido": [
+          "estuve",
+          "estuviste",
+          "estuvo",
+          "estuvimos",
+          "estuvisteis",
+          "estuvieron"
+        ],
+        "Futuro simple": [
+          "estaré",
+          "estarás",
+          "estará",
+          "estaremos",
+          "estaréis",
+          "estarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "esté",
+          "estés",
+          "esté",
+          "estemos",
+          "estéis",
+          "estén"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tener",
+    "sid": "2026-00003",
+    "word": "tener",
+    "ipa": "/teˈneɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "tenido",
+      "gerundPresent": "teniendo",
+      "pattern": "tener + sustantivo / tener que + infinitivo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "持っている、（年齢・感情などを）〜である、〜しなければならない（tener que）"
+      ],
+      "es": [
+        "Poseer algo; también edad, sensaciones y obligación con tener que."
+      ]
+    },
+    "nuance": {
+      "ja": "所有だけでなく年齢・空腹・寒さなど身体感覚にも使う。tener queで義務。",
+      "es": "Además de posesión, expresa edad y sensaciones: tener hambre, frío, años."
+    },
+    "etymology": {
+      "ja": "ラテン語 tenere（つかむ、保つ）に由来する。",
+      "es": "Del latín tenere, «sostener, guardar»."
+    },
+    "minimal": [
+      {
+        "word": "tener",
+        "ja": "持っている・感覚",
+        "es": "持っている・感覚"
+      },
+      {
+        "word": "haber",
+        "ja": "完了の助動詞・存在",
+        "es": "完了の助動詞・存在"
+      },
+      {
+        "word": "deber",
+        "ja": "〜すべきである",
+        "es": "〜すべきである"
+      }
+    ],
+    "synonyms": [
+      "poseer",
+      "contar con"
+    ],
+    "equivalents": {
+      "en": [
+        "to have"
+      ],
+      "de": [
+        "haben"
+      ],
+      "fr": [
+        "avoir"
+      ],
+      "pt": [
+        "ter"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tener hambre",
+        "ja": "お腹がすいている"
+      },
+      {
+        "es": "tener prisa",
+        "ja": "急いでいる"
+      },
+      {
+        "es": "tener que estudiar",
+        "ja": "勉強しなければならない"
+      },
+      {
+        "es": "tener ganas de",
+        "ja": "〜したい"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo dos hermanos.",
+        "ja": "私には兄弟が2人いる。"
+      },
+      {
+        "es": "Mañana tengo que madrugar.",
+        "ja": "明日は早起きしなければならない。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "tengo",
+          "tienes",
+          "tiene",
+          "tenemos",
+          "tenéis",
+          "tienen"
+        ],
+        "Pretérito indefinido": [
+          "tuve",
+          "tuviste",
+          "tuvo",
+          "tuvimos",
+          "tuvisteis",
+          "tuvieron"
+        ],
+        "Futuro simple": [
+          "tendré",
+          "tendrás",
+          "tendrá",
+          "tendremos",
+          "tendréis",
+          "tendrán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "tenga",
+          "tengas",
+          "tenga",
+          "tengamos",
+          "tengáis",
+          "tengan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "haber",
+    "sid": "2026-00004",
+    "word": "haber",
+    "ipa": "/aˈβeɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "habido",
+      "gerundPresent": "habiendo",
+      "pattern": "haber + participio / hay + sustantivo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "（完了形の助動詞）〜した、（hayで）〜がある・いる"
+      ],
+      "es": [
+        "Auxiliar de los tiempos compuestos; hay expresa existencia."
+      ]
+    },
+    "nuance": {
+      "ja": "現在形hayは存在、活用形は完了形の助動詞。hay queで「〜しなければならない」。",
+      "es": "Hay expresa existencia; las demás formas son el auxiliar del perfecto."
+    },
+    "etymology": {
+      "ja": "ラテン語 habere（持つ）に由来する。",
+      "es": "Del latín habere, «tener»."
+    },
+    "minimal": [
+      {
+        "word": "haber",
+        "ja": "助動詞・存在（hay）",
+        "es": "助動詞・存在（hay）"
+      },
+      {
+        "word": "tener",
+        "ja": "所有・感覚",
+        "es": "所有・感覚"
+      },
+      {
+        "word": "estar",
+        "ja": "特定のものの場所",
+        "es": "特定のものの場所"
+      }
+    ],
+    "synonyms": [
+      "existir"
+    ],
+    "equivalents": {
+      "en": [
+        "to have (auxiliary)",
+        "there is/are"
+      ],
+      "de": [
+        "haben (Hilfsverb)",
+        "es gibt"
+      ],
+      "fr": [
+        "avoir",
+        "il y a"
+      ],
+      "pt": [
+        "haver"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hay que",
+        "ja": "〜しなければならない"
+      },
+      {
+        "es": "no hay de qué",
+        "ja": "どういたしまして"
+      },
+      {
+        "es": "he terminado",
+        "ja": "終えたところだ"
+      },
+      {
+        "es": "había una vez",
+        "ja": "昔々〜があった"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay mucha gente en la plaza.",
+        "ja": "広場にはたくさんの人がいる。"
+      },
+      {
+        "es": "Ya he leído ese libro.",
+        "ja": "その本はもう読んだ。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "he",
+          "has",
+          "ha",
+          "hemos",
+          "habéis",
+          "han"
+        ],
+        "Pretérito indefinido": [
+          "hube",
+          "hubiste",
+          "hubo",
+          "hubimos",
+          "hubisteis",
+          "hubieron"
+        ],
+        "Futuro simple": [
+          "habré",
+          "habrás",
+          "habrá",
+          "habremos",
+          "habréis",
+          "habrán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "haya",
+          "hayas",
+          "haya",
+          "hayamos",
+          "hayáis",
+          "hayan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ir",
+    "sid": "2026-00005",
+    "word": "ir",
+    "ipa": "/iɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "ido",
+      "gerundPresent": "yendo",
+      "pattern": "ir a + lugar / ir a + infinitivo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "行く、（ir a + 不定詞で）〜するつもりだ"
+      ],
+      "es": [
+        "Moverse hacia un lugar; ir a + infinitivo expresa futuro próximo."
+      ]
+    },
+    "nuance": {
+      "ja": "過去形がserと同形（fui）なのが要注意。ir a+不定詞は近未来。",
+      "es": "Su pretérito coincide con el de ser: fui, fue. Ir a + infinitivo es futuro próximo."
+    },
+    "etymology": {
+      "ja": "ラテン語 ire（行く）に由来し、活用は複数の語根の混交。",
+      "es": "Del latín ire, con formas de varias raíces."
+    },
+    "minimal": [
+      {
+        "word": "ir",
+        "ja": "行く（話し手から離れる）",
+        "es": "行く（話し手から離れる）"
+      },
+      {
+        "word": "venir",
+        "ja": "来る（話し手へ近づく）",
+        "es": "来る（話し手へ近づく）"
+      },
+      {
+        "word": "irse",
+        "ja": "立ち去る",
+        "es": "立ち去る"
+      }
+    ],
+    "synonyms": [
+      "dirigirse",
+      "marcharse"
+    ],
+    "equivalents": {
+      "en": [
+        "to go"
+      ],
+      "de": [
+        "gehen",
+        "fahren"
+      ],
+      "fr": [
+        "aller"
+      ],
+      "pt": [
+        "ir"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ir a pie",
+        "ja": "歩いて行く"
+      },
+      {
+        "es": "ir de compras",
+        "ja": "買い物に行く"
+      },
+      {
+        "es": "vamos a ver",
+        "ja": "さて、ええと"
+      },
+      {
+        "es": "ir bien",
+        "ja": "うまくいっている"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mañana voy a viajar a Sevilla.",
+        "ja": "明日セビーリャへ旅行するつもりだ。"
+      },
+      {
+        "es": "¿Cómo te va?",
+        "ja": "調子はどう？"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "voy",
+          "vas",
+          "va",
+          "vamos",
+          "vais",
+          "van"
+        ],
+        "Pretérito indefinido": [
+          "fui",
+          "fuiste",
+          "fue",
+          "fuimos",
+          "fuisteis",
+          "fueron"
+        ],
+        "Futuro simple": [
+          "iré",
+          "irás",
+          "irá",
+          "iremos",
+          "iréis",
+          "irán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "vaya",
+          "vayas",
+          "vaya",
+          "vayamos",
+          "vayáis",
+          "vayan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "poder",
+    "sid": "2026-00006",
+    "word": "poder",
+    "ipa": "/poˈðeɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "podido",
+      "gerundPresent": "pudiendo",
+      "pattern": "poder + infinitivo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜できる、〜してもよい、〜かもしれない"
+      ],
+      "es": [
+        "Capacidad, permiso o posibilidad."
+      ]
+    },
+    "nuance": {
+      "ja": "能力・許可・可能性。過去形pudeは「（実際に）できた」、podíaは「できたはず／能力があった」。",
+      "es": "Capacidad o permiso; pude implica que se logró, podía solo la capacidad."
+    },
+    "etymology": {
+      "ja": "俗ラテン語 potere（力がある）に由来する。",
+      "es": "Del latín vulgar potere, «ser capaz»."
+    },
+    "minimal": [
+      {
+        "word": "poder",
+        "ja": "できる・してもよい",
+        "es": "できる・してもよい"
+      },
+      {
+        "word": "saber",
+        "ja": "知っている・（習得して）できる",
+        "es": "知っている・（習得して）できる"
+      },
+      {
+        "word": "lograr",
+        "ja": "成し遂げる",
+        "es": "成し遂げる"
+      }
+    ],
+    "synonyms": [
+      "ser capaz de",
+      "conseguir"
+    ],
+    "equivalents": {
+      "en": [
+        "can",
+        "to be able to"
+      ],
+      "de": [
+        "können"
+      ],
+      "fr": [
+        "pouvoir"
+      ],
+      "pt": [
+        "poder"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "no poder más",
+        "ja": "もう限界だ"
+      },
+      {
+        "es": "puede ser",
+        "ja": "かもしれない"
+      },
+      {
+        "es": "¿puedo pasar?",
+        "ja": "通ってもいいですか"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Puedes ayudarme mañana?",
+        "ja": "明日手伝ってくれる？"
+      },
+      {
+        "es": "No pude dormir anoche.",
+        "ja": "昨夜は眠れなかった。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "puedo",
+          "puedes",
+          "puede",
+          "podemos",
+          "podéis",
+          "pueden"
+        ],
+        "Pretérito indefinido": [
+          "pude",
+          "pudiste",
+          "pudo",
+          "pudimos",
+          "pudisteis",
+          "pudieron"
+        ],
+        "Futuro simple": [
+          "podré",
+          "podrás",
+          "podrá",
+          "podremos",
+          "podréis",
+          "podrán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "pueda",
+          "puedas",
+          "pueda",
+          "podamos",
+          "podáis",
+          "puedan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "querer",
+    "sid": "2026-00007",
+    "word": "querer",
+    "ipa": "/keˈɾeɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "querido",
+      "gerundPresent": "queriendo",
+      "pattern": "querer + sustantivo/infinitivo / querer a + persona"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "欲しい、〜したい、（人を）愛する・好く"
+      ],
+      "es": [
+        "Desear algo o a alguien; querer a una persona es amarla."
+      ]
+    },
+    "nuance": {
+      "ja": "物にはquerer、人にはquerer a。過去形quiseは「しようとした」、no quiseは「拒んだ」。",
+      "es": "Querer a una persona es amarla; no quise significa que se negó."
+    },
+    "etymology": {
+      "ja": "ラテン語 quaerere（求める）に由来する。",
+      "es": "Del latín quaerere, «buscar, pedir»."
+    },
+    "minimal": [
+      {
+        "word": "querer",
+        "ja": "欲しい・愛する",
+        "es": "欲しい・愛する"
+      },
+      {
+        "word": "desear",
+        "ja": "望む（やや改まった）",
+        "es": "望む（やや改まった）"
+      },
+      {
+        "word": "gustar",
+        "ja": "好みである（主語が物）",
+        "es": "好みである（主語が物）"
+      }
+    ],
+    "synonyms": [
+      "desear",
+      "amar"
+    ],
+    "equivalents": {
+      "en": [
+        "to want",
+        "to love"
+      ],
+      "de": [
+        "wollen",
+        "lieben"
+      ],
+      "fr": [
+        "vouloir",
+        "aimer"
+      ],
+      "pt": [
+        "querer"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "querer decir",
+        "ja": "意味する"
+      },
+      {
+        "es": "sin querer",
+        "ja": "うっかり"
+      },
+      {
+        "es": "como quieras",
+        "ja": "好きなように"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quiero aprender español.",
+        "ja": "スペイン語を学びたい。"
+      },
+      {
+        "es": "Te quiero mucho.",
+        "ja": "君のことが大好きだ。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "quiero",
+          "quieres",
+          "quiere",
+          "queremos",
+          "queréis",
+          "quieren"
+        ],
+        "Pretérito indefinido": [
+          "quise",
+          "quisiste",
+          "quiso",
+          "quisimos",
+          "quisisteis",
+          "quisieron"
+        ],
+        "Futuro simple": [
+          "querré",
+          "querrás",
+          "querrá",
+          "querremos",
+          "querréis",
+          "querrán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "quiera",
+          "quieras",
+          "quiera",
+          "queramos",
+          "queráis",
+          "quieran"
+        ]
+      }
+    }
+  },
+  {
+    "id": "saber",
+    "sid": "2026-00008",
+    "word": "saber",
+    "ipa": "/saˈβeɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "sabido",
+      "gerundPresent": "sabiendo",
+      "pattern": "saber + sustantivo / saber + infinitivo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "知っている、（習得して）〜できる、味がする（saber a）"
+      ],
+      "es": [
+        "Conocer un dato o saber hacer algo; saber a es tener sabor."
+      ]
+    },
+    "nuance": {
+      "ja": "事実の知識はsaber、面識・土地の熟知はconocer。saber+不定詞は技能。",
+      "es": "Saber es conocimiento de datos o habilidades; conocer, familiaridad."
+    },
+    "etymology": {
+      "ja": "ラテン語 sapere（味わう、賢い）に由来する。",
+      "es": "Del latín sapere, «tener sabor, ser sabio»."
+    },
+    "minimal": [
+      {
+        "word": "saber",
+        "ja": "事実を知る・技能",
+        "es": "事実を知る・技能"
+      },
+      {
+        "word": "conocer",
+        "ja": "人・場所を知っている",
+        "es": "人・場所を知っている"
+      },
+      {
+        "word": "poder",
+        "ja": "状況的にできる",
+        "es": "状況的にできる"
+      }
+    ],
+    "synonyms": [
+      "conocer",
+      "enterarse de"
+    ],
+    "equivalents": {
+      "en": [
+        "to know (facts)",
+        "to know how to"
+      ],
+      "de": [
+        "wissen",
+        "können"
+      ],
+      "fr": [
+        "savoir"
+      ],
+      "pt": [
+        "saber"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "saber nadar",
+        "ja": "泳げる"
+      },
+      {
+        "es": "que yo sepa",
+        "ja": "私の知る限り"
+      },
+      {
+        "es": "saber a ajo",
+        "ja": "にんにくの味がする"
+      }
+    ],
+    "examples": [
+      {
+        "es": "No sé dónde está la estación.",
+        "ja": "駅がどこか知らない。"
+      },
+      {
+        "es": "Ella sabe tocar el piano.",
+        "ja": "彼女はピアノが弾ける。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "sé",
+          "sabes",
+          "sabe",
+          "sabemos",
+          "sabéis",
+          "saben"
+        ],
+        "Pretérito indefinido": [
+          "supe",
+          "supiste",
+          "supo",
+          "supimos",
+          "supisteis",
+          "supieron"
+        ],
+        "Futuro simple": [
+          "sabré",
+          "sabrás",
+          "sabrá",
+          "sabremos",
+          "sabréis",
+          "sabrán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "sepa",
+          "sepas",
+          "sepa",
+          "sepamos",
+          "sepáis",
+          "sepan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "conocer",
+    "sid": "2026-00009",
+    "word": "conocer",
+    "ipa": "/konoˈθeɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "conocido",
+      "gerundPresent": "conociendo",
+      "pattern": "conocer a + persona / conocer + lugar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "（人・場所を）知っている、知り合う"
+      ],
+      "es": [
+        "Estar familiarizado con personas o lugares; en pretérito, conocer a alguien por primera vez."
+      ]
+    },
+    "nuance": {
+      "ja": "過去形conocíは「初めて会った」。人に使うときは前置詞aが必須。",
+      "es": "En pretérito, conocí significa que se conoció a alguien por primera vez."
+    },
+    "etymology": {
+      "ja": "ラテン語 cognoscere（知る）に由来する。",
+      "es": "Del latín cognoscere, «conocer»."
+    },
+    "minimal": [
+      {
+        "word": "conocer",
+        "ja": "面識・熟知",
+        "es": "面識・熟知"
+      },
+      {
+        "word": "saber",
+        "ja": "事実・技能の知識",
+        "es": "事実・技能の知識"
+      },
+      {
+        "word": "reconocer",
+        "ja": "認める・見分ける",
+        "es": "認める・見分ける"
+      }
+    ],
+    "synonyms": [
+      "estar familiarizado con"
+    ],
+    "equivalents": {
+      "en": [
+        "to know (people/places)",
+        "to meet"
+      ],
+      "de": [
+        "kennen",
+        "kennenlernen"
+      ],
+      "fr": [
+        "connaître"
+      ],
+      "pt": [
+        "conhecer"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "conocer de vista",
+        "ja": "顔見知りである"
+      },
+      {
+        "es": "encantado de conocerle",
+        "ja": "お会いできて嬉しいです"
+      },
+      {
+        "es": "conocer bien la ciudad",
+        "ja": "街をよく知っている"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Conozco a María desde hace años.",
+        "ja": "マリアとは長年の知り合いだ。"
+      },
+      {
+        "es": "Ayer conocí a tu hermano.",
+        "ja": "昨日、君の弟に初めて会った。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "conozco",
+          "conoces",
+          "conoce",
+          "conocemos",
+          "conocéis",
+          "conocen"
+        ],
+        "Pretérito indefinido": [
+          "conocí",
+          "conociste",
+          "conoció",
+          "conocimos",
+          "conocisteis",
+          "conocieron"
+        ],
+        "Futuro simple": [
+          "conoceré",
+          "conocerás",
+          "conocerá",
+          "conoceremos",
+          "conoceréis",
+          "conocerán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "conozca",
+          "conozcas",
+          "conozca",
+          "conozcamos",
+          "conozcáis",
+          "conozcan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "salir",
+    "sid": "2026-00010",
+    "word": "salir",
+    "ipa": "/saˈliɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "salido",
+      "gerundPresent": "saliendo",
+      "pattern": "salir de + lugar / salir a + infinitivo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "出る、出かける、（結果が）〜になる、付き合う（salir con）"
+      ],
+      "es": [
+        "Salir de un lugar; también resultar y salir con alguien."
+      ]
+    },
+    "nuance": {
+      "ja": "salir bien/malで結果、salir conで交際。未来形はsaldréと不規則。",
+      "es": "Salir bien o mal expresa el resultado; salir con, tener una relación."
+    },
+    "etymology": {
+      "ja": "ラテン語 salire（跳ぶ）に由来する。",
+      "es": "Del latín salire, «saltar»."
+    },
+    "minimal": [
+      {
+        "word": "salir",
+        "ja": "出る・結果になる",
+        "es": "出る・結果になる"
+      },
+      {
+        "word": "irse",
+        "ja": "立ち去る",
+        "es": "立ち去る"
+      },
+      {
+        "word": "entrar",
+        "ja": "入る",
+        "es": "入る"
+      }
+    ],
+    "synonyms": [
+      "marcharse",
+      "resultar"
+    ],
+    "equivalents": {
+      "en": [
+        "to go out",
+        "to leave"
+      ],
+      "de": [
+        "hinausgehen",
+        "ausgehen"
+      ],
+      "fr": [
+        "sortir"
+      ],
+      "pt": [
+        "sair"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "salir bien",
+        "ja": "うまくいく"
+      },
+      {
+        "es": "salir de casa",
+        "ja": "家を出る"
+      },
+      {
+        "es": "salir en la foto",
+        "ja": "写真に写る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Salimos a las ocho de la mañana.",
+        "ja": "朝8時に出発する。"
+      },
+      {
+        "es": "El examen salió muy bien.",
+        "ja": "試験はとてもうまくいった。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "salgo",
+          "sales",
+          "sale",
+          "salimos",
+          "salís",
+          "salen"
+        ],
+        "Pretérito indefinido": [
+          "salí",
+          "saliste",
+          "salió",
+          "salimos",
+          "salisteis",
+          "salieron"
+        ],
+        "Futuro simple": [
+          "saldré",
+          "saldrás",
+          "saldrá",
+          "saldremos",
+          "saldréis",
+          "saldrán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "salga",
+          "salgas",
+          "salga",
+          "salgamos",
+          "salgáis",
+          "salgan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "poner",
+    "sid": "2026-00011",
+    "word": "poner",
+    "ipa": "/poˈneɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "puesto",
+      "gerundPresent": "poniendo",
+      "pattern": "poner + sustantivo / ponerse + adjetivo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "置く、付ける、（ponerseで）〜になる・身につける"
+      ],
+      "es": [
+        "Colocar algo; ponerse es volverse o ponerse ropa."
+      ]
+    },
+    "nuance": {
+      "ja": "ponerse+形容詞は状態変化（ponerse rojo＝赤くなる）。過去分詞はpuesto。",
+      "es": "Ponerse + adjetivo indica cambio de estado; el participio es puesto."
+    },
+    "etymology": {
+      "ja": "ラテン語 ponere（置く）に由来する。",
+      "es": "Del latín ponere, «colocar»."
+    },
+    "minimal": [
+      {
+        "word": "poner",
+        "ja": "置く",
+        "es": "置く"
+      },
+      {
+        "word": "ponerse",
+        "ja": "〜になる・着る",
+        "es": "〜になる・着る"
+      },
+      {
+        "word": "quitarse",
+        "ja": "脱ぐ・外す",
+        "es": "脱ぐ・外す"
+      }
+    ],
+    "synonyms": [
+      "colocar",
+      "situar"
+    ],
+    "equivalents": {
+      "en": [
+        "to put",
+        "to put on"
+      ],
+      "de": [
+        "stellen",
+        "legen"
+      ],
+      "fr": [
+        "mettre"
+      ],
+      "pt": [
+        "pôr"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "poner la mesa",
+        "ja": "食卓を整える"
+      },
+      {
+        "es": "ponerse nervioso",
+        "ja": "緊張する"
+      },
+      {
+        "es": "poner en marcha",
+        "ja": "始動させる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Pon el libro en la estantería.",
+        "ja": "本を棚に置いて。"
+      },
+      {
+        "es": "Se puso muy contento con la noticia.",
+        "ja": "その知らせにとても喜んだ。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "pongo",
+          "pones",
+          "pone",
+          "ponemos",
+          "ponéis",
+          "ponen"
+        ],
+        "Pretérito indefinido": [
+          "puse",
+          "pusiste",
+          "puso",
+          "pusimos",
+          "pusisteis",
+          "pusieron"
+        ],
+        "Futuro simple": [
+          "pondré",
+          "pondrás",
+          "pondrá",
+          "pondremos",
+          "pondréis",
+          "pondrán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "ponga",
+          "pongas",
+          "ponga",
+          "pongamos",
+          "pongáis",
+          "pongan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "hacer",
+    "sid": "2026-00012",
+    "word": "hacer",
+    "ipa": "/aˈθeɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "hecho",
+      "gerundPresent": "haciendo",
+      "pattern": "hacer + sustantivo / hace + tiempo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "する、作る、（天気が）〜である、〜前に（hace）"
+      ],
+      "es": [
+        "Realizar o crear; también el tiempo atmosférico y hace + tiempo."
+      ]
+    },
+    "nuance": {
+      "ja": "hace calor（暑い）、hace dos años（2年前）と非人称用法が多い。分詞hecho。",
+      "es": "Usos impersonales: hace calor, hace dos años. Participio: hecho."
+    },
+    "etymology": {
+      "ja": "ラテン語 facere（作る）に由来する。",
+      "es": "Del latín facere, «hacer»."
+    },
+    "minimal": [
+      {
+        "word": "hacer",
+        "ja": "する・作る",
+        "es": "する・作る"
+      },
+      {
+        "word": "crear",
+        "ja": "創造する",
+        "es": "創造する"
+      },
+      {
+        "word": "realizar",
+        "ja": "実行する",
+        "es": "実行する"
+      }
+    ],
+    "synonyms": [
+      "realizar",
+      "elaborar"
+    ],
+    "equivalents": {
+      "en": [
+        "to do",
+        "to make"
+      ],
+      "de": [
+        "machen",
+        "tun"
+      ],
+      "fr": [
+        "faire"
+      ],
+      "pt": [
+        "fazer"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hacer la compra",
+        "ja": "買い物をする"
+      },
+      {
+        "es": "hace frío",
+        "ja": "寒い"
+      },
+      {
+        "es": "hacer falta",
+        "ja": "必要である"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hoy hace muy buen tiempo.",
+        "ja": "今日はとてもいい天気だ。"
+      },
+      {
+        "es": "¿Qué haces este fin de semana?",
+        "ja": "今週末は何をするの？"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "hago",
+          "haces",
+          "hace",
+          "hacemos",
+          "hacéis",
+          "hacen"
+        ],
+        "Pretérito indefinido": [
+          "hice",
+          "hiciste",
+          "hizo",
+          "hicimos",
+          "hicisteis",
+          "hicieron"
+        ],
+        "Futuro simple": [
+          "haré",
+          "harás",
+          "hará",
+          "haremos",
+          "haréis",
+          "harán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "haga",
+          "hagas",
+          "haga",
+          "hagamos",
+          "hagáis",
+          "hagan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "decir",
+    "sid": "2026-00013",
+    "word": "decir",
+    "ipa": "/deˈθiɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "dicho",
+      "gerundPresent": "diciendo",
+      "pattern": "decir que + frase / decir a + persona"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "言う、（decir queで）〜だと言う"
+      ],
+      "es": [
+        "Expresar algo con palabras."
+      ]
+    },
+    "nuance": {
+      "ja": "内容を伝えるdecirと、話す行為のhablarを区別。分詞はdicho。",
+      "es": "Decir transmite un contenido; hablar es la actividad de hablar."
+    },
+    "etymology": {
+      "ja": "ラテン語 dicere（言う）に由来する。",
+      "es": "Del latín dicere, «decir»."
+    },
+    "minimal": [
+      {
+        "word": "decir",
+        "ja": "内容を言う",
+        "es": "内容を言う"
+      },
+      {
+        "word": "hablar",
+        "ja": "話す（言語・会話）",
+        "es": "話す（言語・会話）"
+      },
+      {
+        "word": "contar",
+        "ja": "物語る・数える",
+        "es": "物語る・数える"
+      }
+    ],
+    "synonyms": [
+      "expresar",
+      "afirmar"
+    ],
+    "equivalents": {
+      "en": [
+        "to say",
+        "to tell"
+      ],
+      "de": [
+        "sagen"
+      ],
+      "fr": [
+        "dire"
+      ],
+      "pt": [
+        "dizer"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "es decir",
+        "ja": "つまり"
+      },
+      {
+        "es": "querer decir",
+        "ja": "意味する"
+      },
+      {
+        "es": "diga",
+        "ja": "もしもし（電話）"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Dice que vendrá mañana.",
+        "ja": "明日来ると言っている。"
+      },
+      {
+        "es": "¿Cómo se dice «gracias» en japonés?",
+        "ja": "「ありがとう」は日本語で何と言いますか。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "digo",
+          "dices",
+          "dice",
+          "decimos",
+          "decís",
+          "dicen"
+        ],
+        "Pretérito indefinido": [
+          "dije",
+          "dijiste",
+          "dijo",
+          "dijimos",
+          "dijisteis",
+          "dijeron"
+        ],
+        "Futuro simple": [
+          "diré",
+          "dirás",
+          "dirá",
+          "diremos",
+          "diréis",
+          "dirán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "diga",
+          "digas",
+          "diga",
+          "digamos",
+          "digáis",
+          "digan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "venir",
+    "sid": "2026-00014",
+    "word": "venir",
+    "ipa": "/beˈniɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "venido",
+      "gerundPresent": "viniendo",
+      "pattern": "venir a + lugar / venir de + lugar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "来る、（venir deで）〜出身である"
+      ],
+      "es": [
+        "Moverse hacia quien habla; venir de indica origen."
+      ]
+    },
+    "nuance": {
+      "ja": "話し手のいる場所への移動。irとの方向の対比が検定頻出。",
+      "es": "Movimiento hacia el lugar del hablante, en contraste con ir."
+    },
+    "etymology": {
+      "ja": "ラテン語 venire（来る）に由来する。",
+      "es": "Del latín venire, «venir»."
+    },
+    "minimal": [
+      {
+        "word": "venir",
+        "ja": "来る",
+        "es": "来る"
+      },
+      {
+        "word": "ir",
+        "ja": "行く",
+        "es": "行く"
+      },
+      {
+        "word": "llegar",
+        "ja": "到着する",
+        "es": "到着する"
+      }
+    ],
+    "synonyms": [
+      "llegar",
+      "acudir"
+    ],
+    "equivalents": {
+      "en": [
+        "to come"
+      ],
+      "de": [
+        "kommen"
+      ],
+      "fr": [
+        "venir"
+      ],
+      "pt": [
+        "vir"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "venir bien",
+        "ja": "都合がいい・似合う"
+      },
+      {
+        "es": "el año que viene",
+        "ja": "来年"
+      },
+      {
+        "es": "venir de Japón",
+        "ja": "日本から来た"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Vienes a la fiesta esta noche?",
+        "ja": "今夜パーティーに来る？"
+      },
+      {
+        "es": "Vengo de una familia pequeña.",
+        "ja": "私は小さな家庭の出身だ。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "vengo",
+          "vienes",
+          "viene",
+          "venimos",
+          "venís",
+          "vienen"
+        ],
+        "Pretérito indefinido": [
+          "vine",
+          "viniste",
+          "vino",
+          "vinimos",
+          "vinisteis",
+          "vinieron"
+        ],
+        "Futuro simple": [
+          "vendré",
+          "vendrás",
+          "vendrá",
+          "vendremos",
+          "vendréis",
+          "vendrán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "venga",
+          "vengas",
+          "venga",
+          "vengamos",
+          "vengáis",
+          "vengan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "dar",
+    "sid": "2026-00015",
+    "word": "dar",
+    "ipa": "/daɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "dado",
+      "gerundPresent": "dando",
+      "pattern": "dar + sustantivo a + persona / darse cuenta de"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "与える、（darse cuentaで）気づく"
+      ],
+      "es": [
+        "Entregar algo; darse cuenta de es percatarse."
+      ]
+    },
+    "nuance": {
+      "ja": "dar las gracias（感謝する）、dar un paseo（散歩する）など名詞と組む用法が多い。",
+      "es": "Forma muchas locuciones: dar las gracias, dar un paseo, darse cuenta."
+    },
+    "etymology": {
+      "ja": "ラテン語 dare（与える）に由来する。",
+      "es": "Del latín dare, «dar»."
+    },
+    "minimal": [
+      {
+        "word": "dar",
+        "ja": "与える",
+        "es": "与える"
+      },
+      {
+        "word": "recibir",
+        "ja": "受け取る",
+        "es": "受け取る"
+      },
+      {
+        "word": "darse cuenta",
+        "ja": "気づく",
+        "es": "気づく"
+      }
+    ],
+    "synonyms": [
+      "entregar",
+      "ofrecer"
+    ],
+    "equivalents": {
+      "en": [
+        "to give"
+      ],
+      "de": [
+        "geben"
+      ],
+      "fr": [
+        "donner"
+      ],
+      "pt": [
+        "dar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "dar las gracias",
+        "ja": "感謝する"
+      },
+      {
+        "es": "darse cuenta de",
+        "ja": "〜に気づく"
+      },
+      {
+        "es": "dar igual",
+        "ja": "どうでもいい"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Me dio un regalo precioso.",
+        "ja": "素敵な贈り物をくれた。"
+      },
+      {
+        "es": "Me di cuenta de mi error.",
+        "ja": "自分の間違いに気づいた。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "doy",
+          "das",
+          "da",
+          "damos",
+          "dais",
+          "dan"
+        ],
+        "Pretérito indefinido": [
+          "di",
+          "diste",
+          "dio",
+          "dimos",
+          "disteis",
+          "dieron"
+        ],
+        "Futuro simple": [
+          "daré",
+          "darás",
+          "dará",
+          "daremos",
+          "daréis",
+          "darán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "dé",
+          "des",
+          "dé",
+          "demos",
+          "deis",
+          "den"
+        ]
+      }
+    }
+  },
+  {
+    "id": "seguir",
+    "sid": "2026-00016",
+    "word": "seguir",
+    "ipa": "/seˈɣiɾ/",
+    "level": "B1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "seguido",
+      "gerundPresent": "siguiendo",
+      "pattern": "seguir + sustantivo / seguir + gerundio"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "続ける、従う、（seguir+現在分詞で）〜し続ける"
+      ],
+      "es": [
+        "Continuar o seguir a alguien; seguir + gerundio es continuar haciendo."
+      ]
+    },
+    "nuance": {
+      "ja": "seguir+現在分詞は継続。e→iの母音変化（sigo, siguió）に注意。",
+      "es": "Seguir + gerundio expresa continuidad; hay cambio vocálico e→i."
+    },
+    "etymology": {
+      "ja": "ラテン語 sequi（従う）に由来する。",
+      "es": "Del latín sequi, «seguir»."
+    },
+    "minimal": [
+      {
+        "word": "seguir",
+        "ja": "続ける・従う",
+        "es": "続ける・従う"
+      },
+      {
+        "word": "continuar",
+        "ja": "継続する",
+        "es": "継続する"
+      },
+      {
+        "word": "dejar de",
+        "ja": "〜するのをやめる",
+        "es": "〜するのをやめる"
+      }
+    ],
+    "synonyms": [
+      "continuar",
+      "proseguir"
+    ],
+    "equivalents": {
+      "en": [
+        "to follow",
+        "to continue"
+      ],
+      "de": [
+        "folgen",
+        "weitermachen"
+      ],
+      "fr": [
+        "suivre",
+        "continuer"
+      ],
+      "pt": [
+        "seguir"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "seguir estudiando",
+        "ja": "勉強し続ける"
+      },
+      {
+        "es": "seguir adelante",
+        "ja": "前に進む"
+      },
+      {
+        "es": "seguir el consejo",
+        "ja": "助言に従う"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Sigue lloviendo desde ayer.",
+        "ja": "昨日から雨が降り続いている。"
+      },
+      {
+        "es": "Sigue las instrucciones, por favor.",
+        "ja": "指示に従ってください。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "sigo",
+          "sigues",
+          "sigue",
+          "seguimos",
+          "seguís",
+          "siguen"
+        ],
+        "Pretérito indefinido": [
+          "seguí",
+          "seguiste",
+          "siguió",
+          "seguimos",
+          "seguisteis",
+          "siguieron"
+        ],
+        "Futuro simple": [
+          "seguiré",
+          "seguirás",
+          "seguirá",
+          "seguiremos",
+          "seguiréis",
+          "seguirán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "siga",
+          "sigas",
+          "siga",
+          "sigamos",
+          "sigáis",
+          "sigan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "por",
+    "sid": "2026-00017",
+    "word": "por",
+    "ipa": "/poɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "preposition",
+      "label": {
+        "ja": "前置詞",
+        "es": "preposición"
+      },
+      "pattern": "por + sustantivo/infinitivo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜を通って、〜の間、〜のために（理由・交換・手段）"
+      ],
+      "es": [
+        "Indica causa, medio, intercambio, duración o paso por un lugar."
+      ]
+    },
+    "nuance": {
+      "ja": "理由・交換・手段・期間・経由のporと、目的・期限のparaの区別が頻出。",
+      "es": "Causa, medio e intercambio, frente a la finalidad de para."
+    },
+    "etymology": {
+      "ja": "ラテン語 pro（〜のために）と per（〜を通って）の合流に由来する。",
+      "es": "De la confluencia del latín pro y per."
+    },
+    "minimal": [
+      {
+        "word": "por",
+        "ja": "理由・手段・交換",
+        "es": "理由・手段・交換"
+      },
+      {
+        "word": "para",
+        "ja": "目的・宛先・期限",
+        "es": "目的・宛先・期限"
+      }
+    ],
+    "synonyms": [
+      "a causa de",
+      "mediante"
+    ],
+    "equivalents": {
+      "en": [
+        "for",
+        "by",
+        "through"
+      ],
+      "de": [
+        "für",
+        "durch",
+        "wegen"
+      ],
+      "fr": [
+        "pour",
+        "par"
+      ],
+      "pt": [
+        "por"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "por la mañana",
+        "ja": "朝に"
+      },
+      {
+        "es": "gracias por",
+        "ja": "〜をありがとう"
+      },
+      {
+        "es": "por ejemplo",
+        "ja": "例えば"
+      },
+      {
+        "es": "por fin",
+        "ja": "ついに"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Pasamos por el parque.",
+        "ja": "公園を通った。"
+      },
+      {
+        "es": "Gracias por tu ayuda.",
+        "ja": "手伝ってくれてありがとう。"
+      }
+    ]
+  },
+  {
+    "id": "para",
+    "sid": "2026-00018",
+    "word": "para",
+    "ipa": "/ˈpaɾa/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "preposition",
+      "label": {
+        "ja": "前置詞",
+        "es": "preposición"
+      },
+      "pattern": "para + sustantivo/infinitivo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜のために（目的）、〜へ向けて、〜までに、〜にとって"
+      ],
+      "es": [
+        "Indica finalidad, destino, plazo u opinión."
+      ]
+    },
+    "nuance": {
+      "ja": "目的・宛先・期限・意見（para mí）を示す。porとの対比で覚える。",
+      "es": "Finalidad, destino y plazo; para mí introduce una opinión."
+    },
+    "etymology": {
+      "ja": "古スペイン語 pora（por+a）に由来する。",
+      "es": "Del antiguo pora, de por + a."
+    },
+    "minimal": [
+      {
+        "word": "para",
+        "ja": "目的・期限",
+        "es": "目的・期限"
+      },
+      {
+        "word": "por",
+        "ja": "理由・手段",
+        "es": "理由・手段"
+      }
+    ],
+    "synonyms": [
+      "con el fin de",
+      "destinado a"
+    ],
+    "equivalents": {
+      "en": [
+        "for",
+        "in order to"
+      ],
+      "de": [
+        "für",
+        "um zu"
+      ],
+      "fr": [
+        "pour"
+      ],
+      "pt": [
+        "para"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "para mañana",
+        "ja": "明日までに"
+      },
+      {
+        "es": "para mí",
+        "ja": "私にとっては"
+      },
+      {
+        "es": "estar para",
+        "ja": "まさに〜しようとしている"
+      },
+      {
+        "es": "no estar para bromas",
+        "ja": "冗談の気分ではない"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estudio español para viajar.",
+        "ja": "旅行するためにスペイン語を勉強している。"
+      },
+      {
+        "es": "Este regalo es para ti.",
+        "ja": "この贈り物は君のためだ。"
+      }
+    ]
+  },
+  {
+    "id": "tiempo",
+    "sid": "2026-00019",
+    "word": "tiempo",
+    "ipa": "/ˈtjempo/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "tiempos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "時間、天気、時代"
+      ],
+      "es": [
+        "Duración, época o estado de la atmósfera."
+      ]
+    },
+    "nuance": {
+      "ja": "時間と天気の両方を表す。hace buen tiempoで「いい天気だ」。",
+      "es": "Significa tanto duración como clima: hace buen tiempo."
+    },
+    "etymology": {
+      "ja": "ラテン語 tempus（時間）に由来する。",
+      "es": "Del latín tempus, «tiempo»."
+    },
+    "minimal": [
+      {
+        "word": "tiempo",
+        "ja": "時間・天気",
+        "es": "時間・天気"
+      },
+      {
+        "word": "vez",
+        "ja": "回・機会",
+        "es": "回・機会"
+      },
+      {
+        "word": "hora",
+        "ja": "時刻・1時間",
+        "es": "時刻・1時間"
+      }
+    ],
+    "synonyms": [
+      "momento",
+      "clima"
+    ],
+    "equivalents": {
+      "en": [
+        "time",
+        "weather"
+      ],
+      "de": [
+        "Zeit",
+        "Wetter"
+      ],
+      "fr": [
+        "temps"
+      ],
+      "pt": [
+        "tempo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tener tiempo",
+        "ja": "時間がある"
+      },
+      {
+        "es": "hace buen tiempo",
+        "ja": "いい天気だ"
+      },
+      {
+        "es": "a tiempo",
+        "ja": "時間通りに"
+      },
+      {
+        "es": "perder el tiempo",
+        "ja": "時間を無駄にする"
+      }
+    ],
+    "examples": [
+      {
+        "es": "No tengo tiempo hoy.",
+        "ja": "今日は時間がない。"
+      },
+      {
+        "es": "¿Qué tiempo hace en Madrid?",
+        "ja": "マドリードの天気はどうですか。"
+      }
+    ]
+  },
+  {
+    "id": "vez",
+    "sid": "2026-00020",
+    "word": "vez",
+    "ipa": "/beθ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "veces"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "回、機会、順番"
+      ],
+      "es": [
+        "Ocasión o turno en que algo sucede."
+      ]
+    },
+    "nuance": {
+      "ja": "una vez（一度）、otra vez（もう一度）、a veces（時々）の形で頻出。",
+      "es": "Muy frecuente en una vez, otra vez, a veces, en vez de."
+    },
+    "etymology": {
+      "ja": "ラテン語 vicis（交替、順番）に由来する。",
+      "es": "Del latín vicis, «turno, vez»."
+    },
+    "minimal": [
+      {
+        "word": "vez",
+        "ja": "回・機会",
+        "es": "回・機会"
+      },
+      {
+        "word": "tiempo",
+        "ja": "時間・天気",
+        "es": "時間・天気"
+      },
+      {
+        "word": "turno",
+        "ja": "順番・当番",
+        "es": "順番・当番"
+      }
+    ],
+    "synonyms": [
+      "ocasión",
+      "turno"
+    ],
+    "equivalents": {
+      "en": [
+        "time (occasion)"
+      ],
+      "de": [
+        "Mal"
+      ],
+      "fr": [
+        "fois"
+      ],
+      "pt": [
+        "vez"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "una vez",
+        "ja": "一度"
+      },
+      {
+        "es": "otra vez",
+        "ja": "もう一度"
+      },
+      {
+        "es": "a veces",
+        "ja": "時々"
+      },
+      {
+        "es": "en vez de",
+        "ja": "〜の代わりに"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Es la primera vez que vengo aquí.",
+        "ja": "ここに来るのは初めてだ。"
+      },
+      {
+        "es": "A veces estudio por la noche.",
+        "ja": "時々夜に勉強する。"
+      }
+    ]
+  },
+  {
+    "id": "examen",
+    "sid": "2026-00021",
+    "word": "examen",
+    "ipa": "/eɣˈsamen/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "exámenes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "試験、検査"
+      ],
+      "es": [
+        "Prueba de conocimientos o revisión médica."
+      ]
+    },
+    "nuance": {
+      "ja": "hacer un examenは「試験を受ける」、aprobarは「合格する」、suspenderは「不合格になる」。",
+      "es": "Hacer un examen, aprobarlo o suspenderlo son colocaciones clave."
+    },
+    "etymology": {
+      "ja": "ラテン語 examen（秤の針、吟味）に由来する。",
+      "es": "Del latín examen, «examen, prueba»."
+    },
+    "minimal": [
+      {
+        "word": "examen",
+        "ja": "試験",
+        "es": "試験"
+      },
+      {
+        "word": "prueba",
+        "ja": "テスト・証拠",
+        "es": "テスト・証拠"
+      },
+      {
+        "word": "nota",
+        "ja": "成績・点数",
+        "es": "成績・点数"
+      }
+    ],
+    "synonyms": [
+      "prueba",
+      "evaluación"
+    ],
+    "equivalents": {
+      "en": [
+        "exam"
+      ],
+      "de": [
+        "Prüfung"
+      ],
+      "fr": [
+        "examen"
+      ],
+      "pt": [
+        "exame"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "aprobar el examen",
+        "ja": "試験に合格する"
+      },
+      {
+        "es": "prepararse para el examen",
+        "ja": "試験勉強をする"
+      },
+      {
+        "es": "examen de español",
+        "ja": "スペイン語の試験"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mañana tengo un examen de español.",
+        "ja": "明日スペイン語の試験がある。"
+      },
+      {
+        "es": "Aprobó el examen con buena nota.",
+        "ja": "良い成績で試験に合格した。"
+      }
+    ]
+  },
+  {
+    "id": "pregunta",
+    "sid": "2026-00022",
+    "word": "pregunta",
+    "ipa": "/pɾeˈɣunta/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "preguntas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "質問"
+      ],
+      "es": [
+        "Lo que se pregunta para obtener una respuesta."
+      ]
+    },
+    "nuance": {
+      "ja": "hacer una pregunta（質問する）。preguntarは動詞で「尋ねる」。",
+      "es": "Hacer una pregunta; el verbo es preguntar."
+    },
+    "etymology": {
+      "ja": "ラテン語 percontari（尋ねる）に由来する preguntar から。",
+      "es": "De preguntar, del latín percontari."
+    },
+    "minimal": [
+      {
+        "word": "pregunta",
+        "ja": "質問",
+        "es": "質問"
+      },
+      {
+        "word": "respuesta",
+        "ja": "答え",
+        "es": "答え"
+      },
+      {
+        "word": "duda",
+        "ja": "疑問・疑い",
+        "es": "疑問・疑い"
+      }
+    ],
+    "synonyms": [
+      "cuestión",
+      "consulta"
+    ],
+    "equivalents": {
+      "en": [
+        "question"
+      ],
+      "de": [
+        "Frage"
+      ],
+      "fr": [
+        "question"
+      ],
+      "pt": [
+        "pergunta"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hacer una pregunta",
+        "ja": "質問する"
+      },
+      {
+        "es": "buena pregunta",
+        "ja": "いい質問だ"
+      },
+      {
+        "es": "pregunta difícil",
+        "ja": "難しい質問"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo una pregunta sobre la gramática.",
+        "ja": "文法について質問があります。"
+      },
+      {
+        "es": "¿Puedo hacerte una pregunta?",
+        "ja": "質問してもいい？"
+      }
+    ]
+  },
+  {
+    "id": "respuesta",
+    "sid": "2026-00023",
+    "word": "respuesta",
+    "ipa": "/resˈpwesta/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "respuestas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "答え、返事"
+      ],
+      "es": [
+        "Lo que se responde a una pregunta."
+      ]
+    },
+    "nuance": {
+      "ja": "dar una respuesta（答える）。動詞はresponder。",
+      "es": "Dar una respuesta; el verbo es responder."
+    },
+    "etymology": {
+      "ja": "ラテン語 respondere（答える）に由来する。",
+      "es": "De responder, del latín respondere."
+    },
+    "minimal": [
+      {
+        "word": "respuesta",
+        "ja": "答え",
+        "es": "答え"
+      },
+      {
+        "word": "pregunta",
+        "ja": "質問",
+        "es": "質問"
+      },
+      {
+        "word": "contestación",
+        "ja": "返答",
+        "es": "返答"
+      }
+    ],
+    "synonyms": [
+      "contestación",
+      "réplica"
+    ],
+    "equivalents": {
+      "en": [
+        "answer"
+      ],
+      "de": [
+        "Antwort"
+      ],
+      "fr": [
+        "réponse"
+      ],
+      "pt": [
+        "resposta"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "dar una respuesta",
+        "ja": "答える"
+      },
+      {
+        "es": "respuesta correcta",
+        "ja": "正解"
+      },
+      {
+        "es": "sin respuesta",
+        "ja": "返事なしで"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Su respuesta fue muy clara.",
+        "ja": "彼の答えはとても明確だった。"
+      },
+      {
+        "es": "Todavía no tengo respuesta.",
+        "ja": "まだ返事をもらっていない。"
+      }
+    ]
+  },
+  {
+    "id": "trabajo",
+    "sid": "2026-00024",
+    "word": "trabajo",
+    "ipa": "/tɾaˈβaxo/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "trabajos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "仕事、職、労苦"
+      ],
+      "es": [
+        "Actividad laboral o esfuerzo."
+      ]
+    },
+    "nuance": {
+      "ja": "仕事そのものと職場の両方。costar trabajoで「苦労する」。",
+      "es": "El empleo y también el esfuerzo: costar trabajo."
+    },
+    "etymology": {
+      "ja": "俗ラテン語 tripalium（拷問具）に由来する trabajar から。",
+      "es": "De trabajar, del latín vulgar tripalium."
+    },
+    "minimal": [
+      {
+        "word": "trabajo",
+        "ja": "仕事",
+        "es": "仕事"
+      },
+      {
+        "word": "empleo",
+        "ja": "雇用・職",
+        "es": "雇用・職"
+      },
+      {
+        "word": "oficio",
+        "ja": "職業・手仕事",
+        "es": "職業・手仕事"
+      }
+    ],
+    "synonyms": [
+      "empleo",
+      "labor"
+    ],
+    "equivalents": {
+      "en": [
+        "work",
+        "job"
+      ],
+      "de": [
+        "Arbeit"
+      ],
+      "fr": [
+        "travail"
+      ],
+      "pt": [
+        "trabalho"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "buscar trabajo",
+        "ja": "仕事を探す"
+      },
+      {
+        "es": "ir al trabajo",
+        "ja": "仕事に行く"
+      },
+      {
+        "es": "costar trabajo",
+        "ja": "苦労する"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi trabajo empieza a las nueve.",
+        "ja": "私の仕事は9時に始まる。"
+      },
+      {
+        "es": "Es un trabajo muy interesante.",
+        "ja": "とても面白い仕事だ。"
+      }
+    ]
+  },
+  {
+    "id": "viaje",
+    "sid": "2026-00025",
+    "word": "viaje",
+    "ipa": "/ˈbjaχe/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "viajes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "旅行、旅"
+      ],
+      "es": [
+        "Desplazamiento a un lugar lejano."
+      ]
+    },
+    "nuance": {
+      "ja": "hacer un viaje（旅行する）。¡Buen viaje!は「よい旅を」。",
+      "es": "Hacer un viaje; ¡buen viaje! es el saludo de despedida."
+    },
+    "etymology": {
+      "ja": "プロヴァンス語 viatge、ラテン語 viaticum（旅の糧）に由来する。",
+      "es": "Del provenzal viatge, del latín viaticum."
+    },
+    "minimal": [
+      {
+        "word": "viaje",
+        "ja": "旅行",
+        "es": "旅行"
+      },
+      {
+        "word": "viajero",
+        "ja": "旅行者",
+        "es": "旅行者"
+      },
+      {
+        "word": "viajar",
+        "ja": "旅行する",
+        "es": "旅行する"
+      }
+    ],
+    "synonyms": [
+      "trayecto",
+      "desplazamiento"
+    ],
+    "equivalents": {
+      "en": [
+        "trip",
+        "journey"
+      ],
+      "de": [
+        "Reise"
+      ],
+      "fr": [
+        "voyage"
+      ],
+      "pt": [
+        "viagem"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hacer un viaje",
+        "ja": "旅行する"
+      },
+      {
+        "es": "buen viaje",
+        "ja": "よい旅を"
+      },
+      {
+        "es": "viaje de negocios",
+        "ja": "出張"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El viaje a Granada fue inolvidable.",
+        "ja": "グラナダへの旅行は忘れられないものだった。"
+      },
+      {
+        "es": "¡Buen viaje!",
+        "ja": "よい旅を！"
+      }
+    ]
+  },
+  {
+    "id": "salud",
+    "sid": "2026-00026",
+    "word": "salud",
+    "ipa": "/saˈluð/",
+    "level": "B1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "saludes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "健康、（乾杯の）乾杯！"
+      ],
+      "es": [
+        "Estado de bienestar físico; también brindis."
+      ]
+    },
+    "nuance": {
+      "ja": "乾杯の掛け声¡Salud!や、くしゃみへの「お大事に」としても使う。",
+      "es": "También es el brindis y la respuesta a un estornudo."
+    },
+    "etymology": {
+      "ja": "ラテン語 salus（健康、安全）に由来する。",
+      "es": "Del latín salus, «salud, salvación»."
+    },
+    "minimal": [
+      {
+        "word": "salud",
+        "ja": "健康",
+        "es": "健康"
+      },
+      {
+        "word": "enfermedad",
+        "ja": "病気",
+        "es": "病気"
+      },
+      {
+        "word": "bienestar",
+        "ja": "幸福・福祉",
+        "es": "幸福・福祉"
+      }
+    ],
+    "synonyms": [
+      "bienestar",
+      "sanidad"
+    ],
+    "equivalents": {
+      "en": [
+        "health",
+        "cheers"
+      ],
+      "de": [
+        "Gesundheit"
+      ],
+      "fr": [
+        "santé"
+      ],
+      "pt": [
+        "saúde"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "buena salud",
+        "ja": "健康であること"
+      },
+      {
+        "es": "¡salud!",
+        "ja": "乾杯！／お大事に"
+      },
+      {
+        "es": "cuidar la salud",
+        "ja": "健康に気をつける"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La salud es lo más importante.",
+        "ja": "健康が一番大切だ。"
+      },
+      {
+        "es": "¡Salud! — Gracias.",
+        "ja": "乾杯！―ありがとう。"
+      }
+    ]
+  },
+  {
+    "id": "cuenta",
+    "sid": "2026-00027",
+    "word": "cuenta",
+    "ipa": "/ˈkwenta/",
+    "level": "B1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "cuentas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "勘定、計算、口座、気づき（darse cuenta）"
+      ],
+      "es": [
+        "Cálculo, factura, cuenta bancaria; darse cuenta es percatarse."
+      ]
+    },
+    "nuance": {
+      "ja": "tener en cuenta（考慮する）、darse cuenta（気づく）が頻出表現。",
+      "es": "Tener en cuenta y darse cuenta son expresiones esenciales."
+    },
+    "etymology": {
+      "ja": "ラテン語 computare（数える）に由来する contar から。",
+      "es": "De contar, del latín computare."
+    },
+    "minimal": [
+      {
+        "word": "cuenta",
+        "ja": "勘定・口座",
+        "es": "勘定・口座"
+      },
+      {
+        "word": "factura",
+        "ja": "請求書",
+        "es": "請求書"
+      },
+      {
+        "word": "cuento",
+        "ja": "物語",
+        "es": "物語"
+      }
+    ],
+    "synonyms": [
+      "factura",
+      "cálculo"
+    ],
+    "equivalents": {
+      "en": [
+        "bill",
+        "account"
+      ],
+      "de": [
+        "Rechnung",
+        "Konto"
+      ],
+      "fr": [
+        "compte",
+        "addition"
+      ],
+      "pt": [
+        "conta"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tener en cuenta",
+        "ja": "考慮する"
+      },
+      {
+        "es": "darse cuenta de",
+        "ja": "〜に気づく"
+      },
+      {
+        "es": "pedir la cuenta",
+        "ja": "お会計を頼む"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Nos trae la cuenta, por favor?",
+        "ja": "お会計をお願いします。"
+      },
+      {
+        "es": "Ten en cuenta el horario.",
+        "ja": "時間を考慮してね。"
+      }
+    ]
+  },
+  {
+    "id": "ganas",
+    "sid": "2026-00028",
+    "word": "ganas",
+    "ipa": "/ˈɣanas/",
+    "level": "B1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "ganas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "欲求、やる気（tener ganas de）"
+      ],
+      "es": [
+        "Deseo o apetito de hacer algo, casi siempre en plural."
+      ]
+    },
+    "nuance": {
+      "ja": "ほぼ複数形でtener ganas de+不定詞「〜したい」。de buena ganaは「喜んで」。",
+      "es": "Casi siempre en plural: tener ganas de + infinitivo."
+    },
+    "etymology": {
+      "ja": "ゲルマン語系の語に由来するとされる。",
+      "es": "De origen germánico."
+    },
+    "minimal": [
+      {
+        "word": "ganas",
+        "ja": "したい気持ち",
+        "es": "したい気持ち"
+      },
+      {
+        "word": "deseo",
+        "ja": "願望",
+        "es": "願望"
+      },
+      {
+        "word": "apetito",
+        "ja": "食欲・欲求",
+        "es": "食欲・欲求"
+      }
+    ],
+    "synonyms": [
+      "deseo",
+      "ánimo"
+    ],
+    "equivalents": {
+      "en": [
+        "desire",
+        "eagerness"
+      ],
+      "de": [
+        "Lust"
+      ],
+      "fr": [
+        "envie"
+      ],
+      "pt": [
+        "vontade"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tener ganas de",
+        "ja": "〜したい"
+      },
+      {
+        "es": "de buena gana",
+        "ja": "喜んで"
+      },
+      {
+        "es": "sin ganas",
+        "ja": "気が進まずに"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo ganas de viajar a España.",
+        "ja": "スペインへ旅行したい。"
+      },
+      {
+        "es": "Hoy no tengo ganas de salir.",
+        "ja": "今日は出かける気がしない。"
+      }
+    ]
+  },
+  {
+    "id": "capaz",
+    "sid": "2026-00029",
+    "word": "capaz",
+    "ipa": "/kaˈpaθ/",
+    "level": "B1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜できる、能力のある（ser capaz de）"
+      ],
+      "es": [
+        "Que puede hacer algo; ser capaz de + infinitivo."
+      ]
+    },
+    "nuance": {
+      "ja": "ser capaz de+不定詞で能力。capaz de todoは「何でもしかねない」。",
+      "es": "Ser capaz de expresa capacidad; capaz de todo, cualquier cosa."
+    },
+    "etymology": {
+      "ja": "ラテン語 capax（収容できる）に由来する。",
+      "es": "Del latín capax, «capaz de contener»."
+    },
+    "minimal": [
+      {
+        "word": "capaz",
+        "ja": "できる・有能な",
+        "es": "できる・有能な"
+      },
+      {
+        "word": "incapaz",
+        "ja": "できない",
+        "es": "できない"
+      },
+      {
+        "word": "posible",
+        "ja": "可能な",
+        "es": "可能な"
+      }
+    ],
+    "synonyms": [
+      "competente",
+      "hábil"
+    ],
+    "equivalents": {
+      "en": [
+        "capable"
+      ],
+      "de": [
+        "fähig"
+      ],
+      "fr": [
+        "capable"
+      ],
+      "pt": [
+        "capaz"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ser capaz de",
+        "ja": "〜できる"
+      },
+      {
+        "es": "capaz de todo",
+        "ja": "何でもしかねない"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Es capaz de hablar tres idiomas.",
+        "ja": "彼は3か国語を話せる。"
+      },
+      {
+        "es": "No me siento capaz de hacerlo solo.",
+        "ja": "一人でやる自信がない。"
+      }
+    ]
+  },
+  {
+    "id": "listo",
+    "sid": "2026-00030",
+    "word": "listo",
+    "ipa": "/ˈlisto/",
+    "level": "B1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "用意ができている（estar）、賢い（ser）"
+      ],
+      "es": [
+        "Preparado con estar; inteligente con ser."
+      ]
+    },
+    "nuance": {
+      "ja": "estar listo＝準備完了、ser listo＝賢い。ser/estarの意味が変わる典型例。",
+      "es": "Estar listo es estar preparado; ser listo, ser inteligente."
+    },
+    "etymology": {
+      "ja": "ゲルマン語系 list（機敏な）に由来するとされる。",
+      "es": "Probablemente de origen germánico."
+    },
+    "minimal": [
+      {
+        "word": "estar listo",
+        "ja": "準備ができている",
+        "es": "準備ができている"
+      },
+      {
+        "word": "ser listo",
+        "ja": "賢い",
+        "es": "賢い"
+      },
+      {
+        "word": "preparado",
+        "ja": "準備済みの",
+        "es": "準備済みの"
+      }
+    ],
+    "synonyms": [
+      "preparado",
+      "inteligente"
+    ],
+    "equivalents": {
+      "en": [
+        "ready",
+        "smart"
+      ],
+      "de": [
+        "bereit",
+        "klug"
+      ],
+      "fr": [
+        "prêt",
+        "malin"
+      ],
+      "pt": [
+        "pronto",
+        "esperto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar listo para",
+        "ja": "〜の準備ができている"
+      },
+      {
+        "es": "¡listo!",
+        "ja": "よし、できた！"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Estás listo para salir?",
+        "ja": "出かける準備はできた？"
+      },
+      {
+        "es": "Es un chico muy listo.",
+        "ja": "彼はとても賢い子だ。"
+      }
+    ]
+  },
+  {
+    "id": "seguro",
+    "sid": "2026-00031",
+    "word": "seguro",
+    "ipa": "/seˈɣuɾo/",
+    "level": "B1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "安全な、確かな、確信している（estar seguro de）"
+      ],
+      "es": [
+        "Sin peligro, cierto, o convencido de algo."
+      ]
+    },
+    "nuance": {
+      "ja": "estar seguro de que…で「〜だと確信している」。seguro queは「きっと」。",
+      "es": "Estar seguro de que expresa convicción; seguro que, probabilidad alta."
+    },
+    "etymology": {
+      "ja": "ラテン語 securus（心配のない）に由来する。",
+      "es": "Del latín securus, «sin cuidado»."
+    },
+    "minimal": [
+      {
+        "word": "seguro",
+        "ja": "安全な・確かな",
+        "es": "安全な・確かな"
+      },
+      {
+        "word": "cierto",
+        "ja": "確かな・ある",
+        "es": "確かな・ある"
+      },
+      {
+        "word": "peligroso",
+        "ja": "危険な",
+        "es": "危険な"
+      }
+    ],
+    "synonyms": [
+      "cierto",
+      "protegido"
+    ],
+    "equivalents": {
+      "en": [
+        "safe",
+        "sure"
+      ],
+      "de": [
+        "sicher"
+      ],
+      "fr": [
+        "sûr"
+      ],
+      "pt": [
+        "seguro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar seguro de",
+        "ja": "〜を確信している"
+      },
+      {
+        "es": "seguro que",
+        "ja": "きっと〜だろう"
+      },
+      {
+        "es": "lugar seguro",
+        "ja": "安全な場所"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estoy seguro de que aprobarás.",
+        "ja": "君が合格すると確信している。"
+      },
+      {
+        "es": "Este barrio es muy seguro.",
+        "ja": "この地区はとても安全だ。"
+      }
+    ]
+  },
+  {
+    "id": "cierto",
+    "sid": "2026-00032",
+    "word": "cierto",
+    "ipa": "/ˈθjeɾto/",
+    "level": "B2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "確かな、ある（名詞の前で）"
+      ],
+      "es": [
+        "Verdadero; antepuesto al sustantivo, «un cierto…» es indeterminado."
+      ]
+    },
+    "nuance": {
+      "ja": "名詞の後で「確かな」、前で「ある〜」。es cierto queで「確かに」。",
+      "es": "Detrás del sustantivo es «verdadero»; delante, «un cierto» indeterminado."
+    },
+    "etymology": {
+      "ja": "ラテン語 certus（確かな）に由来する。",
+      "es": "Del latín certus, «cierto»."
+    },
+    "minimal": [
+      {
+        "word": "cierto",
+        "ja": "確かな・ある",
+        "es": "確かな・ある"
+      },
+      {
+        "word": "seguro",
+        "ja": "安全な・確信した",
+        "es": "安全な・確信した"
+      },
+      {
+        "word": "falso",
+        "ja": "偽の",
+        "es": "偽の"
+      }
+    ],
+    "synonyms": [
+      "verdadero",
+      "seguro"
+    ],
+    "equivalents": {
+      "en": [
+        "certain",
+        "true"
+      ],
+      "de": [
+        "gewiss",
+        "bestimmt"
+      ],
+      "fr": [
+        "certain"
+      ],
+      "pt": [
+        "certo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "es cierto que",
+        "ja": "確かに〜だ"
+      },
+      {
+        "es": "un cierto día",
+        "ja": "ある日"
+      },
+      {
+        "es": "por cierto",
+        "ja": "ところで"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Es cierto que el examen es difícil.",
+        "ja": "試験が難しいのは確かだ。"
+      },
+      {
+        "es": "Por cierto, ¿cómo está tu familia?",
+        "ja": "ところで、ご家族は元気？"
+      }
+    ]
+  },
+  {
+    "id": "propio",
+    "sid": "2026-00033",
+    "word": "propio",
+    "ipa": "/ˈpɾopjo/",
+    "level": "B2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "自分の、固有の、ふさわしい"
+      ],
+      "es": [
+        "De uno mismo o característico de algo."
+      ]
+    },
+    "nuance": {
+      "ja": "mi propio coche（私自身の車）のように所有を強調する。",
+      "es": "Refuerza la posesión: mi propio coche, con mis propios ojos."
+    },
+    "etymology": {
+      "ja": "ラテン語 proprius（固有の）に由来する。",
+      "es": "Del latín proprius, «propio»."
+    },
+    "minimal": [
+      {
+        "word": "propio",
+        "ja": "自分の・固有の",
+        "es": "自分の・固有の"
+      },
+      {
+        "word": "ajeno",
+        "ja": "他人の",
+        "es": "他人の"
+      },
+      {
+        "word": "mismo",
+        "ja": "同じ・自身",
+        "es": "同じ・自身"
+      }
+    ],
+    "synonyms": [
+      "personal",
+      "característico"
+    ],
+    "equivalents": {
+      "en": [
+        "own",
+        "proper"
+      ],
+      "de": [
+        "eigen"
+      ],
+      "fr": [
+        "propre"
+      ],
+      "pt": [
+        "próprio"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "con mis propios ojos",
+        "ja": "自分の目で"
+      },
+      {
+        "es": "nombre propio",
+        "ja": "固有名詞"
+      },
+      {
+        "es": "casa propia",
+        "ja": "持ち家"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Lo vi con mis propios ojos.",
+        "ja": "自分の目で見た。"
+      },
+      {
+        "es": "Cada país tiene sus propias costumbres.",
+        "ja": "各国には固有の習慣がある。"
+      }
+    ]
+  },
+  {
+    "id": "mismo",
+    "sid": "2026-00034",
+    "word": "mismo",
+    "ipa": "/ˈmismo/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "同じ、〜自身、今すぐ（ahora mismo）"
+      ],
+      "es": [
+        "Idéntico o la misma persona; ahora mismo es «ahora mismo»."
+      ]
+    },
+    "nuance": {
+      "ja": "el mismo día（同じ日）、yo mismo（私自身）、ahora mismo（今すぐ）。",
+      "es": "El mismo día, yo mismo, ahora mismo son usos frecuentes."
+    },
+    "etymology": {
+      "ja": "ラテン語 metipsimus（まさにそのもの）に由来する。",
+      "es": "Del latín metipsimus."
+    },
+    "minimal": [
+      {
+        "word": "mismo",
+        "ja": "同じ・自身",
+        "es": "同じ・自身"
+      },
+      {
+        "word": "otro",
+        "ja": "別の",
+        "es": "別の"
+      },
+      {
+        "word": "igual",
+        "ja": "等しい",
+        "es": "等しい"
+      }
+    ],
+    "synonyms": [
+      "idéntico",
+      "igual"
+    ],
+    "equivalents": {
+      "en": [
+        "same",
+        "self"
+      ],
+      "de": [
+        "selbe",
+        "selbst"
+      ],
+      "fr": [
+        "même"
+      ],
+      "pt": [
+        "mesmo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ahora mismo",
+        "ja": "今すぐ"
+      },
+      {
+        "es": "lo mismo",
+        "ja": "同じこと"
+      },
+      {
+        "es": "da lo mismo",
+        "ja": "どちらでもいい"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Vivimos en el mismo barrio.",
+        "ja": "私たちは同じ地区に住んでいる。"
+      },
+      {
+        "es": "Lo haré ahora mismo.",
+        "ja": "今すぐやります。"
+      }
+    ]
+  },
+  {
+    "id": "libre",
+    "sid": "2026-00035",
+    "word": "libre",
+    "ipa": "/ˈliβɾe/",
+    "level": "B1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "自由な、空いている、無料の"
+      ],
+      "es": [
+        "Sin ataduras, disponible o gratuito según el contexto."
+      ]
+    },
+    "nuance": {
+      "ja": "tiempo libre（自由時間）、asiento libre（空席）、entrada libre（無料入場）。",
+      "es": "Tiempo libre, asiento libre y entrada libre muestran sus sentidos."
+    },
+    "etymology": {
+      "ja": "ラテン語 liber（自由な）に由来する。",
+      "es": "Del latín liber, «libre»."
+    },
+    "minimal": [
+      {
+        "word": "libre",
+        "ja": "自由な・空いた",
+        "es": "自由な・空いた"
+      },
+      {
+        "word": "ocupado",
+        "ja": "ふさがっている・忙しい",
+        "es": "ふさがっている・忙しい"
+      },
+      {
+        "word": "gratis",
+        "ja": "無料の",
+        "es": "無料の"
+      }
+    ],
+    "synonyms": [
+      "gratuito",
+      "disponible"
+    ],
+    "equivalents": {
+      "en": [
+        "free"
+      ],
+      "de": [
+        "frei",
+        "kostenlos"
+      ],
+      "fr": [
+        "libre",
+        "gratuit"
+      ],
+      "pt": [
+        "livre"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tiempo libre",
+        "ja": "自由時間"
+      },
+      {
+        "es": "aire libre",
+        "ja": "屋外"
+      },
+      {
+        "es": "día libre",
+        "ja": "休日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Está libre este asiento?",
+        "ja": "この席は空いていますか。"
+      },
+      {
+        "es": "En mi tiempo libre leo novelas.",
+        "ja": "自由時間に小説を読む。"
+      }
+    ]
+  },
+  {
+    "id": "lleno",
+    "sid": "2026-00036",
+    "word": "lleno",
+    "ipa": "/ˈʝeno/",
+    "level": "B1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "いっぱいの、満ちた（lleno de）"
+      ],
+      "es": [
+        "Completamente ocupado o repleto de algo."
+      ]
+    },
+    "nuance": {
+      "ja": "estar lleno deで「〜でいっぱい」。満腹はestoy llenoとも言う。",
+      "es": "Estar lleno de; también se dice estoy lleno tras comer."
+    },
+    "etymology": {
+      "ja": "ラテン語 plenus（満ちた）に由来する。",
+      "es": "Del latín plenus, «lleno»."
+    },
+    "minimal": [
+      {
+        "word": "lleno",
+        "ja": "いっぱいの",
+        "es": "いっぱいの"
+      },
+      {
+        "word": "vacío",
+        "ja": "空の",
+        "es": "空の"
+      },
+      {
+        "word": "completo",
+        "ja": "完全な・満員の",
+        "es": "完全な・満員の"
+      }
+    ],
+    "synonyms": [
+      "repleto",
+      "completo"
+    ],
+    "equivalents": {
+      "en": [
+        "full"
+      ],
+      "de": [
+        "voll"
+      ],
+      "fr": [
+        "plein"
+      ],
+      "pt": [
+        "cheio"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "lleno de gente",
+        "ja": "人でいっぱい"
+      },
+      {
+        "es": "luna llena",
+        "ja": "満月"
+      },
+      {
+        "es": "estar lleno",
+        "ja": "満腹だ・満員だ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El tren estaba lleno de gente.",
+        "ja": "電車は人でいっぱいだった。"
+      },
+      {
+        "es": "Gracias, estoy lleno.",
+        "ja": "ありがとう、満腹です。"
+      }
+    ]
+  },
+  {
+    "id": "ya",
+    "sid": "2026-00037",
+    "word": "ya",
+    "ipa": "/ʝa/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "もう、すでに、すぐに、さて"
+      ],
+      "es": [
+        "Ya indica que algo ha ocurrido o está a punto de ocurrir."
+      ]
+    },
+    "nuance": {
+      "ja": "ya no（もう〜ない）、ya que（〜なので）が頻出。文脈で意味が広い。",
+      "es": "Ya no y ya que son expresiones muy frecuentes."
+    },
+    "etymology": {
+      "ja": "ラテン語 iam（すでに）に由来する。",
+      "es": "Del latín iam, «ya»."
+    },
+    "minimal": [
+      {
+        "word": "ya",
+        "ja": "もう・すでに",
+        "es": "もう・すでに"
+      },
+      {
+        "word": "todavía",
+        "ja": "まだ",
+        "es": "まだ"
+      },
+      {
+        "word": "aún",
+        "ja": "まだ・なお",
+        "es": "まだ・なお"
+      }
+    ],
+    "synonyms": [
+      "ahora",
+      "enseguida"
+    ],
+    "equivalents": {
+      "en": [
+        "already",
+        "now"
+      ],
+      "de": [
+        "schon",
+        "jetzt"
+      ],
+      "fr": [
+        "déjà"
+      ],
+      "pt": [
+        "já"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ya no",
+        "ja": "もう〜ない"
+      },
+      {
+        "es": "ya que",
+        "ja": "〜なので"
+      },
+      {
+        "es": "¡ya está!",
+        "ja": "できた！"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ya he terminado los deberes.",
+        "ja": "もう宿題を終えた。"
+      },
+      {
+        "es": "Ya no vivo en Tokio.",
+        "ja": "もう東京には住んでいない。"
+      }
+    ]
+  },
+  {
+    "id": "todavía",
+    "sid": "2026-00038",
+    "word": "todavía",
+    "ipa": "/toðaˈβi.a/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "まだ、なお"
+      ],
+      "es": [
+        "Todavía indica que algo continúa o aún no ha ocurrido."
+      ]
+    },
+    "nuance": {
+      "ja": "todavía no（まだ〜ない）。aúnとほぼ同義で、todavíaの方が口語的。",
+      "es": "Todavía no es «aún no»; es más coloquial que aún."
+    },
+    "etymology": {
+      "ja": "toda vía（全ての道）に由来する。",
+      "es": "De toda vía, «todo el camino»."
+    },
+    "minimal": [
+      {
+        "word": "todavía",
+        "ja": "まだ",
+        "es": "まだ"
+      },
+      {
+        "word": "ya",
+        "ja": "もう",
+        "es": "もう"
+      },
+      {
+        "word": "aún",
+        "ja": "まだ・なお",
+        "es": "まだ・なお"
+      }
+    ],
+    "synonyms": [
+      "aún",
+      "aun"
+    ],
+    "equivalents": {
+      "en": [
+        "still",
+        "yet"
+      ],
+      "de": [
+        "noch"
+      ],
+      "fr": [
+        "encore"
+      ],
+      "pt": [
+        "ainda"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "todavía no",
+        "ja": "まだ〜ない"
+      },
+      {
+        "es": "todavía más",
+        "ja": "さらに"
+      },
+      {
+        "es": "¿todavía?",
+        "ja": "まだなの？"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Todavía no he comido.",
+        "ja": "まだ食べていない。"
+      },
+      {
+        "es": "¿Todavía vives aquí?",
+        "ja": "まだここに住んでいるの？"
+      }
+    ]
+  },
+  {
+    "id": "apenas",
+    "sid": "2026-00039",
+    "word": "apenas",
+    "ipa": "/aˈpenas/",
+    "level": "B2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "かろうじて、ほとんど〜ない、〜するとすぐに"
+      ],
+      "es": [
+        "Casi no, escasamente; apenas + verbo es «en cuanto»."
+      ]
+    },
+    "nuance": {
+      "ja": "apenas puedo（ほとんどできない）、apenas llegué（着くやいなや）の2用法。",
+      "es": "Apenas puedo es «casi no puedo»; apenas llegué, «en cuanto llegué»."
+    },
+    "etymology": {
+      "ja": "a penas（苦労して）に由来する。",
+      "es": "De a penas, «con dificultad»."
+    },
+    "minimal": [
+      {
+        "word": "apenas",
+        "ja": "かろうじて",
+        "es": "かろうじて"
+      },
+      {
+        "word": "casi",
+        "ja": "ほとんど",
+        "es": "ほとんど"
+      },
+      {
+        "word": "en cuanto",
+        "ja": "〜するとすぐに",
+        "es": "〜するとすぐに"
+      }
+    ],
+    "synonyms": [
+      "escasamente",
+      "casi no"
+    ],
+    "equivalents": {
+      "en": [
+        "hardly",
+        "barely",
+        "as soon as"
+      ],
+      "de": [
+        "kaum"
+      ],
+      "fr": [
+        "à peine"
+      ],
+      "pt": [
+        "apenas"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "apenas puedo",
+        "ja": "ほとんどできない"
+      },
+      {
+        "es": "apenas llegué",
+        "ja": "着くやいなや"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Apenas tengo tiempo para descansar.",
+        "ja": "休む時間がほとんどない。"
+      },
+      {
+        "es": "Apenas llegué a casa, empezó a llover.",
+        "ja": "家に着くやいなや雨が降り始めた。"
+      }
+    ]
+  },
+  {
+    "id": "aunque",
+    "sid": "2026-00040",
+    "word": "aunque",
+    "ipa": "/ˈawŋke/",
+    "level": "B1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "conjunction",
+      "label": {
+        "ja": "接続詞",
+        "es": "conjunción"
+      },
+      "pattern": "aunque + indicativo/subjuntivo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜だけれども、たとえ〜でも"
+      ],
+      "es": [
+        "Introduce una concesión: aunque + indicativo o subjuntivo."
+      ]
+    },
+    "nuance": {
+      "ja": "既知の事実には直説法、仮定・未実現には接続法。検定頻出の接続詞。",
+      "es": "Con indicativo para hechos conocidos; con subjuntivo, hipótesis."
+    },
+    "etymology": {
+      "ja": "aun（なお）+ que に由来する。",
+      "es": "De aun + que."
+    },
+    "minimal": [
+      {
+        "word": "aunque",
+        "ja": "〜だけれども",
+        "es": "〜だけれども"
+      },
+      {
+        "word": "pero",
+        "ja": "しかし",
+        "es": "しかし"
+      },
+      {
+        "word": "sin embargo",
+        "ja": "しかしながら",
+        "es": "しかしながら"
+      }
+    ],
+    "synonyms": [
+      "a pesar de que",
+      "si bien"
+    ],
+    "equivalents": {
+      "en": [
+        "although",
+        "even if"
+      ],
+      "de": [
+        "obwohl",
+        "auch wenn"
+      ],
+      "fr": [
+        "bien que"
+      ],
+      "pt": [
+        "embora"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "aunque llueva",
+        "ja": "たとえ雨が降っても"
+      },
+      {
+        "es": "aunque es difícil",
+        "ja": "難しいけれども"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Aunque hace frío, saldré a pasear.",
+        "ja": "寒いけれども散歩に出る。"
+      },
+      {
+        "es": "Aunque llueva, iremos a la playa.",
+        "ja": "たとえ雨が降っても海へ行く。"
+      }
+    ]
+  }
+]
