@@ -1,0 +1,3922 @@
+[
+  {
+    "id": "barrio",
+    "sid": "2026-00241",
+    "word": "barrio",
+    "ipa": "/ˈbarjo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "barrios"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "地区、街区、近所"
+      ],
+      "es": [
+        "Parte de una ciudad con identidad propia."
+      ]
+    },
+    "nuance": {
+      "ja": "住んでいる一帯を指す日常語。en mi barrio（私の近所では）が頻出。",
+      "es": "En mi barrio hay de todo."
+    },
+    "etymology": {
+      "ja": "アラビア語 barrī（郊外の）に由来する借用。イタリア語は quartiere（四分の一が原義）で全く別の語。イベリア半島らしいアラビア語彙の典型。",
+      "es": "Del árabe barrī; el italiano quartiere es otra palabra."
+    },
+    "minimal": [
+      {
+        "word": "barrio",
+        "ja": "地区",
+        "es": "地区"
+      },
+      {
+        "word": "ciudad",
+        "ja": "市全体",
+        "es": "市全体"
+      }
+    ],
+    "synonyms": [
+      "vecindario"
+    ],
+    "equivalents": {
+      "en": [
+        "neighborhood"
+      ],
+      "de": [
+        "Viertel"
+      ],
+      "fr": [
+        "quartier"
+      ],
+      "it": [
+        "quartiere"
+      ],
+      "pt": [
+        "bairro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en mi barrio",
+        "ja": "私の近所では"
+      },
+      {
+        "es": "barrio tranquilo",
+        "ja": "静かな地区"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Hay una pescadería en el barrio?",
+        "ja": "この地区に魚屋はありますか。"
+      },
+      {
+        "es": "Vivo en un barrio tranquilo.",
+        "ja": "私は静かな地区に住んでいます。"
+      }
+    ]
+  },
+  {
+    "id": "parque",
+    "sid": "2026-00242",
+    "word": "parque",
+    "ipa": "/ˈpaɾke/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "parques"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "公園"
+      ],
+      "es": [
+        "Zona verde pública de una ciudad."
+      ]
+    },
+    "nuance": {
+      "ja": "道案内の目印として頻出。al lado del parque（公園の隣）。",
+      "es": "Está al lado del parque."
+    },
+    "etymology": {
+      "ja": "フランス語 parc 経由でゲルマン語系の囲い地が原義。イタリア語 parco も同語源の借用で同根。",
+      "es": "Del francés parc; el italiano parco es cognado."
+    },
+    "minimal": [
+      {
+        "word": "parque",
+        "ja": "公園",
+        "es": "公園"
+      },
+      {
+        "word": "jardín",
+        "ja": "庭園・庭",
+        "es": "庭園・庭"
+      }
+    ],
+    "synonyms": [
+      "zona verde"
+    ],
+    "equivalents": {
+      "en": [
+        "park"
+      ],
+      "de": [
+        "Park"
+      ],
+      "fr": [
+        "parc"
+      ],
+      "it": [
+        "parco"
+      ],
+      "pt": [
+        "parque"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "al lado del parque",
+        "ja": "公園の隣に"
+      },
+      {
+        "es": "pasear por el parque",
+        "ja": "公園を散歩する"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La farmacia está al lado del parque.",
+        "ja": "薬局は公園の隣です。"
+      },
+      {
+        "es": "Los niños juegan en el parque.",
+        "ja": "子供たちは公園で遊んでいます。"
+      }
+    ]
+  },
+  {
+    "id": "cruce",
+    "sid": "2026-00243",
+    "word": "cruce",
+    "ipa": "/ˈkɾuθe/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "cruces"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "交差点、交わり"
+      ],
+      "es": [
+        "Punto donde se cruzan dos calles."
+      ]
+    },
+    "nuance": {
+      "ja": "cruzar（渡る・交差する）の名詞形。en el cruce（交差点で）。",
+      "es": "Gira en el cruce."
+    },
+    "etymology": {
+      "ja": "cruzar の派生でラテン語 crux（十字）にさかのぼる。イタリア語 incrocio も十字系だが接頭辞付きの別形成。同根でも語形は離れている。",
+      "es": "De cruzar; el italiano incrocio es de la misma raíz."
+    },
+    "minimal": [
+      {
+        "word": "cruce",
+        "ja": "交差点",
+        "es": "交差点"
+      },
+      {
+        "word": "esquina",
+        "ja": "角",
+        "es": "角"
+      }
+    ],
+    "synonyms": [
+      "cruce de calles"
+    ],
+    "equivalents": {
+      "en": [
+        "crossing / intersection"
+      ],
+      "de": [
+        "Kreuzung"
+      ],
+      "fr": [
+        "carrefour"
+      ],
+      "it": [
+        "incrocio"
+      ],
+      "pt": [
+        "cruzamento"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en el cruce",
+        "ja": "交差点で"
+      },
+      {
+        "es": "cruce con semáforo",
+        "ja": "信号のある交差点"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Cruza la calle en el cruce.",
+        "ja": "交差点で道を渡ってください。"
+      },
+      {
+        "es": "El banco está en el cruce.",
+        "ja": "銀行は交差点にあります。"
+      }
+    ]
+  },
+  {
+    "id": "buzón",
+    "sid": "2026-00244",
+    "word": "buzón",
+    "ipa": "/buˈθon/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "buzones"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ポスト、郵便受け"
+      ],
+      "es": [
+        "Caja donde se echan las cartas."
+      ]
+    },
+    "nuance": {
+      "ja": "街頭の黄色いポストも、家の郵便受けも buzón。echar una carta al buzón。",
+      "es": "Echa la carta al buzón."
+    },
+    "etymology": {
+      "ja": "buzo（筒・管）の派生とされる。イタリア語は cassetta postale（郵便の小箱）で全く別の言い方。道案内の目印としても出てくる。",
+      "es": "Derivado de buzo; en italiano, cassetta postale."
+    },
+    "minimal": [
+      {
+        "word": "buzón",
+        "ja": "ポスト",
+        "es": "ポスト"
+      },
+      {
+        "word": "correos",
+        "ja": "郵便局",
+        "es": "郵便局"
+      }
+    ],
+    "synonyms": [
+      "buzón de correos"
+    ],
+    "equivalents": {
+      "en": [
+        "mailbox / postbox"
+      ],
+      "de": [
+        "Briefkasten"
+      ],
+      "fr": [
+        "boîte aux lettres"
+      ],
+      "it": [
+        "cassetta postale"
+      ],
+      "pt": [
+        "caixa de correio"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "echar al buzón",
+        "ja": "ポストに入れる"
+      },
+      {
+        "es": "buzón amarillo",
+        "ja": "黄色いポスト"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay un buzón en la esquina.",
+        "ja": "角にポストがあります。"
+      },
+      {
+        "es": "Eché la carta al buzón ayer.",
+        "ja": "昨日手紙をポストに入れました。"
+      }
+    ]
+  },
+  {
+    "id": "banco",
+    "sid": "2026-00245",
+    "word": "banco",
+    "ipa": "/ˈbaŋko/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "bancos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "銀行、ベンチ"
+      ],
+      "es": [
+        "Entidad financiera; también asiento largo."
+      ]
+    },
+    "nuance": {
+      "ja": "両義語。文脈で判別する。sentarse en un banco はベンチ、sacar dinero del banco は銀行。",
+      "es": "Sentarse en un banco; sacar dinero del banco."
+    },
+    "etymology": {
+      "ja": "ゲルマン語系 bank（長椅子・台）からの借用で、両替商の台が銀行の語源。イタリア語 banco も同語源で、ベンチは panchina が日常語。",
+      "es": "Del germánico bank; el italiano banco es cognado."
+    },
+    "minimal": [
+      {
+        "word": "banco",
+        "ja": "銀行",
+        "es": "銀行"
+      },
+      {
+        "word": "dinero",
+        "ja": "お金",
+        "es": "お金"
+      }
+    ],
+    "synonyms": [
+      "entidad bancaria"
+    ],
+    "equivalents": {
+      "en": [
+        "bank / bench"
+      ],
+      "de": [
+        "Bank"
+      ],
+      "fr": [
+        "banque / banc"
+      ],
+      "it": [
+        "banco / panchina"
+      ],
+      "pt": [
+        "banco"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "enfrente del banco",
+        "ja": "銀行の向かいに"
+      },
+      {
+        "es": "sentarse en un banco",
+        "ja": "ベンチに座る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El banco está en la esquina.",
+        "ja": "銀行は角にあります。"
+      },
+      {
+        "es": "Nos sentamos en un banco del parque.",
+        "ja": "私たちは公園のベンチに座りました。"
+      }
+    ]
+  },
+  {
+    "id": "iglesia",
+    "sid": "2026-00246",
+    "word": "iglesia",
+    "ipa": "/iˈɣlesja/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "iglesias"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "教会"
+      ],
+      "es": [
+        "Templo cristiano."
+      ]
+    },
+    "nuance": {
+      "ja": "道案内の目印として頻出。la iglesia del barrio。",
+      "es": "La iglesia está en la plaza."
+    },
+    "etymology": {
+      "ja": "ギリシア語 ekklēsía（集会）→ ラテン語 ecclesia。イタリア語 chiesa も同語源で、語頭の母音が落ちた形。同根だが見た目はかなり違う。",
+      "es": "Del griego ekklēsía; el italiano chiesa es cognado."
+    },
+    "minimal": [
+      {
+        "word": "iglesia",
+        "ja": "教会",
+        "es": "教会"
+      },
+      {
+        "word": "catedral",
+        "ja": "大聖堂",
+        "es": "大聖堂"
+      }
+    ],
+    "synonyms": [
+      "templo"
+    ],
+    "equivalents": {
+      "en": [
+        "church"
+      ],
+      "de": [
+        "Kirche"
+      ],
+      "fr": [
+        "église"
+      ],
+      "it": [
+        "chiesa"
+      ],
+      "pt": [
+        "igreja"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "la iglesia del barrio",
+        "ja": "地区の教会"
+      },
+      {
+        "es": "al lado de la iglesia",
+        "ja": "教会の隣に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La iglesia está enfrente de la plaza.",
+        "ja": "教会は広場の向かいにあります。"
+      },
+      {
+        "es": "Hay una iglesia antigua en el barrio.",
+        "ja": "地区に古い教会があります。"
+      }
+    ]
+  },
+  {
+    "id": "museo",
+    "sid": "2026-00247",
+    "word": "museo",
+    "ipa": "/muˈseo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "museos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "博物館、美術館"
+      ],
+      "es": [
+        "Lugar donde se exponen obras y objetos."
+      ]
+    },
+    "nuance": {
+      "ja": "Museo del Prado のように固有名詞でも使う。visitar un museo。",
+      "es": "Visitar un museo."
+    },
+    "etymology": {
+      "ja": "ギリシア語 mouseîon（ムーサの神殿）由来。イタリア語 museo も同語源でほぼ同形。",
+      "es": "Del griego mouseîon; el italiano museo es cognado."
+    },
+    "minimal": [
+      {
+        "word": "museo",
+        "ja": "博物館",
+        "es": "博物館"
+      },
+      {
+        "word": "teatro",
+        "ja": "劇場",
+        "es": "劇場"
+      }
+    ],
+    "synonyms": [
+      "pinacoteca"
+    ],
+    "equivalents": {
+      "en": [
+        "museum"
+      ],
+      "de": [
+        "Museum"
+      ],
+      "fr": [
+        "musée"
+      ],
+      "it": [
+        "museo"
+      ],
+      "pt": [
+        "museu"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "visitar el museo",
+        "ja": "博物館を訪れる"
+      },
+      {
+        "es": "museo de arte",
+        "ja": "美術館"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El museo está cerca de la estación.",
+        "ja": "博物館は駅の近くです。"
+      },
+      {
+        "es": "El domingo el museo es gratis.",
+        "ja": "日曜日は博物館が無料です。"
+      }
+    ]
+  },
+  {
+    "id": "biblioteca",
+    "sid": "2026-00248",
+    "word": "biblioteca",
+    "ipa": "/biβljoˈteka/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "bibliotecas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "図書館"
+      ],
+      "es": [
+        "Lugar donde se prestan y leen libros."
+      ]
+    },
+    "nuance": {
+      "ja": "本を借りる・読む場所。書店は librería で区別するのが試験の定番。",
+      "es": "Estudiar en la biblioteca."
+    },
+    "etymology": {
+      "ja": "ギリシア語 biblion（本）＋ thḗkē（収納場所）。イタリア語 biblioteca も同語源・同形。ただしスペイン語 librería は書店なので混同注意。",
+      "es": "Del griego biblion + thḗkē; el italiano biblioteca es cognado."
+    },
+    "minimal": [
+      {
+        "word": "biblioteca",
+        "ja": "図書館",
+        "es": "図書館"
+      },
+      {
+        "word": "librería",
+        "ja": "書店",
+        "es": "書店"
+      }
+    ],
+    "synonyms": [
+      "sala de lectura"
+    ],
+    "equivalents": {
+      "en": [
+        "library"
+      ],
+      "de": [
+        "Bibliothek"
+      ],
+      "fr": [
+        "bibliothèque"
+      ],
+      "it": [
+        "biblioteca"
+      ],
+      "pt": [
+        "biblioteca"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estudiar en la biblioteca",
+        "ja": "図書館で勉強する"
+      },
+      {
+        "es": "biblioteca pública",
+        "ja": "公共図書館"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La biblioteca está al lado del ayuntamiento.",
+        "ja": "図書館は市役所の隣です。"
+      },
+      {
+        "es": "Estudio en la biblioteca por la tarde.",
+        "ja": "午後は図書館で勉強します。"
+      }
+    ]
+  },
+  {
+    "id": "mercado",
+    "sid": "2026-00249",
+    "word": "mercado",
+    "ipa": "/meɾˈkaðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "mercados"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "市場"
+      ],
+      "es": [
+        "Lugar donde se venden alimentos y productos."
+      ]
+    },
+    "nuance": {
+      "ja": "屋内の食品市場（mercado municipal）がスペインらしい風景。hacer la compra en el mercado。",
+      "es": "Hacer la compra en el mercado."
+    },
+    "etymology": {
+      "ja": "ラテン語 mercatus（取引・市）。イタリア語 mercato も同語源で、語尾の -do/-to 対応が見える。",
+      "es": "Del latín mercatus; el italiano mercato es cognado."
+    },
+    "minimal": [
+      {
+        "word": "mercado",
+        "ja": "市場",
+        "es": "市場"
+      },
+      {
+        "word": "supermercado",
+        "ja": "スーパーマーケット",
+        "es": "スーパーマーケット"
+      }
+    ],
+    "synonyms": [
+      "plaza de abastos"
+    ],
+    "equivalents": {
+      "en": [
+        "market"
+      ],
+      "de": [
+        "Markt"
+      ],
+      "fr": [
+        "marché"
+      ],
+      "it": [
+        "mercato"
+      ],
+      "pt": [
+        "mercado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mercado municipal",
+        "ja": "市営市場"
+      },
+      {
+        "es": "ir al mercado",
+        "ja": "市場へ行く"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Compro la fruta en el mercado.",
+        "ja": "果物は市場で買います。"
+      },
+      {
+        "es": "El mercado está enfrente de la iglesia.",
+        "ja": "市場は教会の向かいにあります。"
+      }
+    ]
+  },
+  {
+    "id": "supermercado",
+    "sid": "2026-00250",
+    "word": "supermercado",
+    "ipa": "/supeɾmeɾˈkaðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "supermercados"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "スーパーマーケット"
+      ],
+      "es": [
+        "Tienda grande de alimentación y productos del hogar."
+      ]
+    },
+    "nuance": {
+      "ja": "口語では súper と略すことも多い。",
+      "es": "Ir al supermercado."
+    },
+    "etymology": {
+      "ja": "super- ＋ mercado の合成語。イタリア語 supermercato も同じ作りで同根。",
+      "es": "De super- + mercado; el italiano supermercato es cognado."
+    },
+    "minimal": [
+      {
+        "word": "supermercado",
+        "ja": "スーパーマーケット",
+        "es": "スーパーマーケット"
+      },
+      {
+        "word": "mercado",
+        "ja": "市場",
+        "es": "市場"
+      }
+    ],
+    "synonyms": [
+      "súper"
+    ],
+    "equivalents": {
+      "en": [
+        "supermarket"
+      ],
+      "de": [
+        "Supermarkt"
+      ],
+      "fr": [
+        "supermarché"
+      ],
+      "it": [
+        "supermercato"
+      ],
+      "pt": [
+        "supermercado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ir al supermercado",
+        "ja": "スーパーへ行く"
+      },
+      {
+        "es": "supermercado abierto",
+        "ja": "営業中のスーパー"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay un supermercado en mi calle.",
+        "ja": "私の通りにスーパーがあります。"
+      },
+      {
+        "es": "Compro el pan en el supermercado.",
+        "ja": "パンはスーパーで買います。"
+      }
+    ]
+  },
+  {
+    "id": "farmacia",
+    "sid": "2026-00251",
+    "word": "farmacia",
+    "ipa": "/faɾˈmaθja/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "farmacias"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "薬局"
+      ],
+      "es": [
+        "Tienda donde se venden medicamentos."
+      ]
+    },
+    "nuance": {
+      "ja": "緑の十字が目印。farmacia de guardia は当番薬局。",
+      "es": "La farmacia de guardia."
+    },
+    "etymology": {
+      "ja": "ギリシア語 pharmakeía（薬の調合）由来。イタリア語 farmacia も同語源・ほぼ同形。",
+      "es": "Del griego pharmakeía; el italiano farmacia es cognado."
+    },
+    "minimal": [
+      {
+        "word": "farmacia",
+        "ja": "薬局",
+        "es": "薬局"
+      },
+      {
+        "word": "hospital",
+        "ja": "病院",
+        "es": "病院"
+      }
+    ],
+    "synonyms": [
+      "botica"
+    ],
+    "equivalents": {
+      "en": [
+        "pharmacy"
+      ],
+      "de": [
+        "Apotheke"
+      ],
+      "fr": [
+        "pharmacie"
+      ],
+      "it": [
+        "farmacia"
+      ],
+      "pt": [
+        "farmácia"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "farmacia de guardia",
+        "ja": "当番薬局"
+      },
+      {
+        "es": "enfrente de la farmacia",
+        "ja": "薬局の向かいに"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La farmacia está enfrente del banco.",
+        "ja": "薬局は銀行の向かいにあります。"
+      },
+      {
+        "es": "Necesito ir a la farmacia.",
+        "ja": "薬局に行く必要があります。"
+      }
+    ]
+  },
+  {
+    "id": "hospital",
+    "sid": "2026-00252",
+    "word": "hospital",
+    "ipa": "/ospiˈtal/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "hospitales"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "病院"
+      ],
+      "es": [
+        "Centro donde se atiende a los enfermos."
+      ]
+    },
+    "nuance": {
+      "ja": "h は発音しない。ir al hospital。",
+      "es": "Ir al hospital."
+    },
+    "etymology": {
+      "ja": "ラテン語 hospitale（客をもてなす場所）由来。イタリア語 ospedale も同語源で、h の有無と語尾が違う。",
+      "es": "Del latín hospitale; el italiano ospedale es cognado."
+    },
+    "minimal": [
+      {
+        "word": "hospital",
+        "ja": "病院",
+        "es": "病院"
+      },
+      {
+        "word": "farmacia",
+        "ja": "薬局",
+        "es": "薬局"
+      }
+    ],
+    "synonyms": [
+      "clínica"
+    ],
+    "equivalents": {
+      "en": [
+        "hospital"
+      ],
+      "de": [
+        "Krankenhaus"
+      ],
+      "fr": [
+        "hôpital"
+      ],
+      "it": [
+        "ospedale"
+      ],
+      "pt": [
+        "hospital"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ir al hospital",
+        "ja": "病院へ行く"
+      },
+      {
+        "es": "hospital general",
+        "ja": "総合病院"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El hospital está lejos del centro.",
+        "ja": "病院は中心部から遠いです。"
+      },
+      {
+        "es": "Mi madre trabaja en un hospital.",
+        "ja": "母は病院で働いています。"
+      }
+    ]
+  },
+  {
+    "id": "correos",
+    "sid": "2026-00253",
+    "word": "correos",
+    "ipa": "/koˈreos/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "correos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "郵便局（la oficina de correos）"
+      ],
+      "es": [
+        "Servicio y oficina postal."
+      ]
+    },
+    "nuance": {
+      "ja": "通常複数形で使う。ir a correos（郵便局へ行く）。単数 correo は郵便・メール。",
+      "es": "Ir a correos a enviar un paquete."
+    },
+    "etymology": {
+      "ja": "correr（走る）の派生で、走って届ける使者が原義。イタリア語は posta（置かれたもの＝宿駅）で別の語。語源の発想が違うのが面白い。",
+      "es": "De correr; el italiano posta es otra palabra."
+    },
+    "minimal": [
+      {
+        "word": "correos",
+        "ja": "郵便局（la oficina de correos）",
+        "es": "郵便局（la oficina de correos）"
+      },
+      {
+        "word": "buzón",
+        "ja": "ポスト",
+        "es": "ポスト"
+      }
+    ],
+    "synonyms": [
+      "oficina de correos"
+    ],
+    "equivalents": {
+      "en": [
+        "post office"
+      ],
+      "de": [
+        "Postamt"
+      ],
+      "fr": [
+        "poste"
+      ],
+      "it": [
+        "posta"
+      ],
+      "pt": [
+        "correios"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ir a correos",
+        "ja": "郵便局へ行く"
+      },
+      {
+        "es": "oficina de correos",
+        "ja": "郵便局"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Correos está al lado del ayuntamiento.",
+        "ja": "郵便局は市役所の隣です。"
+      },
+      {
+        "es": "Voy a correos a enviar un paquete.",
+        "ja": "小包を送りに郵便局へ行きます。"
+      }
+    ]
+  },
+  {
+    "id": "ayuntamiento",
+    "sid": "2026-00254",
+    "word": "ayuntamiento",
+    "ipa": "/aʝuntaˈmjento/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "ayuntamientos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "市役所、市議会"
+      ],
+      "es": [
+        "Gobierno y edificio municipal."
+      ]
+    },
+    "nuance": {
+      "ja": "町の中心の目印。plaza del ayuntamiento が定番の地名。",
+      "es": "La plaza del ayuntamiento."
+    },
+    "etymology": {
+      "ja": "ayuntar（集める・結ぶ）の派生で、集まる場所・機関が原義。イタリア語は comune（共同体）で全く別の語。スペインの地名・道案内で頻出。",
+      "es": "De ayuntar; el italiano comune es otra palabra."
+    },
+    "minimal": [
+      {
+        "word": "ayuntamiento",
+        "ja": "市役所",
+        "es": "市役所"
+      },
+      {
+        "word": "alcalde",
+        "ja": "市長",
+        "es": "市長"
+      }
+    ],
+    "synonyms": [
+      "casa consistorial"
+    ],
+    "equivalents": {
+      "en": [
+        "town hall / city council"
+      ],
+      "de": [
+        "Rathaus"
+      ],
+      "fr": [
+        "mairie"
+      ],
+      "it": [
+        "comune / municipio"
+      ],
+      "pt": [
+        "câmara municipal"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "plaza del ayuntamiento",
+        "ja": "市役所広場"
+      },
+      {
+        "es": "trabajar en el ayuntamiento",
+        "ja": "市役所で働く"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El ayuntamiento está en la plaza mayor.",
+        "ja": "市役所は中央広場にあります。"
+      },
+      {
+        "es": "La biblioteca está detrás del ayuntamiento.",
+        "ja": "図書館は市役所の裏です。"
+      }
+    ]
+  },
+  {
+    "id": "fuente",
+    "sid": "2026-00255",
+    "word": "fuente",
+    "ipa": "/ˈfwente/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "fuentes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "噴水、泉、源"
+      ],
+      "es": [
+        "Construcción de donde sale agua; origen."
+      ]
+    },
+    "nuance": {
+      "ja": "広場の噴水は道案内の目印。fuente de información（情報源）の比喩も。",
+      "es": "La fuente de la plaza."
+    },
+    "etymology": {
+      "ja": "ラテン語 fons, fontis（泉）。イタリア語 fontana は fonte の派生で同根だが、日常語は fontana の方。",
+      "es": "Del latín fons; el italiano fontana es cognado."
+    },
+    "minimal": [
+      {
+        "word": "fuente",
+        "ja": "噴水",
+        "es": "噴水"
+      },
+      {
+        "word": "plaza",
+        "ja": "広場",
+        "es": "広場"
+      }
+    ],
+    "synonyms": [
+      "manantial"
+    ],
+    "equivalents": {
+      "en": [
+        "fountain / source"
+      ],
+      "de": [
+        "Brunnen / Quelle"
+      ],
+      "fr": [
+        "fontaine / source"
+      ],
+      "it": [
+        "fontana / fonte"
+      ],
+      "pt": [
+        "fonte"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "fuente de la plaza",
+        "ja": "広場の噴水"
+      },
+      {
+        "es": "fuente de información",
+        "ja": "情報源"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quedamos en la fuente de la plaza.",
+        "ja": "広場の噴水で待ち合わせましょう。"
+      },
+      {
+        "es": "Hay una fuente enfrente del museo.",
+        "ja": "博物館の向かいに噴水があります。"
+      }
+    ]
+  },
+  {
+    "id": "cine",
+    "sid": "2026-00256",
+    "word": "cine",
+    "ipa": "/ˈθine/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "cines"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "映画館、映画"
+      ],
+      "es": [
+        "Sala donde se proyectan películas; el arte del cine."
+      ]
+    },
+    "nuance": {
+      "ja": "ir al cine（映画に行く）。場所も作品も指す。",
+      "es": "Ir al cine el sábado."
+    },
+    "etymology": {
+      "ja": "cinematógrafo の略。イタリア語 cinema も同じ略し方だが語形が少し違う。",
+      "es": "Abreviatura de cinematógrafo; el italiano cinema es cognado."
+    },
+    "minimal": [
+      {
+        "word": "cine",
+        "ja": "映画館",
+        "es": "映画館"
+      },
+      {
+        "word": "teatro",
+        "ja": "劇場",
+        "es": "劇場"
+      }
+    ],
+    "synonyms": [
+      "sala de cine"
+    ],
+    "equivalents": {
+      "en": [
+        "cinema / movie theater"
+      ],
+      "de": [
+        "Kino"
+      ],
+      "fr": [
+        "cinéma"
+      ],
+      "it": [
+        "cinema"
+      ],
+      "pt": [
+        "cinema"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ir al cine",
+        "ja": "映画に行く"
+      },
+      {
+        "es": "cine de barrio",
+        "ja": "近所の映画館"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay un cine cerca de mi casa.",
+        "ja": "家の近くに映画館があります。"
+      },
+      {
+        "es": "El sábado vamos al cine.",
+        "ja": "土曜日に映画に行きます。"
+      }
+    ]
+  },
+  {
+    "id": "teatro",
+    "sid": "2026-00257",
+    "word": "teatro",
+    "ipa": "/teˈatɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "teatros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "劇場、演劇"
+      ],
+      "es": [
+        "Edificio y arte de las representaciones escénicas."
+      ]
+    },
+    "nuance": {
+      "ja": "obra de teatro（演劇作品）。",
+      "es": "Una obra de teatro."
+    },
+    "etymology": {
+      "ja": "ギリシア語 théatron（見る場所）由来。イタリア語 teatro も同語源・同形。",
+      "es": "Del griego théatron; el italiano teatro es cognado."
+    },
+    "minimal": [
+      {
+        "word": "teatro",
+        "ja": "劇場",
+        "es": "劇場"
+      },
+      {
+        "word": "cine",
+        "ja": "映画館",
+        "es": "映画館"
+      }
+    ],
+    "synonyms": [
+      "escenario"
+    ],
+    "equivalents": {
+      "en": [
+        "theater"
+      ],
+      "de": [
+        "Theater"
+      ],
+      "fr": [
+        "théâtre"
+      ],
+      "it": [
+        "teatro"
+      ],
+      "pt": [
+        "teatro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "obra de teatro",
+        "ja": "演劇作品"
+      },
+      {
+        "es": "ir al teatro",
+        "ja": "劇場へ行く"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El teatro está en el centro.",
+        "ja": "劇場は中心部にあります。"
+      },
+      {
+        "es": "Me gusta mucho el teatro.",
+        "ja": "演劇がとても好きです。"
+      }
+    ]
+  },
+  {
+    "id": "restaurante",
+    "sid": "2026-00258",
+    "word": "restaurante",
+    "ipa": "/restawˈɾante/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "restaurantes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "レストラン"
+      ],
+      "es": [
+        "Establecimiento donde se sirven comidas."
+      ]
+    },
+    "nuance": {
+      "ja": "reservar una mesa en un restaurante。",
+      "es": "Reservar una mesa."
+    },
+    "etymology": {
+      "ja": "restaurar（回復させる）の現在分詞形で、元気回復のスープを出す店が語源。イタリア語 ristorante も同語源で、母音の対応が違う。",
+      "es": "De restaurar; el italiano ristorante es cognado."
+    },
+    "minimal": [
+      {
+        "word": "restaurante",
+        "ja": "レストラン",
+        "es": "レストラン"
+      },
+      {
+        "word": "cafetería",
+        "ja": "カフェ",
+        "es": "カフェ"
+      }
+    ],
+    "synonyms": [
+      "mesón"
+    ],
+    "equivalents": {
+      "en": [
+        "restaurant"
+      ],
+      "de": [
+        "Restaurant"
+      ],
+      "fr": [
+        "restaurant"
+      ],
+      "it": [
+        "ristorante"
+      ],
+      "pt": [
+        "restaurante"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "restaurante italiano",
+        "ja": "イタリア料理店"
+      },
+      {
+        "es": "reservar en un restaurante",
+        "ja": "レストランを予約する"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay un restaurante bueno en el barrio.",
+        "ja": "地区においしいレストランがあります。"
+      },
+      {
+        "es": "Cenamos en un restaurante cerca del parque.",
+        "ja": "公園近くのレストランで夕食をとります。"
+      }
+    ]
+  },
+  {
+    "id": "cafetería",
+    "sid": "2026-00259",
+    "word": "cafetería",
+    "ipa": "/kafeteˈɾia/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "cafeterías"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "カフェ、喫茶店"
+      ],
+      "es": [
+        "Establecimiento donde se sirve café y bebidas."
+      ]
+    },
+    "nuance": {
+      "ja": "bar より軽食・コーヒー中心の店。desayunar en una cafetería。",
+      "es": "Desayunar en una cafetería."
+    },
+    "etymology": {
+      "ja": "café の派生。イタリア語 caffetteria も同じ作りで同根だが、イタリアの日常語は bar の方が多い。",
+      "es": "De café; el italiano caffetteria es cognado."
+    },
+    "minimal": [
+      {
+        "word": "cafetería",
+        "ja": "カフェ",
+        "es": "カフェ"
+      },
+      {
+        "word": "bar",
+        "ja": "バー・軽食店",
+        "es": "バー・軽食店"
+      }
+    ],
+    "synonyms": [
+      "café"
+    ],
+    "equivalents": {
+      "en": [
+        "café / coffee shop"
+      ],
+      "de": [
+        "Café"
+      ],
+      "fr": [
+        "café"
+      ],
+      "it": [
+        "caffetteria"
+      ],
+      "pt": [
+        "cafeteria"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "cafetería de la esquina",
+        "ja": "角のカフェ"
+      },
+      {
+        "es": "tomar un café en la cafetería",
+        "ja": "カフェでコーヒーを飲む"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La cafetería está enfrente de la estación.",
+        "ja": "カフェは駅の向かいにあります。"
+      },
+      {
+        "es": "Desayuno en una cafetería del barrio.",
+        "ja": "地区のカフェで朝食をとります。"
+      }
+    ]
+  },
+  {
+    "id": "bar",
+    "sid": "2026-00260",
+    "word": "bar",
+    "ipa": "/baɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "bares"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "バー、軽食店"
+      ],
+      "es": [
+        "Establecimiento donde se sirven bebidas y tapas."
+      ]
+    },
+    "nuance": {
+      "ja": "スペインの bar は朝食やタパスも出す日常の店。日本語の「バー」より広い。",
+      "es": "Tomar una tapa en el bar."
+    },
+    "etymology": {
+      "ja": "英語 bar（横木・カウンター）からの借用。イタリア語 bar も同じ借用で同根。",
+      "es": "Del inglés bar; el italiano bar es cognado."
+    },
+    "minimal": [
+      {
+        "word": "bar",
+        "ja": "バー",
+        "es": "バー"
+      },
+      {
+        "word": "cafetería",
+        "ja": "カフェ",
+        "es": "カフェ"
+      }
+    ],
+    "synonyms": [
+      "taberna"
+    ],
+    "equivalents": {
+      "en": [
+        "bar"
+      ],
+      "de": [
+        "Bar"
+      ],
+      "fr": [
+        "bar"
+      ],
+      "it": [
+        "bar"
+      ],
+      "pt": [
+        "bar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "bar de tapas",
+        "ja": "タパスの店"
+      },
+      {
+        "es": "en el bar de la esquina",
+        "ja": "角のバーで"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay un bar debajo de mi casa.",
+        "ja": "家の下にバーがあります。"
+      },
+      {
+        "es": "Tomamos algo en el bar del barrio.",
+        "ja": "地区のバーで何か飲みましょう。"
+      }
+    ]
+  },
+  {
+    "id": "panadería",
+    "sid": "2026-00261",
+    "word": "panadería",
+    "ipa": "/panadeˈɾia/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "panaderías"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "パン屋"
+      ],
+      "es": [
+        "Tienda donde se hace y vende pan."
+      ]
+    },
+    "nuance": {
+      "ja": "pan（パン）＋ -dería（店の接尾辞）。商店名の作り方の典型。",
+      "es": "Comprar pan en la panadería."
+    },
+    "etymology": {
+      "ja": "pan の派生。イタリア語 panetteria も同じ作りで同根だが、接尾辞の形が違う。",
+      "es": "De pan; el italiano panetteria es cognado."
+    },
+    "minimal": [
+      {
+        "word": "panadería",
+        "ja": "パン屋",
+        "es": "パン屋"
+      },
+      {
+        "word": "pastelería",
+        "ja": "ケーキ屋",
+        "es": "ケーキ屋"
+      }
+    ],
+    "synonyms": [
+      "horno de pan"
+    ],
+    "equivalents": {
+      "en": [
+        "bakery"
+      ],
+      "de": [
+        "Bäckerei"
+      ],
+      "fr": [
+        "boulangerie"
+      ],
+      "it": [
+        "panetteria"
+      ],
+      "pt": [
+        "padaria"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "panadería del barrio",
+        "ja": "地区のパン屋"
+      },
+      {
+        "es": "pan recién hecho",
+        "ja": "焼きたてのパン"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Compro el pan en la panadería de la esquina.",
+        "ja": "角のパン屋でパンを買います。"
+      },
+      {
+        "es": "La panadería abre a las ocho.",
+        "ja": "パン屋は8時に開きます。"
+      }
+    ]
+  },
+  {
+    "id": "carnicería",
+    "sid": "2026-00262",
+    "word": "carnicería",
+    "ipa": "/kaɾniθeˈɾia/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "carnicerías"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "肉屋"
+      ],
+      "es": [
+        "Tienda donde se vende carne."
+      ]
+    },
+    "nuance": {
+      "ja": "carne（肉）の派生。mercado の中の一角にあることも多い。",
+      "es": "Comprar carne en la carnicería."
+    },
+    "etymology": {
+      "ja": "carne の派生。イタリア語は macelleria（macellare＝屠畜する、の派生）で、作り方が違う。肉そのものは carne 同根でも店名は別。",
+      "es": "De carne; el italiano macelleria es otra formación."
+    },
+    "minimal": [
+      {
+        "word": "carnicería",
+        "ja": "肉屋",
+        "es": "肉屋"
+      },
+      {
+        "word": "pescadería",
+        "ja": "魚屋",
+        "es": "魚屋"
+      }
+    ],
+    "synonyms": [
+      "carnicero"
+    ],
+    "equivalents": {
+      "en": [
+        "butcher's shop"
+      ],
+      "de": [
+        "Metzgerei"
+      ],
+      "fr": [
+        "boucherie"
+      ],
+      "it": [
+        "macelleria"
+      ],
+      "pt": [
+        "açougue"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "carnicería del mercado",
+        "ja": "市場の中の肉屋"
+      },
+      {
+        "es": "carne fresca",
+        "ja": "新鮮な肉"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La carnicería está al lado de la frutería.",
+        "ja": "肉屋は果物屋の隣です。"
+      },
+      {
+        "es": "Compro la carne en la carnicería.",
+        "ja": "肉は肉屋で買います。"
+      }
+    ]
+  },
+  {
+    "id": "pescadería",
+    "sid": "2026-00263",
+    "word": "pescadería",
+    "ipa": "/peskaðeˈɾia/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "pescaderías"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "魚屋"
+      ],
+      "es": [
+        "Tienda donde se vende pescado."
+      ]
+    },
+    "nuance": {
+      "ja": "pescado（獲られた魚）の派生。pez（生きている魚）と区別。",
+      "es": "Pescado fresco en la pescadería."
+    },
+    "etymology": {
+      "ja": "pescar（釣る）の分詞 pescado の派生。イタリア語 pescheria も pesce 系で同根だが、スペイン語は pescado 経由の形。",
+      "es": "De pescado; el italiano pescheria es cognado."
+    },
+    "minimal": [
+      {
+        "word": "pescadería",
+        "ja": "魚屋",
+        "es": "魚屋"
+      },
+      {
+        "word": "carnicería",
+        "ja": "肉屋",
+        "es": "肉屋"
+      }
+    ],
+    "synonyms": [
+      "pescadero"
+    ],
+    "equivalents": {
+      "en": [
+        "fish shop"
+      ],
+      "de": [
+        "Fischgeschäft"
+      ],
+      "fr": [
+        "poissonnerie"
+      ],
+      "it": [
+        "pescheria"
+      ],
+      "pt": [
+        "peixaria"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pescadería del barrio",
+        "ja": "地区の魚屋"
+      },
+      {
+        "es": "pescado fresco",
+        "ja": "新鮮な魚"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Hay una pescadería en el barrio?",
+        "ja": "この地区に魚屋はありますか。"
+      },
+      {
+        "es": "El pescado de esta pescadería es muy fresco.",
+        "ja": "この魚屋の魚はとても新鮮です。"
+      }
+    ]
+  },
+  {
+    "id": "frutería",
+    "sid": "2026-00264",
+    "word": "frutería",
+    "ipa": "/fɾuteˈɾia/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "fruterías"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "果物屋"
+      ],
+      "es": [
+        "Tienda donde se vende fruta."
+      ]
+    },
+    "nuance": {
+      "ja": "fruta の派生。野菜も売る店が多い。",
+      "es": "Comprar fruta en la frutería."
+    },
+    "etymology": {
+      "ja": "fruta の派生。イタリア語は fruttivendolo（果物売りの人）で、店より人を指す言い方が日常的。作りが違う。",
+      "es": "De fruta; en italiano, fruttivendolo."
+    },
+    "minimal": [
+      {
+        "word": "frutería",
+        "ja": "果物屋",
+        "es": "果物屋"
+      },
+      {
+        "word": "verdulería",
+        "ja": "野菜屋",
+        "es": "野菜屋"
+      }
+    ],
+    "synonyms": [
+      "frutero"
+    ],
+    "equivalents": {
+      "en": [
+        "fruit shop"
+      ],
+      "de": [
+        "Obstgeschäft"
+      ],
+      "fr": [
+        "magasin de fruits"
+      ],
+      "it": [
+        "fruttivendolo"
+      ],
+      "pt": [
+        "frutaria"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "frutería de la esquina",
+        "ja": "角の果物屋"
+      },
+      {
+        "es": "fruta de temporada",
+        "ja": "旬の果物"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La frutería está enfrente del mercado.",
+        "ja": "果物屋は市場の向かいにあります。"
+      },
+      {
+        "es": "Compro naranjas en la frutería.",
+        "ja": "果物屋でオレンジを買います。"
+      }
+    ]
+  },
+  {
+    "id": "librería",
+    "sid": "2026-00265",
+    "word": "librería",
+    "ipa": "/liβɾeˈɾia/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "librerías"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "書店、本屋"
+      ],
+      "es": [
+        "Tienda donde se venden libros."
+      ]
+    },
+    "nuance": {
+      "ja": "本を買う店。図書館 biblioteca との区別が試験の定番のひっかけ。",
+      "es": "Comprar un libro en la librería."
+    },
+    "etymology": {
+      "ja": "libro の派生で、イタリア語 libreria も同語源・同形で書店を指す。英語 library（図書館）と混同しないこと。",
+      "es": "De libro; el italiano libreria es cognado."
+    },
+    "minimal": [
+      {
+        "word": "librería",
+        "ja": "書店",
+        "es": "書店"
+      },
+      {
+        "word": "biblioteca",
+        "ja": "図書館",
+        "es": "図書館"
+      }
+    ],
+    "synonyms": [
+      "tienda de libros"
+    ],
+    "equivalents": {
+      "en": [
+        "bookshop"
+      ],
+      "de": [
+        "Buchhandlung"
+      ],
+      "fr": [
+        "librairie"
+      ],
+      "it": [
+        "libreria"
+      ],
+      "pt": [
+        "livraria"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "librería del centro",
+        "ja": "中心部の書店"
+      },
+      {
+        "es": "comprar en la librería",
+        "ja": "書店で買う"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay una librería al lado del cine.",
+        "ja": "映画館の隣に書店があります。"
+      },
+      {
+        "es": "Compro los libros en una librería pequeña.",
+        "ja": "小さな書店で本を買います。"
+      }
+    ]
+  },
+  {
+    "id": "peluquería",
+    "sid": "2026-00266",
+    "word": "peluquería",
+    "ipa": "/pelukeˈɾia/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "peluquerías"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "美容院、理髪店"
+      ],
+      "es": [
+        "Establecimiento donde se corta y arregla el pelo."
+      ]
+    },
+    "nuance": {
+      "ja": "peluca（かつら）の派生だが今は髪を切る店。pedir cita en la peluquería。",
+      "es": "Pedir cita en la peluquería."
+    },
+    "etymology": {
+      "ja": "peluca の派生。イタリア語は parrucchiere（かつら作りの人）で、店より人を指す。どちらも「かつら」が原点なのが面白い。",
+      "es": "De peluca; en italiano, parrucchiere."
+    },
+    "minimal": [
+      {
+        "word": "peluquería",
+        "ja": "美容院",
+        "es": "美容院"
+      },
+      {
+        "word": "pelo",
+        "ja": "髪",
+        "es": "髪"
+      }
+    ],
+    "synonyms": [
+      "salón de peluquería"
+    ],
+    "equivalents": {
+      "en": [
+        "hair salon"
+      ],
+      "de": [
+        "Friseursalon"
+      ],
+      "fr": [
+        "salon de coiffure"
+      ],
+      "it": [
+        "parrucchiere"
+      ],
+      "pt": [
+        "cabeleireiro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pedir cita en la peluquería",
+        "ja": "美容院を予約する"
+      },
+      {
+        "es": "cortarse el pelo",
+        "ja": "髪を切ってもらう"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La peluquería está en mi calle.",
+        "ja": "美容院は私の通りにあります。"
+      },
+      {
+        "es": "Tengo cita en la peluquería el sábado.",
+        "ja": "土曜日に美容院の予約があります。"
+      }
+    ]
+  },
+  {
+    "id": "papelería",
+    "sid": "2026-00267",
+    "word": "papelería",
+    "ipa": "/papeleˈɾia/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "papelerías"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "文房具店"
+      ],
+      "es": [
+        "Tienda donde se vende papel y material de oficina."
+      ]
+    },
+    "nuance": {
+      "ja": "papel（紙）の派生。学校用品もここで買う。",
+      "es": "Comprar cuadernos en la papelería."
+    },
+    "etymology": {
+      "ja": "papel の派生。イタリア語は cartoleria（carta＝紙）で、紙の呼び名自体が違うため店名も別。",
+      "es": "De papel; el italiano cartoleria es otra formación."
+    },
+    "minimal": [
+      {
+        "word": "papelería",
+        "ja": "文房具店",
+        "es": "文房具店"
+      },
+      {
+        "word": "librería",
+        "ja": "書店",
+        "es": "書店"
+      }
+    ],
+    "synonyms": [
+      "tienda de papelería"
+    ],
+    "equivalents": {
+      "en": [
+        "stationery shop"
+      ],
+      "de": [
+        "Schreibwarengeschäft"
+      ],
+      "fr": [
+        "papeterie"
+      ],
+      "it": [
+        "cartoleria"
+      ],
+      "pt": [
+        "papelaria"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "papelería del barrio",
+        "ja": "地区の文房具店"
+      },
+      {
+        "es": "material escolar",
+        "ja": "学用品"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Compro los cuadernos en la papelería.",
+        "ja": "ノートは文房具店で買います。"
+      },
+      {
+        "es": "Hay una papelería enfrente de la escuela.",
+        "ja": "学校の向かいに文房具店があります。"
+      }
+    ]
+  },
+  {
+    "id": "zapatería",
+    "sid": "2026-00268",
+    "word": "zapatería",
+    "ipa": "/θapateˈɾia/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "zapaterías"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "靴屋"
+      ],
+      "es": [
+        "Tienda donde se venden zapatos."
+      ]
+    },
+    "nuance": {
+      "ja": "zapato（靴）の派生。-ería の商店名シリーズの一つ。",
+      "es": "Comprar zapatos en la zapatería."
+    },
+    "etymology": {
+      "ja": "zapato の派生で、zapato 自体は語源不詳のイベリア系とされる。イタリア語は negozio di scarpe と説明的に言うのが普通。",
+      "es": "De zapato; en italiano, negozio di scarpe."
+    },
+    "minimal": [
+      {
+        "word": "zapatería",
+        "ja": "靴屋",
+        "es": "靴屋"
+      },
+      {
+        "word": "tienda",
+        "ja": "店",
+        "es": "店"
+      }
+    ],
+    "synonyms": [
+      "tienda de zapatos"
+    ],
+    "equivalents": {
+      "en": [
+        "shoe shop"
+      ],
+      "de": [
+        "Schuhgeschäft"
+      ],
+      "fr": [
+        "magasin de chaussures"
+      ],
+      "it": [
+        "negozio di scarpe"
+      ],
+      "pt": [
+        "sapataria"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "zapatería del centro",
+        "ja": "中心部の靴屋"
+      },
+      {
+        "es": "par de zapatos",
+        "ja": "靴一足"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La zapatería está al lado de la librería.",
+        "ja": "靴屋は書店の隣です。"
+      },
+      {
+        "es": "Compré estos zapatos en una zapatería.",
+        "ja": "この靴は靴屋で買いました。"
+      }
+    ]
+  },
+  {
+    "id": "oficina",
+    "sid": "2026-00269",
+    "word": "oficina",
+    "ipa": "/ofiˈθina/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "oficinas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "オフィス、事務所"
+      ],
+      "es": [
+        "Lugar donde se trabaja con papeles y ordenadores."
+      ]
+    },
+    "nuance": {
+      "ja": "trabajar en una oficina。oficina de correos（郵便局）のように機関名にも。",
+      "es": "Trabajar en una oficina."
+    },
+    "etymology": {
+      "ja": "ラテン語 officina（工房）由来。イタリア語 ufficio も同じ語源だが語形が大きく違う。同根と気づきにくいペア。",
+      "es": "Del latín officina; el italiano ufficio es cognado."
+    },
+    "minimal": [
+      {
+        "word": "oficina",
+        "ja": "オフィス",
+        "es": "オフィス"
+      },
+      {
+        "word": "despacho",
+        "ja": "執務室・書斎",
+        "es": "執務室・書斎"
+      }
+    ],
+    "synonyms": [
+      "despacho"
+    ],
+    "equivalents": {
+      "en": [
+        "office"
+      ],
+      "de": [
+        "Büro"
+      ],
+      "fr": [
+        "bureau"
+      ],
+      "it": [
+        "ufficio"
+      ],
+      "pt": [
+        "escritório"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "trabajar en una oficina",
+        "ja": "オフィスで働く"
+      },
+      {
+        "es": "oficina de correos",
+        "ja": "郵便局"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi oficina está en el centro.",
+        "ja": "私のオフィスは中心部にあります。"
+      },
+      {
+        "es": "Trabajo en una oficina pequeña.",
+        "ja": "小さなオフィスで働いています。"
+      }
+    ]
+  },
+  {
+    "id": "empresa",
+    "sid": "2026-00270",
+    "word": "empresa",
+    "ipa": "/emˈpɾesa/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "empresas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "会社、企業"
+      ],
+      "es": [
+        "Organización que produce bienes o servicios."
+      ]
+    },
+    "nuance": {
+      "ja": "勤め先としての「会社」。trabajar en una empresa。",
+      "es": "Trabajar en una empresa grande."
+    },
+    "etymology": {
+      "ja": "emprender（企てる）の分詞形が原義。イタリア語 impresa も同語源だが「事業・企て」の意味が中心で、会社は azienda が日常語。意味のずれに注意。",
+      "es": "De emprender; el italiano impresa es cognado con otro sentido."
+    },
+    "minimal": [
+      {
+        "word": "empresa",
+        "ja": "会社",
+        "es": "会社"
+      },
+      {
+        "word": "fábrica",
+        "ja": "工場",
+        "es": "工場"
+      }
+    ],
+    "synonyms": [
+      "compañía"
+    ],
+    "equivalents": {
+      "en": [
+        "company / firm"
+      ],
+      "de": [
+        "Firma / Unternehmen"
+      ],
+      "fr": [
+        "entreprise"
+      ],
+      "it": [
+        "azienda / impresa"
+      ],
+      "pt": [
+        "empresa"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "empresa grande",
+        "ja": "大企業"
+      },
+      {
+        "es": "trabajar en una empresa",
+        "ja": "会社で働く"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Trabajo en una empresa japonesa.",
+        "ja": "日本の会社で働いています。"
+      },
+      {
+        "es": "La empresa está en un edificio nuevo.",
+        "ja": "会社は新しい建物に入っています。"
+      }
+    ]
+  },
+  {
+    "id": "fábrica",
+    "sid": "2026-00271",
+    "word": "fábrica",
+    "ipa": "/ˈfaβɾika/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "fábricas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "工場"
+      ],
+      "es": [
+        "Lugar donde se fabrican productos."
+      ]
+    },
+    "nuance": {
+      "ja": "fabricar（製造する）の名詞。アクセントは fá- に注意。",
+      "es": "Trabajar en una fábrica."
+    },
+    "etymology": {
+      "ja": "ラテン語 fabrica（工房・製作）由来。イタリア語 fabbrica も同語源で、bb の重子音が特徴。",
+      "es": "Del latín fabrica; el italiano fabbrica es cognado."
+    },
+    "minimal": [
+      {
+        "word": "fábrica",
+        "ja": "工場",
+        "es": "工場"
+      },
+      {
+        "word": "empresa",
+        "ja": "会社",
+        "es": "会社"
+      }
+    ],
+    "synonyms": [
+      "planta"
+    ],
+    "equivalents": {
+      "en": [
+        "factory"
+      ],
+      "de": [
+        "Fabrik"
+      ],
+      "fr": [
+        "usine"
+      ],
+      "it": [
+        "fabbrica"
+      ],
+      "pt": [
+        "fábrica"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "fábrica de coches",
+        "ja": "自動車工場"
+      },
+      {
+        "es": "trabajar en una fábrica",
+        "ja": "工場で働く"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La fábrica está fuera de la ciudad.",
+        "ja": "工場は市の外にあります。"
+      },
+      {
+        "es": "Mi padre trabaja en una fábrica.",
+        "ja": "父は工場で働いています。"
+      }
+    ]
+  },
+  {
+    "id": "edificio",
+    "sid": "2026-00272",
+    "word": "edificio",
+    "ipa": "/eðiˈfiθjo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "edificios"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "建物、ビル"
+      ],
+      "es": [
+        "Construcción grande para vivir o trabajar."
+      ]
+    },
+    "nuance": {
+      "ja": "edificio de oficinas（オフィスビル）、edificio de viviendas（集合住宅）。",
+      "es": "Un edificio alto."
+    },
+    "etymology": {
+      "ja": "ラテン語 aedificium（建築物）由来。イタリア語 edificio も同語源・ほぼ同形。",
+      "es": "Del latín aedificium; el italiano edificio es cognado."
+    },
+    "minimal": [
+      {
+        "word": "edificio",
+        "ja": "建物",
+        "es": "建物"
+      },
+      {
+        "word": "casa",
+        "ja": "家",
+        "es": "家"
+      }
+    ],
+    "synonyms": [
+      "inmueble"
+    ],
+    "equivalents": {
+      "en": [
+        "building"
+      ],
+      "de": [
+        "Gebäude"
+      ],
+      "fr": [
+        "bâtiment"
+      ],
+      "it": [
+        "edificio"
+      ],
+      "pt": [
+        "edifício"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "edificio de oficinas",
+        "ja": "オフィスビル"
+      },
+      {
+        "es": "edificio alto",
+        "ja": "高い建物"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La oficina está en este edificio.",
+        "ja": "オフィスはこの建物にあります。"
+      },
+      {
+        "es": "Es un edificio antiguo del barrio.",
+        "ja": "地区の古い建物です。"
+      }
+    ]
+  },
+  {
+    "id": "jefe",
+    "sid": "2026-00273",
+    "word": "jefe",
+    "ipa": "/ˈxefe/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "jefes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "上司、責任者"
+      ],
+      "es": [
+        "Persona que manda en un trabajo."
+      ]
+    },
+    "nuance": {
+      "ja": "女性は jefa。mi jefe（私の上司）。",
+      "es": "Hablar con el jefe."
+    },
+    "etymology": {
+      "ja": "フランス語 chef（長）からの借用。イタリア語は capo（頭）で全く別の語。chef が料理長を指すのは両言語共通の借用。",
+      "es": "Del francés chef; el italiano capo es otra palabra."
+    },
+    "minimal": [
+      {
+        "word": "jefe",
+        "ja": "上司",
+        "es": "上司"
+      },
+      {
+        "word": "compañero",
+        "ja": "同僚",
+        "es": "同僚"
+      }
+    ],
+    "synonyms": [
+      "director"
+    ],
+    "equivalents": {
+      "en": [
+        "boss / chief"
+      ],
+      "de": [
+        "Chef / Vorgesetzter"
+      ],
+      "fr": [
+        "chef / patron"
+      ],
+      "it": [
+        "capo"
+      ],
+      "pt": [
+        "chefe"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi jefe",
+        "ja": "私の上司"
+      },
+      {
+        "es": "jefe de departamento",
+        "ja": "部長"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi jefe es muy amable.",
+        "ja": "私の上司はとても親切です。"
+      },
+      {
+        "es": "Tengo una reunión con el jefe.",
+        "ja": "上司と会議があります。"
+      }
+    ]
+  },
+  {
+    "id": "compañero",
+    "sid": "2026-00274",
+    "word": "compañero",
+    "ipa": "/kompaˈɲeɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "compañeros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "同僚、仲間"
+      ],
+      "es": [
+        "Persona con la que se trabaja o estudia."
+      ]
+    },
+    "nuance": {
+      "ja": "compañero de trabajo（同僚）、compañero de clase（クラスメイト）。女性は compañera。",
+      "es": "Compañero de trabajo; compañero de clase."
+    },
+    "etymology": {
+      "ja": "compañía の派生で、原義は「パンを共にする人」（com- ＋ panis）。イタリア語 compagno も同語源で、ñ/gn 対応が見える。",
+      "es": "De compañía, 'compartir el pan'; el italiano compagno es cognado."
+    },
+    "minimal": [
+      {
+        "word": "compañero",
+        "ja": "同僚",
+        "es": "同僚"
+      },
+      {
+        "word": "amigo",
+        "ja": "友人",
+        "es": "友人"
+      }
+    ],
+    "synonyms": [
+      "colega"
+    ],
+    "equivalents": {
+      "en": [
+        "colleague / companion"
+      ],
+      "de": [
+        "Kollege"
+      ],
+      "fr": [
+        "collègue / camarade"
+      ],
+      "it": [
+        "compagno / collega"
+      ],
+      "pt": [
+        "companheiro / colega"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "compañero de trabajo",
+        "ja": "職場の同僚"
+      },
+      {
+        "es": "compañero de clase",
+        "ja": "クラスメイト"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mis compañeros de trabajo son simpáticos.",
+        "ja": "職場の同僚は感じがいいです。"
+      },
+      {
+        "es": "Como con un compañero cerca de la oficina.",
+        "ja": "オフィスの近くで同僚と昼食をとります。"
+      }
+    ]
+  },
+  {
+    "id": "reunión",
+    "sid": "2026-00275",
+    "word": "reunión",
+    "ipa": "/rewˈnjon/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "reuniones"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "会議、集まり"
+      ],
+      "es": [
+        "Encuentro de personas para hablar de algo."
+      ]
+    },
+    "nuance": {
+      "ja": "tener una reunión（会議がある）。reunirse（集まる）の名詞形。",
+      "es": "Tener una reunión mañana."
+    },
+    "etymology": {
+      "ja": "re- ＋ unión（結合）の合成。イタリア語 riunione も同じ作りで同根。",
+      "es": "De re- + unión; el italiano riunione es cognado."
+    },
+    "minimal": [
+      {
+        "word": "reunión",
+        "ja": "会議",
+        "es": "会議"
+      },
+      {
+        "word": "trabajo",
+        "ja": "仕事",
+        "es": "仕事"
+      }
+    ],
+    "synonyms": [
+      "encuentro"
+    ],
+    "equivalents": {
+      "en": [
+        "meeting"
+      ],
+      "de": [
+        "Besprechung / Treffen"
+      ],
+      "fr": [
+        "réunion"
+      ],
+      "it": [
+        "riunione"
+      ],
+      "pt": [
+        "reunião"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "reunión de trabajo",
+        "ja": "仕事の会議"
+      },
+      {
+        "es": "tener una reunión",
+        "ja": "会議がある"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mañana tengo una reunión en la oficina.",
+        "ja": "明日オフィスで会議があります。"
+      },
+      {
+        "es": "La reunión empieza a las diez.",
+        "ja": "会議は10時に始まります。"
+      }
+    ]
+  },
+  {
+    "id": "despacho",
+    "sid": "2026-00276",
+    "word": "despacho",
+    "ipa": "/desˈpatʃo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "despachos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "執務室、書斎、事務所"
+      ],
+      "es": [
+        "Cuarto de trabajo en una oficina o casa."
+      ]
+    },
+    "nuance": {
+      "ja": "個人の仕事部屋。oficina が組織・場所全体、despacho は個室のイメージ。",
+      "es": "El despacho del jefe."
+    },
+    "etymology": {
+      "ja": "despachar（処理する・片付ける）の派生。イタリア語は ufficio / studio で、despacho に対応する一語はない。",
+      "es": "De despachar; en italiano, ufficio o studio."
+    },
+    "minimal": [
+      {
+        "word": "despacho",
+        "ja": "執務室",
+        "es": "執務室"
+      },
+      {
+        "word": "oficina",
+        "ja": "オフィス全体",
+        "es": "オフィス全体"
+      }
+    ],
+    "synonyms": [
+      "estudio"
+    ],
+    "equivalents": {
+      "en": [
+        "office (room) / study"
+      ],
+      "de": [
+        "Arbeitszimmer / Büro"
+      ],
+      "fr": [
+        "bureau"
+      ],
+      "it": [
+        "ufficio / studio"
+      ],
+      "pt": [
+        "escritório / gabinete"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "despacho del jefe",
+        "ja": "上司の執務室"
+      },
+      {
+        "es": "trabajar en el despacho",
+        "ja": "書斎で働く"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El despacho de mi jefe es grande.",
+        "ja": "上司の執務室は広いです。"
+      },
+      {
+        "es": "Trabajo en un despacho pequeño en casa.",
+        "ja": "家では小さな書斎で働きます。"
+      }
+    ]
+  },
+  {
+    "id": "río",
+    "sid": "2026-00277",
+    "word": "río",
+    "ipa": "/ˈrio/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "ríos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "川"
+      ],
+      "es": [
+        "Corriente natural de agua."
+      ]
+    },
+    "nuance": {
+      "ja": "アクセント符号付き río。a orillas del río（川のほとりに）。",
+      "es": "A orillas del río."
+    },
+    "etymology": {
+      "ja": "ラテン語 rivus（小川）由来。イタリア語 fiume は flumen 系で別の語。rio はイタリア語では小川・水路の意で残る。",
+      "es": "Del latín rivus; el italiano fiume es otra palabra."
+    },
+    "minimal": [
+      {
+        "word": "río",
+        "ja": "川",
+        "es": "川"
+      },
+      {
+        "word": "mar",
+        "ja": "海",
+        "es": "海"
+      }
+    ],
+    "synonyms": [
+      "corriente"
+    ],
+    "equivalents": {
+      "en": [
+        "river"
+      ],
+      "de": [
+        "Fluss"
+      ],
+      "fr": [
+        "fleuve / rivière"
+      ],
+      "it": [
+        "fiume"
+      ],
+      "pt": [
+        "rio"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "a orillas del río",
+        "ja": "川のほとりに"
+      },
+      {
+        "es": "puente sobre el río",
+        "ja": "川にかかる橋"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay un parque al lado del río.",
+        "ja": "川のそばに公園があります。"
+      },
+      {
+        "es": "El puente cruza el río.",
+        "ja": "橋が川を渡っています。"
+      }
+    ]
+  },
+  {
+    "id": "monumento",
+    "sid": "2026-00278",
+    "word": "monumento",
+    "ipa": "/monuˈmento/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "monumentos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "記念碑、名所・旧跡"
+      ],
+      "es": [
+        "Construcción histórica o conmemorativa."
+      ]
+    },
+    "nuance": {
+      "ja": "観光案内の「見どころ」。monumentos de la ciudad。",
+      "es": "Visitar los monumentos."
+    },
+    "etymology": {
+      "ja": "ラテン語 monumentum（思い出させるもの）由来。イタリア語 monumento も同語源・同形。",
+      "es": "Del latín monumentum; el italiano monumento es cognado."
+    },
+    "minimal": [
+      {
+        "word": "monumento",
+        "ja": "記念碑",
+        "es": "記念碑"
+      },
+      {
+        "word": "museo",
+        "ja": "博物館",
+        "es": "博物館"
+      }
+    ],
+    "synonyms": [
+      "sitio histórico"
+    ],
+    "equivalents": {
+      "en": [
+        "monument / landmark"
+      ],
+      "de": [
+        "Denkmal"
+      ],
+      "fr": [
+        "monument"
+      ],
+      "it": [
+        "monumento"
+      ],
+      "pt": [
+        "monumento"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "monumentos de la ciudad",
+        "ja": "市の名所"
+      },
+      {
+        "es": "monumento histórico",
+        "ja": "史跡"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La iglesia es el monumento más famoso del barrio.",
+        "ja": "教会は地区で最も有名な名所です。"
+      },
+      {
+        "es": "Visitamos los monumentos del centro.",
+        "ja": "中心部の名所を訪れます。"
+      }
+    ]
+  },
+  {
+    "id": "universidad",
+    "sid": "2026-00279",
+    "word": "universidad",
+    "ipa": "/uniβeɾsiˈðað/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "universidades"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "大学"
+      ],
+      "es": [
+        "Centro de estudios superiores."
+      ]
+    },
+    "nuance": {
+      "ja": "estudiar en la universidad。語尾 -dad は女性名詞の目印。",
+      "es": "Estudiar en la universidad."
+    },
+    "etymology": {
+      "ja": "ラテン語 universitas（全体・共同体）由来。イタリア語 università も同語源で、語尾の形が違う。",
+      "es": "Del latín universitas; el italiano università es cognado."
+    },
+    "minimal": [
+      {
+        "word": "universidad",
+        "ja": "大学",
+        "es": "大学"
+      },
+      {
+        "word": "escuela",
+        "ja": "学校",
+        "es": "学校"
+      }
+    ],
+    "synonyms": [
+      "facultad"
+    ],
+    "equivalents": {
+      "en": [
+        "university"
+      ],
+      "de": [
+        "Universität"
+      ],
+      "fr": [
+        "université"
+      ],
+      "it": [
+        "università"
+      ],
+      "pt": [
+        "universidade"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estudiar en la universidad",
+        "ja": "大学で学ぶ"
+      },
+      {
+        "es": "cerca de la universidad",
+        "ja": "大学の近くに"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La universidad está cerca del parque.",
+        "ja": "大学は公園の近くです。"
+      },
+      {
+        "es": "Mi hermana estudia en la universidad.",
+        "ja": "姉は大学で学んでいます。"
+      }
+    ]
+  },
+  {
+    "id": "colegio",
+    "sid": "2026-00280",
+    "word": "colegio",
+    "ipa": "/koˈlexjo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "colegios"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "学校（小・中・高）"
+      ],
+      "es": [
+        "Centro de enseñanza para niños y jóvenes."
+      ]
+    },
+    "nuance": {
+      "ja": "escuela とほぼ同義で、colegio は私立校や校舎の響き。ir al colegio。",
+      "es": "Ir al colegio."
+    },
+    "etymology": {
+      "ja": "ラテン語 collegium（同僚の集まり）由来。イタリア語 collegio は寄宿学校・団体を指し、日常の学校は scuola。意味のずれに注意。",
+      "es": "Del latín collegium; el italiano collegio tiene otro sentido."
+    },
+    "minimal": [
+      {
+        "word": "colegio",
+        "ja": "学校（小・中・高）",
+        "es": "学校（小・中・高）"
+      },
+      {
+        "word": "escuela",
+        "ja": "学校",
+        "es": "学校"
+      }
+    ],
+    "synonyms": [
+      "escuela"
+    ],
+    "equivalents": {
+      "en": [
+        "school"
+      ],
+      "de": [
+        "Schule"
+      ],
+      "fr": [
+        "école / collège"
+      ],
+      "it": [
+        "scuola"
+      ],
+      "pt": [
+        "colégio / escola"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ir al colegio",
+        "ja": "学校へ行く"
+      },
+      {
+        "es": "colegio público",
+        "ja": "公立学校"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El colegio está enfrente del parque.",
+        "ja": "学校は公園の向かいにあります。"
+      },
+      {
+        "es": "Mis hijos van a un colegio del barrio.",
+        "ja": "子供たちは地区の学校に通っています。"
+      }
+    ]
+  }
+]
