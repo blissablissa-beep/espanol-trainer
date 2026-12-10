@@ -1,0 +1,3927 @@
+[
+  {
+    "id": "gris",
+    "sid": "2026-00201",
+    "word": "gris",
+    "ipa": "/ɡɾis/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "男女同形 pl. grises"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "灰色の、グレー"
+      ],
+      "es": [
+        "Del color de la ceniza."
+      ]
+    },
+    "nuance": {
+      "ja": "男女同形で、複数形は grises。髪が白髪混じりの「グレー」にも使う。",
+      "es": "Invariable en género: ojos grises, pelo gris."
+    },
+    "etymology": {
+      "ja": "ゲルマン語系（古フランク語 grīs）からの借用。イタリア語 grigio も同語源のゲルマン借用で、語形は離れているが同根。",
+      "es": "De origen germánico; el italiano grigio es cognado."
+    },
+    "minimal": [
+      {
+        "word": "gris",
+        "ja": "灰色",
+        "es": "灰色"
+      },
+      {
+        "word": "blanco",
+        "ja": "白",
+        "es": "白"
+      }
+    ],
+    "synonyms": [
+      "ceniciento"
+    ],
+    "equivalents": {
+      "en": [
+        "grey"
+      ],
+      "de": [
+        "grau"
+      ],
+      "fr": [
+        "gris"
+      ],
+      "it": [
+        "grigio"
+      ],
+      "pt": [
+        "cinzento"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ojos grises",
+        "ja": "灰色の目"
+      },
+      {
+        "es": "pelo gris",
+        "ja": "白髪混じりの髪"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi abuelo tiene el pelo gris.",
+        "ja": "祖父は白髪混じりの髪です。"
+      },
+      {
+        "es": "Lleva una chaqueta gris.",
+        "ja": "彼はグレーのジャケットを着ています。"
+      }
+    ]
+  },
+  {
+    "id": "marrón",
+    "sid": "2026-00202",
+    "word": "marrón",
+    "ipa": "/maˈron/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "男女同形 pl. marrones"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "茶色の、ブラウン"
+      ],
+      "es": [
+        "Del color de la castaña."
+      ]
+    },
+    "nuance": {
+      "ja": "目の色・髪の色の定番表現 ojos marrones / pelo marrón。アクセントは複数形で消える（marrones）。",
+      "es": "Ojos marrones, pelo marrón."
+    },
+    "etymology": {
+      "ja": "フランス語 marron（栗）経由。イタリア語 marrone も同じフランス語由来で同語源。ただし伊で目の色は occhi castani と言うことが多い。",
+      "es": "Del francés marron; el italiano marrone es cognado."
+    },
+    "minimal": [
+      {
+        "word": "marrón",
+        "ja": "茶色",
+        "es": "茶色"
+      },
+      {
+        "word": "negro",
+        "ja": "黒",
+        "es": "黒"
+      }
+    ],
+    "synonyms": [
+      "castaño"
+    ],
+    "equivalents": {
+      "en": [
+        "brown"
+      ],
+      "de": [
+        "braun"
+      ],
+      "fr": [
+        "marron"
+      ],
+      "it": [
+        "marrone"
+      ],
+      "pt": [
+        "marrom"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ojos marrones",
+        "ja": "茶色の目"
+      },
+      {
+        "es": "pelo marrón",
+        "ja": "茶色の髪"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella tiene los ojos marrones y el pelo negro.",
+        "ja": "彼女は茶色の目で黒髪です。"
+      },
+      {
+        "es": "Compré unos zapatos marrones.",
+        "ja": "茶色の靴を買いました。"
+      }
+    ]
+  },
+  {
+    "id": "rosa",
+    "sid": "2026-00203",
+    "word": "rosa",
+    "ipa": "/ˈrosa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "男女同形・複数も rosa（不変）"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ピンクの、桃色の"
+      ],
+      "es": [
+        "De color rosado, como la flor."
+      ]
+    },
+    "nuance": {
+      "ja": "色としての rosa は性・数で変化しない（camisas rosa）。名詞では「バラ」（la rosa）。",
+      "es": "Invariable: una camisa rosa, camisas rosa."
+    },
+    "etymology": {
+      "ja": "ラテン語 rosa（バラ）から。イタリア語 rosa も同語源で、色・花とも同じ語。",
+      "es": "Del latín rosa; el italiano rosa es cognado."
+    },
+    "minimal": [
+      {
+        "word": "rosa",
+        "ja": "ピンク",
+        "es": "ピンク"
+      },
+      {
+        "word": "rojo",
+        "ja": "赤",
+        "es": "赤"
+      }
+    ],
+    "synonyms": [
+      "rosado"
+    ],
+    "equivalents": {
+      "en": [
+        "pink"
+      ],
+      "de": [
+        "rosa"
+      ],
+      "fr": [
+        "rose"
+      ],
+      "it": [
+        "rosa"
+      ],
+      "pt": [
+        "rosa"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "una camisa rosa",
+        "ja": "ピンクのシャツ"
+      },
+      {
+        "es": "de color rosa",
+        "ja": "ピンク色の"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La niña lleva un vestido rosa.",
+        "ja": "その女の子はピンクのワンピースを着ています。"
+      },
+      {
+        "es": "Me gustan las flores rosas.",
+        "ja": "ピンクの花が好きです。"
+      }
+    ]
+  },
+  {
+    "id": "morado",
+    "sid": "2026-00204",
+    "word": "morado",
+    "ipa": "/moˈɾaðo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. morada / pl. morados, moradas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "紫の、紫色の"
+      ],
+      "es": [
+        "De color violeta oscuro."
+      ]
+    },
+    "nuance": {
+      "ja": "スペインでは紫は morado が普通。violeta は花のスミレ、または淡い紫。",
+      "es": "El color morado; la violeta es la flor."
+    },
+    "etymology": {
+      "ja": "mora（桑の実）由来の色名。イタリア語の紫は viola（スミレ）由来で語根が違う。西 morado（桑）／伊 viola（スミレ）の対で覚える。",
+      "es": "De mora; el italiano dice viola, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "morado",
+        "ja": "紫",
+        "es": "紫"
+      },
+      {
+        "word": "azul",
+        "ja": "青",
+        "es": "青"
+      }
+    ],
+    "synonyms": [
+      "violeta",
+      "púrpura"
+    ],
+    "equivalents": {
+      "en": [
+        "purple"
+      ],
+      "de": [
+        "lila",
+        "violett"
+      ],
+      "fr": [
+        "violet"
+      ],
+      "it": [
+        "viola"
+      ],
+      "pt": [
+        "roxo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "una falda morada",
+        "ja": "紫のスカート"
+      },
+      {
+        "es": "de color morado",
+        "ja": "紫色の"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Lleva una bufanda morada.",
+        "ja": "彼女は紫のマフラーをしています。"
+      },
+      {
+        "es": "El cielo está morado al atardecer.",
+        "ja": "夕方、空が紫色になっています。"
+      }
+    ]
+  },
+  {
+    "id": "naranja",
+    "sid": "2026-00205",
+    "word": "naranja",
+    "ipa": "/naˈɾaŋxa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "naranjas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "オレンジ（果物）",
+        "オレンジ色"
+      ],
+      "es": [
+        "Fruta cítrica; también el color."
+      ]
+    },
+    "nuance": {
+      "ja": "果物は la naranja。色として使うときは不変（camisas naranja）。zumo de naranja が定番。",
+      "es": "La fruta es la naranja; el color es invariable."
+    },
+    "etymology": {
+      "ja": "ペルシア語 nārang → アラビア語 nāranj 経由の借用で、頭の n- が残った形。イタリア語 arancia は同じ語源だが n- が落ちた形。同根でも頭文字が違うのが面白いところ。",
+      "es": "Del persa vía árabe; el italiano arancia perdió la n- inicial."
+    },
+    "minimal": [
+      {
+        "word": "naranja",
+        "ja": "オレンジ",
+        "es": "オレンジ"
+      },
+      {
+        "word": "limón",
+        "ja": "レモン",
+        "es": "レモン"
+      }
+    ],
+    "synonyms": [
+      "mandarina"
+    ],
+    "equivalents": {
+      "en": [
+        "orange"
+      ],
+      "de": [
+        "Orange"
+      ],
+      "fr": [
+        "orange"
+      ],
+      "it": [
+        "arancia"
+      ],
+      "pt": [
+        "laranja"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "zumo de naranja",
+        "ja": "オレンジジュース"
+      },
+      {
+        "es": "de color naranja",
+        "ja": "オレンジ色の"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quiero un zumo de naranja, por favor.",
+        "ja": "オレンジジュースをください。"
+      },
+      {
+        "es": "La camiseta naranja es de mi hermano.",
+        "ja": "オレンジ色のTシャツは兄のです。"
+      }
+    ]
+  },
+  {
+    "id": "dorado",
+    "sid": "2026-00206",
+    "word": "dorado",
+    "ipa": "/doˈɾaðo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. dorada / pl. dorados, doradas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "金色の、金の"
+      ],
+      "es": [
+        "De color de oro."
+      ]
+    },
+    "nuance": {
+      "ja": "髪の「金髪」には rubio を使う。dorado は金色の物・光の表現。",
+      "es": "Para el pelo rubio se dice rubio, no dorado."
+    },
+    "etymology": {
+      "ja": "oro（金、ラテン語 aurum）に由来する dorar の分詞。イタリア語 dorato も同語源。",
+      "es": "De oro; el italiano dorato es cognado."
+    },
+    "minimal": [
+      {
+        "word": "dorado",
+        "ja": "金色",
+        "es": "金色"
+      },
+      {
+        "word": "plateado",
+        "ja": "銀色",
+        "es": "銀色"
+      }
+    ],
+    "synonyms": [
+      "de oro"
+    ],
+    "equivalents": {
+      "en": [
+        "golden"
+      ],
+      "de": [
+        "golden"
+      ],
+      "fr": [
+        "doré"
+      ],
+      "it": [
+        "dorato"
+      ],
+      "pt": [
+        "dourado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un anillo dorado",
+        "ja": "金の指輪"
+      },
+      {
+        "es": "pelo dorado",
+        "ja": "金色に輝く髪（詩的）"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Lleva unos pendientes dorados.",
+        "ja": "彼女は金のイヤリングをしています。"
+      },
+      {
+        "es": "El sol dorado entra por la ventana.",
+        "ja": "金色の太陽の光が窓から入ります。"
+      }
+    ]
+  },
+  {
+    "id": "claro",
+    "sid": "2026-00207",
+    "word": "claro",
+    "ipa": "/ˈklaɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. clara / pl. claros, claras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "明るい、淡い（色）",
+        "明らかな"
+      ],
+      "es": [
+        "Con mucha luz; de color suave."
+      ]
+    },
+    "nuance": {
+      "ja": "色では azul claro（水色）、verde claro（淡い緑）のように後ろに付ける。ojos claros は「淡い色の目」。",
+      "es": "Azul claro, ojos claros."
+    },
+    "etymology": {
+      "ja": "ラテン語 clarus（明るい・澄んだ）から。イタリア語 chiaro も同語源（cl- → chi- の対応）。",
+      "es": "Del latín clarus; el italiano chiaro es cognado."
+    },
+    "minimal": [
+      {
+        "word": "claro",
+        "ja": "明るい・淡い",
+        "es": "明るい・淡い"
+      },
+      {
+        "word": "oscuro",
+        "ja": "暗い・濃い",
+        "es": "暗い・濃い"
+      }
+    ],
+    "synonyms": [
+      "luminoso"
+    ],
+    "equivalents": {
+      "en": [
+        "light",
+        "clear"
+      ],
+      "de": [
+        "hell",
+        "klar"
+      ],
+      "fr": [
+        "clair"
+      ],
+      "it": [
+        "chiaro"
+      ],
+      "pt": [
+        "claro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "azul claro",
+        "ja": "水色"
+      },
+      {
+        "es": "ojos claros",
+        "ja": "淡い色の目"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tiene los ojos claros, casi verdes.",
+        "ja": "彼女は淡い色の、ほぼ緑の目をしています。"
+      },
+      {
+        "es": "Prefiero los colores claros.",
+        "ja": "淡い色の方が好きです。"
+      }
+    ]
+  },
+  {
+    "id": "oscuro",
+    "sid": "2026-00208",
+    "word": "oscuro",
+    "ipa": "/osˈkuɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. oscura / pl. oscuros, oscuras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "暗い、濃い（色）"
+      ],
+      "es": [
+        "Con poca luz; de color fuerte."
+      ]
+    },
+    "nuance": {
+      "ja": "azul oscuro（紺）、pelo oscuro（濃い色の髪）。claro と対で覚える。",
+      "es": "Azul oscuro, pelo oscuro."
+    },
+    "etymology": {
+      "ja": "ラテン語 obscurus（暗い）から。イタリア語 scuro も同語源で、頭の o- が落ちた形。",
+      "es": "Del latín obscurus; el italiano scuro es cognado."
+    },
+    "minimal": [
+      {
+        "word": "oscuro",
+        "ja": "暗い・濃い",
+        "es": "暗い・濃い"
+      },
+      {
+        "word": "claro",
+        "ja": "明るい・淡い",
+        "es": "明るい・淡い"
+      }
+    ],
+    "synonyms": [
+      "sombrío"
+    ],
+    "equivalents": {
+      "en": [
+        "dark"
+      ],
+      "de": [
+        "dunkel"
+      ],
+      "fr": [
+        "foncé",
+        "sombre"
+      ],
+      "it": [
+        "scuro"
+      ],
+      "pt": [
+        "escuro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "azul oscuro",
+        "ja": "紺色"
+      },
+      {
+        "es": "pelo oscuro",
+        "ja": "濃い色の髪"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Es moreno, con el pelo oscuro.",
+        "ja": "彼は浅黒くて、濃い色の髪をしています。"
+      },
+      {
+        "es": "La habitación está oscura.",
+        "ja": "部屋は暗いです。"
+      }
+    ]
+  },
+  {
+    "id": "color",
+    "sid": "2026-00209",
+    "word": "color",
+    "ipa": "/koˈloɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "colores"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "色"
+      ],
+      "es": [
+        "Cualidad de la luz que ven los ojos."
+      ]
+    },
+    "nuance": {
+      "ja": "男性名詞 el color。「何色ですか」は ¿De qué color es? が定番の聞き方。",
+      "es": "¿De qué color es tu coche?"
+    },
+    "etymology": {
+      "ja": "ラテン語 color から。イタリア語 colore も同語源で、ほぼ同じ形。",
+      "es": "Del latín color; el italiano colore es cognado."
+    },
+    "minimal": [
+      {
+        "word": "color",
+        "ja": "色",
+        "es": "色"
+      },
+      {
+        "word": "claro",
+        "ja": "淡い",
+        "es": "淡い"
+      }
+    ],
+    "synonyms": [
+      "tono"
+    ],
+    "equivalents": {
+      "en": [
+        "colour"
+      ],
+      "de": [
+        "Farbe"
+      ],
+      "fr": [
+        "couleur"
+      ],
+      "it": [
+        "colore"
+      ],
+      "pt": [
+        "cor"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "de qué color",
+        "ja": "何色の"
+      },
+      {
+        "es": "color favorito",
+        "ja": "好きな色"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿De qué color es tu coche? Es rojo.",
+        "ja": "あなたの車は何色ですか。赤です。"
+      },
+      {
+        "es": "Mi color favorito es el azul.",
+        "ja": "私の好きな色は青です。"
+      }
+    ]
+  },
+  {
+    "id": "pelo",
+    "sid": "2026-00210",
+    "word": "pelo",
+    "ipa": "/ˈpelo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "pelos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "髪、毛"
+      ],
+      "es": [
+        "Cabello de la cabeza."
+      ]
+    },
+    "nuance": {
+      "ja": "容姿描写は tener el pelo + 形容詞（Tiene el pelo largo）。cabello はやや改まった言い方で、日常は pelo。",
+      "es": "Tiene el pelo rubio y largo."
+    },
+    "etymology": {
+      "ja": "ラテン語 pilus（毛）から。イタリア語の髪は capello（caput 頭＋pelo 的な形成）で語根が違う。西 pelo／伊 capello・capelli の対で覚える。",
+      "es": "Del latín pilus; el italiano dice capello, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "pelo",
+        "ja": "髪",
+        "es": "髪"
+      },
+      {
+        "word": "cabello",
+        "ja": "髪（改まった）",
+        "es": "髪（改まった）"
+      }
+    ],
+    "synonyms": [
+      "cabello"
+    ],
+    "equivalents": {
+      "en": [
+        "hair"
+      ],
+      "de": [
+        "Haar"
+      ],
+      "fr": [
+        "cheveux"
+      ],
+      "it": [
+        "capelli"
+      ],
+      "pt": [
+        "cabelo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pelo largo",
+        "ja": "長い髪"
+      },
+      {
+        "es": "cortarse el pelo",
+        "ja": "髪を切る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella tiene el pelo largo y rizado.",
+        "ja": "彼女は長くて巻き毛の髪をしています。"
+      },
+      {
+        "es": "Mañana voy a cortarme el pelo.",
+        "ja": "明日、髪を切りに行きます。"
+      }
+    ]
+  },
+  {
+    "id": "rubio",
+    "sid": "2026-00211",
+    "word": "rubio",
+    "ipa": "/ˈruβjo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. rubia / pl. rubios, rubias"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "金髪の、ブロンドの"
+      ],
+      "es": [
+        "De pelo dorado o claro."
+      ]
+    },
+    "nuance": {
+      "ja": "「金髪の人」は ser rubio/a、髪そのものは tener el pelo rubio。リスニング頻出。",
+      "es": "Es rubia; tiene el pelo rubio."
+    },
+    "etymology": {
+      "ja": "ラテン語 rubeus（赤みがかった）から意味がずれた語。イタリア語の金髪は biondo（ゲルマン系）で語根が違う。西 rubio／伊 biondo の対で覚える。",
+      "es": "Del latín rubeus; el italiano dice biondo, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "rubio",
+        "ja": "金髪",
+        "es": "金髪"
+      },
+      {
+        "word": "moreno",
+        "ja": "黒髪・浅黒い",
+        "es": "黒髪・浅黒い"
+      }
+    ],
+    "synonyms": [
+      "dorado"
+    ],
+    "equivalents": {
+      "en": [
+        "blond"
+      ],
+      "de": [
+        "blond"
+      ],
+      "fr": [
+        "blond"
+      ],
+      "it": [
+        "biondo"
+      ],
+      "pt": [
+        "loiro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pelo rubio",
+        "ja": "金髪"
+      },
+      {
+        "es": "una chica rubia",
+        "ja": "金髪の女の子"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La chica rubia de ojos azules es mi prima.",
+        "ja": "青い目の金髪の女の子はいとこです。"
+      },
+      {
+        "es": "Él es rubio y alto.",
+        "ja": "彼は金髪で背が高いです。"
+      }
+    ]
+  },
+  {
+    "id": "moreno",
+    "sid": "2026-00212",
+    "word": "moreno",
+    "ipa": "/moˈɾeno/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. morena / pl. morenos, morenas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "黒髪の、浅黒い、褐色の肌の"
+      ],
+      "es": [
+        "De pelo y piel oscuros."
+      ]
+    },
+    "nuance": {
+      "ja": "rubio の対義語として頻出。髪も肌も濃い色の人を指す。pelo moreno とも言う。",
+      "es": "Es morena, con los ojos marrones."
+    },
+    "etymology": {
+      "ja": "moro（ムーア人）＋ -eno で「ムーア人のような色」から。イタリア語 bruno（褐色）とは語根が違う。西 moreno／伊 bruno・moro の対で覚える。",
+      "es": "De moro; el italiano dice bruno, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "moreno",
+        "ja": "黒髪・浅黒い",
+        "es": "黒髪・浅黒い"
+      },
+      {
+        "word": "rubio",
+        "ja": "金髪",
+        "es": "金髪"
+      }
+    ],
+    "synonyms": [
+      "bronceado"
+    ],
+    "equivalents": {
+      "en": [
+        "dark-haired",
+        "dark-skinned"
+      ],
+      "de": [
+        "dunkelhaarig"
+      ],
+      "fr": [
+        "brun"
+      ],
+      "it": [
+        "bruno",
+        "moro"
+      ],
+      "pt": [
+        "moreno"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pelo moreno",
+        "ja": "黒い髪"
+      },
+      {
+        "es": "piel morena",
+        "ja": "褐色の肌"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi hermana es morena y tiene los ojos verdes.",
+        "ja": "姉は黒髪で緑の目をしています。"
+      },
+      {
+        "es": "En verano me pongo moreno.",
+        "ja": "夏になると日焼けして浅黒くなります。"
+      }
+    ]
+  },
+  {
+    "id": "pelirrojo",
+    "sid": "2026-00213",
+    "word": "pelirrojo",
+    "ipa": "/peliˈroxo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. pelirroja / pl. pelirrojos, pelirrojas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "赤毛の"
+      ],
+      "es": [
+        "De pelo rojo."
+      ]
+    },
+    "nuance": {
+      "ja": "pelo + rojo の合成語。名詞としても「赤毛の人」。",
+      "es": "Es pelirroja y tiene pecas."
+    },
+    "etymology": {
+      "ja": "pelo（髪）＋ rojo（赤）の合成。イタリア語は capelli rossi と分けて言うのが普通で、一語の合成語はない。",
+      "es": "De pelo y rojo; el italiano dice capelli rossi."
+    },
+    "minimal": [
+      {
+        "word": "pelirrojo",
+        "ja": "赤毛",
+        "es": "赤毛"
+      },
+      {
+        "word": "rubio",
+        "ja": "金髪",
+        "es": "金髪"
+      }
+    ],
+    "synonyms": [
+      "de pelo rojo"
+    ],
+    "equivalents": {
+      "en": [
+        "red-haired"
+      ],
+      "de": [
+        "rothaarig"
+      ],
+      "fr": [
+        "roux"
+      ],
+      "it": [
+        "dai capelli rossi"
+      ],
+      "pt": [
+        "ruivo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "una chica pelirroja",
+        "ja": "赤毛の女の子"
+      },
+      {
+        "es": "pelo pelirrojo",
+        "ja": "赤毛"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La actriz pelirroja tiene los ojos verdes.",
+        "ja": "その赤毛の女優は緑の目をしています。"
+      },
+      {
+        "es": "Mi amigo es pelirrojo y lleva gafas.",
+        "ja": "友達は赤毛で眼鏡をかけています。"
+      }
+    ]
+  },
+  {
+    "id": "liso",
+    "sid": "2026-00214",
+    "word": "liso",
+    "ipa": "/ˈliso/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. lisa / pl. lisos, lisas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "まっすぐな（髪）、滑らかな"
+      ],
+      "es": [
+        "Sin rizos ni ondas; suave."
+      ]
+    },
+    "nuance": {
+      "ja": "pelo liso はストレートヘア。rizado と対で覚える。",
+      "es": "Tiene el pelo liso y largo."
+    },
+    "etymology": {
+      "ja": "ラテン語系の「滑らか」から。イタリア語 liscio も同語源で、髪には capelli lisci と言う。",
+      "es": "Cognado del italiano liscio."
+    },
+    "minimal": [
+      {
+        "word": "liso",
+        "ja": "ストレート",
+        "es": "ストレート"
+      },
+      {
+        "word": "rizado",
+        "ja": "巻き毛",
+        "es": "巻き毛"
+      }
+    ],
+    "synonyms": [
+      "suave"
+    ],
+    "equivalents": {
+      "en": [
+        "straight",
+        "smooth"
+      ],
+      "de": [
+        "glatt"
+      ],
+      "fr": [
+        "lisse"
+      ],
+      "it": [
+        "liscio"
+      ],
+      "pt": [
+        "liso"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pelo liso",
+        "ja": "ストレートヘア"
+      },
+      {
+        "es": "piel lisa",
+        "ja": "滑らかな肌"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella tiene el pelo liso y negro.",
+        "ja": "彼女は黒くてまっすぐな髪をしています。"
+      },
+      {
+        "es": "Quiero el pelo liso, sin rizos.",
+        "ja": "巻き毛でなくストレートにしたいです。"
+      }
+    ]
+  },
+  {
+    "id": "rizado",
+    "sid": "2026-00215",
+    "word": "rizado",
+    "ipa": "/riˈθaðo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. rizada / pl. rizados, rizadas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "巻き毛の、カールした"
+      ],
+      "es": [
+        "Con rizos en el pelo."
+      ]
+    },
+    "nuance": {
+      "ja": "pelo rizado で巻き毛。liso と対。rizo は「巻き毛一房」。",
+      "es": "Tiene el pelo rizado y corto."
+    },
+    "etymology": {
+      "ja": "rizo（巻き毛）由来。イタリア語の巻き毛は riccio（riccio はハリネズミも）で語根が違う。西 rizado／伊 riccio の対で覚える。",
+      "es": "De rizo; el italiano dice riccio, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "rizado",
+        "ja": "巻き毛",
+        "es": "巻き毛"
+      },
+      {
+        "word": "liso",
+        "ja": "ストレート",
+        "es": "ストレート"
+      }
+    ],
+    "synonyms": [
+      "ondulado"
+    ],
+    "equivalents": {
+      "en": [
+        "curly"
+      ],
+      "de": [
+        "lockig"
+      ],
+      "fr": [
+        "bouclé"
+      ],
+      "it": [
+        "riccio"
+      ],
+      "pt": [
+        "cacheado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pelo rizado",
+        "ja": "巻き毛"
+      },
+      {
+        "es": "pelo ondulado",
+        "ja": "ウェーブのかかった髪"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El niño tiene el pelo rizado y rubio.",
+        "ja": "その男の子は金色の巻き毛です。"
+      },
+      {
+        "es": "Mi pelo es rizado cuando llueve.",
+        "ja": "雨の日は髪が巻いてしまいます。"
+      }
+    ]
+  },
+  {
+    "id": "largo",
+    "sid": "2026-00216",
+    "word": "largo",
+    "ipa": "/ˈlaɾɣo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. larga / pl. largos, largas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "長い"
+      ],
+      "es": [
+        "De mucha longitud o duración."
+      ]
+    },
+    "nuance": {
+      "ja": "pelo largo（長い髪）のほか、時間にも使う（un viaje largo）。",
+      "es": "Tiene el pelo largo hasta la espalda."
+    },
+    "etymology": {
+      "ja": "ラテン語 largus（豊富な・広い）から意味がずれた語。イタリア語の「長い」は lungo（longus 由来）で語根が違う。西 largo／伊 lungo の対で覚える。伊 largo は「広い」。",
+      "es": "Del latín largus; el italiano dice lungo, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "largo",
+        "ja": "長い",
+        "es": "長い"
+      },
+      {
+        "word": "corto",
+        "ja": "短い",
+        "es": "短い"
+      }
+    ],
+    "synonyms": [
+      "extenso"
+    ],
+    "equivalents": {
+      "en": [
+        "long"
+      ],
+      "de": [
+        "lang"
+      ],
+      "fr": [
+        "long"
+      ],
+      "it": [
+        "lungo"
+      ],
+      "pt": [
+        "longo",
+        "comprido"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pelo largo",
+        "ja": "長い髪"
+      },
+      {
+        "es": "un viaje largo",
+        "ja": "長い旅行"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella tiene el pelo largo y liso.",
+        "ja": "彼女は長くてまっすぐな髪をしています。"
+      },
+      {
+        "es": "El examen fue muy largo.",
+        "ja": "試験はとても長かったです。"
+      }
+    ]
+  },
+  {
+    "id": "corto",
+    "sid": "2026-00217",
+    "word": "corto",
+    "ipa": "/ˈkoɾto/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. corta / pl. cortos, cortas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "短い"
+      ],
+      "es": [
+        "De poca longitud o duración."
+      ]
+    },
+    "nuance": {
+      "ja": "pelo corto（短い髪）。背の低さには bajo を使う（corto de estatura とも）。",
+      "es": "Lleva el pelo corto."
+    },
+    "etymology": {
+      "ja": "ラテン語 curtus（切り詰めた）から。イタリア語 corto も同語源でほぼ同じ形。",
+      "es": "Del latín curtus; el italiano corto es cognado."
+    },
+    "minimal": [
+      {
+        "word": "corto",
+        "ja": "短い",
+        "es": "短い"
+      },
+      {
+        "word": "largo",
+        "ja": "長い",
+        "es": "長い"
+      }
+    ],
+    "synonyms": [
+      "breve"
+    ],
+    "equivalents": {
+      "en": [
+        "short"
+      ],
+      "de": [
+        "kurz"
+      ],
+      "fr": [
+        "court"
+      ],
+      "it": [
+        "corto"
+      ],
+      "pt": [
+        "curto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pelo corto",
+        "ja": "短い髪"
+      },
+      {
+        "es": "una falda corta",
+        "ja": "短いスカート"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi hermano lleva el pelo corto y barba.",
+        "ja": "兄は短髪で髭を生やしています。"
+      },
+      {
+        "es": "Es un texto corto y fácil.",
+        "ja": "短くて易しい文章です。"
+      }
+    ]
+  },
+  {
+    "id": "barba",
+    "sid": "2026-00218",
+    "word": "barba",
+    "ipa": "/ˈβaɾβa/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "barbas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "あご髭、髭"
+      ],
+      "es": [
+        "Pelo que crece en la barbilla y las mejillas."
+      ]
+    },
+    "nuance": {
+      "ja": "「髭を生やしている」は llevar barba / tener barba。容姿描写の定番。",
+      "es": "Lleva barba y gafas."
+    },
+    "etymology": {
+      "ja": "ラテン語 barba から。イタリア語 barba も同語源で同じ形。",
+      "es": "Del latín barba; el italiano barba es cognado."
+    },
+    "minimal": [
+      {
+        "word": "barba",
+        "ja": "あご髭",
+        "es": "あご髭"
+      },
+      {
+        "word": "bigote",
+        "ja": "口髭",
+        "es": "口髭"
+      }
+    ],
+    "synonyms": [
+      "barbilla"
+    ],
+    "equivalents": {
+      "en": [
+        "beard"
+      ],
+      "de": [
+        "Bart"
+      ],
+      "fr": [
+        "barbe"
+      ],
+      "it": [
+        "barba"
+      ],
+      "pt": [
+        "barba"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "llevar barba",
+        "ja": "髭を生やしている"
+      },
+      {
+        "es": "afeitarse la barba",
+        "ja": "髭を剃る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El hombre de la barba gris es mi profesor.",
+        "ja": "白髪混じりの髭の男性は私の先生です。"
+      },
+      {
+        "es": "Mi padre lleva barba desde joven.",
+        "ja": "父は若い頃から髭を生やしています。"
+      }
+    ]
+  },
+  {
+    "id": "bigote",
+    "sid": "2026-00219",
+    "word": "bigote",
+    "ipa": "/biˈɣote/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "bigotes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "口髭"
+      ],
+      "es": [
+        "Pelo sobre el labio superior."
+      ]
+    },
+    "nuance": {
+      "ja": "単数形で口髭全体を指す。llevar bigote で「口髭を生やしている」。",
+      "es": "Tiene bigote y el pelo corto."
+    },
+    "etymology": {
+      "ja": "ドイツ語系（古い Bei Gott の誓い言葉説など）からの借用とされる。イタリア語の口髭は baffi で語根が違う。西 bigote／伊 baffi の対で覚える。",
+      "es": "Préstamo germánico; el italiano dice baffi, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "bigote",
+        "ja": "口髭",
+        "es": "口髭"
+      },
+      {
+        "word": "barba",
+        "ja": "あご髭",
+        "es": "あご髭"
+      }
+    ],
+    "synonyms": [
+      "mostacho"
+    ],
+    "equivalents": {
+      "en": [
+        "moustache"
+      ],
+      "de": [
+        "Schnurrbart"
+      ],
+      "fr": [
+        "moustache"
+      ],
+      "it": [
+        "baffi"
+      ],
+      "pt": [
+        "bigode"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "llevar bigote",
+        "ja": "口髭を生やしている"
+      },
+      {
+        "es": "bigote negro",
+        "ja": "黒い口髭"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El camarero tiene bigote y es muy amable.",
+        "ja": "そのウェイターは口髭を生やしていて、とても親切です。"
+      },
+      {
+        "es": "En la foto, mi abuelo lleva bigote.",
+        "ja": "写真の中で祖父は口髭を生やしています。"
+      }
+    ]
+  },
+  {
+    "id": "gafas",
+    "sid": "2026-00220",
+    "word": "gafas",
+    "ipa": "/ˈɡafas/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "gafas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "眼鏡"
+      ],
+      "es": [
+        "Instrumento con cristales para ver mejor."
+      ]
+    },
+    "nuance": {
+      "ja": "常に複数形 las gafas。「眼鏡をかけている」は llevar gafas。サングラスは gafas de sol。",
+      "es": "Lleva gafas; gafas de sol."
+    },
+    "etymology": {
+      "ja": "語源は諸説あり（アラビア語系とも）。イタリア語の眼鏡は occhiali（occhio 目由来）で語根が違う。西 gafas／伊 occhiali の対で覚える。",
+      "es": "Origen discutido; el italiano dice occhiali, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "gafas",
+        "ja": "眼鏡",
+        "es": "眼鏡"
+      },
+      {
+        "word": "ojos",
+        "ja": "目",
+        "es": "目"
+      }
+    ],
+    "synonyms": [
+      "lentes"
+    ],
+    "equivalents": {
+      "en": [
+        "glasses"
+      ],
+      "de": [
+        "Brille"
+      ],
+      "fr": [
+        "lunettes"
+      ],
+      "it": [
+        "occhiali"
+      ],
+      "pt": [
+        "óculos"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "llevar gafas",
+        "ja": "眼鏡をかけている"
+      },
+      {
+        "es": "gafas de sol",
+        "ja": "サングラス"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La chica de gafas es mi compañera.",
+        "ja": "眼鏡の女の子は私の同級生です。"
+      },
+      {
+        "es": "No veo bien sin gafas.",
+        "ja": "眼鏡なしではよく見えません。"
+      }
+    ]
+  },
+  {
+    "id": "cara",
+    "sid": "2026-00221",
+    "word": "cara",
+    "ipa": "/ˈkaɾa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "caras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "顔"
+      ],
+      "es": [
+        "Parte delantera de la cabeza."
+      ]
+    },
+    "nuance": {
+      "ja": "「顔が丸い」などは tener la cara redonda。表情にも使う。",
+      "es": "Tiene la cara redonda y los ojos grandes."
+    },
+    "etymology": {
+      "ja": "ギリシア語 kára（頭）→ ラテン語 cara から。イタリア語の顔は faccia（facies 由来）で語根が違う。西 cara／伊 faccia の対で覚える。伊 caro は「親愛なる・高い」。",
+      "es": "Del griego kára; el italiano dice faccia, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "cara",
+        "ja": "顔",
+        "es": "顔"
+      },
+      {
+        "word": "cabeza",
+        "ja": "頭",
+        "es": "頭"
+      }
+    ],
+    "synonyms": [
+      "rostro"
+    ],
+    "equivalents": {
+      "en": [
+        "face"
+      ],
+      "de": [
+        "Gesicht"
+      ],
+      "fr": [
+        "visage"
+      ],
+      "it": [
+        "faccia"
+      ],
+      "pt": [
+        "cara",
+        "rosto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "cara redonda",
+        "ja": "丸顔"
+      },
+      {
+        "es": "lavarse la cara",
+        "ja": "顔を洗う"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella tiene la cara pequeña y los ojos azules.",
+        "ja": "彼女は小顔で青い目をしています。"
+      },
+      {
+        "es": "Me lavo la cara con agua fría.",
+        "ja": "冷たい水で顔を洗います。"
+      }
+    ]
+  },
+  {
+    "id": "nariz",
+    "sid": "2026-00222",
+    "word": "nariz",
+    "ipa": "/naˈɾiθ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "narices"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "鼻"
+      ],
+      "es": [
+        "Órgano del olfato en la cara."
+      ]
+    },
+    "nuance": {
+      "ja": "複数形は narices。容姿では nariz pequeña / grande のように使う。",
+      "es": "Tiene la nariz pequeña."
+    },
+    "etymology": {
+      "ja": "ラテン語 naris（鼻の穴）系から。イタリア語 naso も同語源（nasus）で、語形は離れているが同根。",
+      "es": "Del latín naris; el italiano naso es cognado."
+    },
+    "minimal": [
+      {
+        "word": "nariz",
+        "ja": "鼻",
+        "es": "鼻"
+      },
+      {
+        "word": "boca",
+        "ja": "口",
+        "es": "口"
+      }
+    ],
+    "synonyms": [
+      "olfato"
+    ],
+    "equivalents": {
+      "en": [
+        "nose"
+      ],
+      "de": [
+        "Nase"
+      ],
+      "fr": [
+        "nez"
+      ],
+      "it": [
+        "naso"
+      ],
+      "pt": [
+        "nariz"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "nariz pequeña",
+        "ja": "小さい鼻"
+      },
+      {
+        "es": "sonarse la nariz",
+        "ja": "鼻をかむ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El niño tiene la nariz roja por el frío.",
+        "ja": "その子は寒さで鼻が赤くなっています。"
+      },
+      {
+        "es": "Tiene una nariz larga y fina.",
+        "ja": "彼は長くて細い鼻をしています。"
+      }
+    ]
+  },
+  {
+    "id": "boca",
+    "sid": "2026-00223",
+    "word": "boca",
+    "ipa": "/ˈboka/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "bocas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "口"
+      ],
+      "es": [
+        "Parte de la cara para comer y hablar."
+      ]
+    },
+    "nuance": {
+      "ja": "boca grande / pequeña。地下鉄の入口も boca de metro と言う。",
+      "es": "Tiene la boca grande y sonríe mucho."
+    },
+    "etymology": {
+      "ja": "ラテン語 bucca（頬）から意味がずれた語。イタリア語 bocca も同語源でほぼ同じ形。",
+      "es": "Del latín bucca; el italiano bocca es cognado."
+    },
+    "minimal": [
+      {
+        "word": "boca",
+        "ja": "口",
+        "es": "口"
+      },
+      {
+        "word": "labios",
+        "ja": "唇",
+        "es": "唇"
+      }
+    ],
+    "synonyms": [
+      "labios"
+    ],
+    "equivalents": {
+      "en": [
+        "mouth"
+      ],
+      "de": [
+        "Mund"
+      ],
+      "fr": [
+        "bouche"
+      ],
+      "it": [
+        "bocca"
+      ],
+      "pt": [
+        "boca"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "abrir la boca",
+        "ja": "口を開ける"
+      },
+      {
+        "es": "boca de metro",
+        "ja": "地下鉄の入口"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Abre la boca, por favor.",
+        "ja": "口を開けてください。"
+      },
+      {
+        "es": "Tiene la boca pequeña y los labios rojos.",
+        "ja": "彼女は小さい口で赤い唇をしています。"
+      }
+    ]
+  },
+  {
+    "id": "oreja",
+    "sid": "2026-00224",
+    "word": "oreja",
+    "ipa": "/oˈɾexa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "orejas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "耳"
+      ],
+      "es": [
+        "Órgano del oído, parte externa."
+      ]
+    },
+    "nuance": {
+      "ja": "外側の耳が oreja、聴覚そのものは oído。容姿では orejas grandes など。",
+      "es": "Tiene las orejas pequeñas."
+    },
+    "etymology": {
+      "ja": "ラテン語 auricula（小さな耳）から。イタリア語 orecchio も同語源（auriculum）で、語形は離れているが同根。",
+      "es": "Del latín auricula; el italiano orecchio es cognado."
+    },
+    "minimal": [
+      {
+        "word": "oreja",
+        "ja": "耳（外側）",
+        "es": "耳（外側）"
+      },
+      {
+        "word": "oído",
+        "ja": "聴覚・内耳",
+        "es": "聴覚・内耳"
+      }
+    ],
+    "synonyms": [
+      "oído"
+    ],
+    "equivalents": {
+      "en": [
+        "ear"
+      ],
+      "de": [
+        "Ohr"
+      ],
+      "fr": [
+        "oreille"
+      ],
+      "it": [
+        "orecchio"
+      ],
+      "pt": [
+        "orelha"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "orejas grandes",
+        "ja": "大きい耳"
+      },
+      {
+        "es": "pendientes en las orejas",
+        "ja": "耳のイヤリング"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Lleva pendientes en las orejas.",
+        "ja": "彼女は耳にイヤリングをしています。"
+      },
+      {
+        "es": "El perro tiene las orejas largas.",
+        "ja": "その犬は長い耳をしています。"
+      }
+    ]
+  },
+  {
+    "id": "cuello",
+    "sid": "2026-00225",
+    "word": "cuello",
+    "ipa": "/ˈkweʝo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "cuellos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "首",
+        "襟"
+      ],
+      "es": [
+        "Parte del cuerpo entre la cabeza y el tronco."
+      ]
+    },
+    "nuance": {
+      "ja": "体の首も服の襟も cuello。cuello largo で「首が長い」。",
+      "es": "Tiene el cuello largo."
+    },
+    "etymology": {
+      "ja": "ラテン語 collum（首）から。イタリア語 collo も同語源で、ue／o の対応が見える。",
+      "es": "Del latín collum; el italiano collo es cognado."
+    },
+    "minimal": [
+      {
+        "word": "cuello",
+        "ja": "首",
+        "es": "首"
+      },
+      {
+        "word": "cabeza",
+        "ja": "頭",
+        "es": "頭"
+      }
+    ],
+    "synonyms": [
+      "garganta"
+    ],
+    "equivalents": {
+      "en": [
+        "neck"
+      ],
+      "de": [
+        "Hals"
+      ],
+      "fr": [
+        "cou"
+      ],
+      "it": [
+        "collo"
+      ],
+      "pt": [
+        "pescoço"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "cuello largo",
+        "ja": "長い首"
+      },
+      {
+        "es": "dolor de cuello",
+        "ja": "首の痛み"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Me duele el cuello.",
+        "ja": "首が痛いです。"
+      },
+      {
+        "es": "Ella tiene el cuello largo y fino.",
+        "ja": "彼女は長くて細い首をしています。"
+      }
+    ]
+  },
+  {
+    "id": "hombro",
+    "sid": "2026-00226",
+    "word": "hombro",
+    "ipa": "/ˈombɾo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "hombros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "肩"
+      ],
+      "es": [
+        "Parte del cuerpo donde empieza el brazo."
+      ]
+    },
+    "nuance": {
+      "ja": "hombros anchos（肩幅が広い）は体型描写の定番。",
+      "es": "Es alto y tiene los hombros anchos."
+    },
+    "etymology": {
+      "ja": "ラテン語 humerus（上腕・肩）から。イタリア語の肩は spalla（spatula 由来）で語根が違う。西 hombro／伊 spalla の対で覚える。",
+      "es": "Del latín humerus; el italiano dice spalla, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "hombro",
+        "ja": "肩",
+        "es": "肩"
+      },
+      {
+        "word": "brazo",
+        "ja": "腕",
+        "es": "腕"
+      }
+    ],
+    "synonyms": [
+      "espalda"
+    ],
+    "equivalents": {
+      "en": [
+        "shoulder"
+      ],
+      "de": [
+        "Schulter"
+      ],
+      "fr": [
+        "épaule"
+      ],
+      "it": [
+        "spalla"
+      ],
+      "pt": [
+        "ombro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hombros anchos",
+        "ja": "広い肩幅"
+      },
+      {
+        "es": "dolor de hombro",
+        "ja": "肩の痛み"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El deportista tiene los hombros anchos.",
+        "ja": "そのスポーツ選手は肩幅が広いです。"
+      },
+      {
+        "es": "Lleva la mochila al hombro.",
+        "ja": "彼はリュックを肩にかけています。"
+      }
+    ]
+  },
+  {
+    "id": "brazo",
+    "sid": "2026-00227",
+    "word": "brazo",
+    "ipa": "/ˈbɾaθo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "brazos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "腕"
+      ],
+      "es": [
+        "Parte del cuerpo desde el hombro hasta la mano."
+      ]
+    },
+    "nuance": {
+      "ja": "brazos largos / fuertes。抱擁 abrazo も同系の語。",
+      "es": "Tiene los brazos largos."
+    },
+    "etymology": {
+      "ja": "ラテン語 bracchium（腕）から。イタリア語 braccio も同語源で、複数形は不規則な braccia。",
+      "es": "Del latín bracchium; el italiano braccio es cognado."
+    },
+    "minimal": [
+      {
+        "word": "brazo",
+        "ja": "腕",
+        "es": "腕"
+      },
+      {
+        "word": "mano",
+        "ja": "手",
+        "es": "手"
+      }
+    ],
+    "synonyms": [
+      "antebrazo"
+    ],
+    "equivalents": {
+      "en": [
+        "arm"
+      ],
+      "de": [
+        "Arm"
+      ],
+      "fr": [
+        "bras"
+      ],
+      "it": [
+        "braccio"
+      ],
+      "pt": [
+        "braço"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "brazos fuertes",
+        "ja": "力強い腕"
+      },
+      {
+        "es": "en brazos",
+        "ja": "抱いて"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tiene los brazos fuertes porque hace deporte.",
+        "ja": "スポーツをしているので腕が力強いです。"
+      },
+      {
+        "es": "La madre lleva al niño en brazos.",
+        "ja": "母親は子供を抱いています。"
+      }
+    ]
+  },
+  {
+    "id": "pierna",
+    "sid": "2026-00228",
+    "word": "pierna",
+    "ipa": "/ˈpjeɾna/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "piernas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "脚"
+      ],
+      "es": [
+        "Parte del cuerpo desde la cadera hasta el pie."
+      ]
+    },
+    "nuance": {
+      "ja": "piernas largas は容姿描写の定番。足首から先は pie。",
+      "es": "Tiene las piernas largas."
+    },
+    "etymology": {
+      "ja": "ラテン語 perna（太もも・脚）から。イタリア語の脚は gamba（後期ラテン語 gamba）で語根が違う。西 pierna／伊 gamba の対で覚える。",
+      "es": "Del latín perna; el italiano dice gamba, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "pierna",
+        "ja": "脚",
+        "es": "脚"
+      },
+      {
+        "word": "pie",
+        "ja": "足",
+        "es": "足"
+      }
+    ],
+    "synonyms": [
+      "muslo"
+    ],
+    "equivalents": {
+      "en": [
+        "leg"
+      ],
+      "de": [
+        "Bein"
+      ],
+      "fr": [
+        "jambe"
+      ],
+      "it": [
+        "gamba"
+      ],
+      "pt": [
+        "perna"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "piernas largas",
+        "ja": "長い脚"
+      },
+      {
+        "es": "dolor de pierna",
+        "ja": "脚の痛み"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella es alta y tiene las piernas largas.",
+        "ja": "彼女は背が高くて脚が長いです。"
+      },
+      {
+        "es": "Me duelen las piernas después de correr.",
+        "ja": "走った後で脚が痛いです。"
+      }
+    ]
+  },
+  {
+    "id": "dedo",
+    "sid": "2026-00229",
+    "word": "dedo",
+    "ipa": "/ˈdeðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "dedos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "指"
+      ],
+      "es": [
+        "Cada una de las partes al final de la mano o del pie."
+      ]
+    },
+    "nuance": {
+      "ja": "dedo de la mano / del pie。親指は dedo gordo / pulgar。",
+      "es": "Tiene los dedos largos."
+    },
+    "etymology": {
+      "ja": "ラテン語 digitus（指）から。イタリア語 dito も同語源で、複数形は dita。",
+      "es": "Del latín digitus; el italiano dito es cognado."
+    },
+    "minimal": [
+      {
+        "word": "dedo",
+        "ja": "指",
+        "es": "指"
+      },
+      {
+        "word": "mano",
+        "ja": "手",
+        "es": "手"
+      }
+    ],
+    "synonyms": [
+      "pulgar"
+    ],
+    "equivalents": {
+      "en": [
+        "finger"
+      ],
+      "de": [
+        "Finger"
+      ],
+      "fr": [
+        "doigt"
+      ],
+      "it": [
+        "dito"
+      ],
+      "pt": [
+        "dedo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "dedos largos",
+        "ja": "長い指"
+      },
+      {
+        "es": "dedo gordo",
+        "ja": "親指"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Toca el piano con dedos largos y finos.",
+        "ja": "長くて細い指でピアノを弾きます。"
+      },
+      {
+        "es": "Me corté un dedo con el cuchillo.",
+        "ja": "包丁で指を切りました。"
+      }
+    ]
+  },
+  {
+    "id": "espalda",
+    "sid": "2026-00230",
+    "word": "espalda",
+    "ipa": "/esˈpalda/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "espaldas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "背中"
+      ],
+      "es": [
+        "Parte posterior del cuerpo."
+      ]
+    },
+    "nuance": {
+      "ja": "dolor de espalda は頻出。de espaldas は「後ろ向きに」。",
+      "es": "Me duele la espalda."
+    },
+    "etymology": {
+      "ja": "後期ラテン語 spatula（肩甲骨）系から。イタリア語の背中は schiena（ゲルマン系）で語根が違う。西 espalda／伊 schiena の対で覚える。伊 spalla は「肩」。",
+      "es": "De spatula; el italiano dice schiena, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "espalda",
+        "ja": "背中",
+        "es": "背中"
+      },
+      {
+        "word": "pecho",
+        "ja": "胸",
+        "es": "胸"
+      }
+    ],
+    "synonyms": [
+      "dorso"
+    ],
+    "equivalents": {
+      "en": [
+        "back"
+      ],
+      "de": [
+        "Rücken"
+      ],
+      "fr": [
+        "dos"
+      ],
+      "it": [
+        "schiena"
+      ],
+      "pt": [
+        "costas"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "dolor de espalda",
+        "ja": "背中・腰の痛み"
+      },
+      {
+        "es": "de espaldas",
+        "ja": "後ろ向きに"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Trabajo sentado y me duele la espalda.",
+        "ja": "座り仕事で背中が痛いです。"
+      },
+      {
+        "es": "Tiene el pelo largo hasta la espalda.",
+        "ja": "髪が背中まで伸びています。"
+      }
+    ]
+  },
+  {
+    "id": "piel",
+    "sid": "2026-00231",
+    "word": "piel",
+    "ipa": "/pjel/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "pieles"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "肌、皮膚"
+      ],
+      "es": [
+        "Capa que cubre el cuerpo."
+      ]
+    },
+    "nuance": {
+      "ja": "piel morena / clara / suave と容姿・肌質の描写に使う。",
+      "es": "Tiene la piel morena y suave."
+    },
+    "etymology": {
+      "ja": "ラテン語 pellis（皮）から。イタリア語 pelle も同語源でほぼ同じ形。",
+      "es": "Del latín pellis; el italiano pelle es cognado."
+    },
+    "minimal": [
+      {
+        "word": "piel",
+        "ja": "肌",
+        "es": "肌"
+      },
+      {
+        "word": "cara",
+        "ja": "顔",
+        "es": "顔"
+      }
+    ],
+    "synonyms": [
+      "cutis"
+    ],
+    "equivalents": {
+      "en": [
+        "skin"
+      ],
+      "de": [
+        "Haut"
+      ],
+      "fr": [
+        "peau"
+      ],
+      "it": [
+        "pelle"
+      ],
+      "pt": [
+        "pele"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "piel morena",
+        "ja": "褐色の肌"
+      },
+      {
+        "es": "piel suave",
+        "ja": "滑らかな肌"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella tiene la piel clara y los ojos azules.",
+        "ja": "彼女は色白で青い目をしています。"
+      },
+      {
+        "es": "En verano cuido mi piel del sol.",
+        "ja": "夏は日差しから肌を守ります。"
+      }
+    ]
+  },
+  {
+    "id": "diente",
+    "sid": "2026-00232",
+    "word": "diente",
+    "ipa": "/ˈdjente/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "dientes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "歯"
+      ],
+      "es": [
+        "Pieza dura en la boca para masticar."
+      ]
+    },
+    "nuance": {
+      "ja": "dientes blancos は笑顔の描写に。歯磨きは cepillarse los dientes。",
+      "es": "Tiene los dientes blancos."
+    },
+    "etymology": {
+      "ja": "ラテン語 dens, dentis（歯）から。イタリア語 dente も同語源でほぼ同じ形（ie／e の対応）。",
+      "es": "Del latín dens; el italiano dente es cognado."
+    },
+    "minimal": [
+      {
+        "word": "diente",
+        "ja": "歯",
+        "es": "歯"
+      },
+      {
+        "word": "boca",
+        "ja": "口",
+        "es": "口"
+      }
+    ],
+    "synonyms": [
+      "muela"
+    ],
+    "equivalents": {
+      "en": [
+        "tooth"
+      ],
+      "de": [
+        "Zahn"
+      ],
+      "fr": [
+        "dent"
+      ],
+      "it": [
+        "dente"
+      ],
+      "pt": [
+        "dente"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "dientes blancos",
+        "ja": "白い歯"
+      },
+      {
+        "es": "dolor de dientes",
+        "ja": "歯痛"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Sonríe y se ven sus dientes blancos.",
+        "ja": "微笑むと白い歯が見えます。"
+      },
+      {
+        "es": "Me cepillo los dientes tres veces al día.",
+        "ja": "1日3回歯を磨きます。"
+      }
+    ]
+  },
+  {
+    "id": "alto",
+    "sid": "2026-00233",
+    "word": "alto",
+    "ipa": "/ˈalto/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. alta / pl. altos, altas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "背が高い",
+        "高い"
+      ],
+      "es": [
+        "De mucha estatura o altura."
+      ]
+    },
+    "nuance": {
+      "ja": "人の背丈は ser alto/a。物の高さにも使う。",
+      "es": "Es alta y delgada."
+    },
+    "etymology": {
+      "ja": "ラテン語 altus（高い）から。イタリア語 alto も同語源で同じ形。",
+      "es": "Del latín altus; el italiano alto es cognado."
+    },
+    "minimal": [
+      {
+        "word": "alto",
+        "ja": "背が高い",
+        "es": "背が高い"
+      },
+      {
+        "word": "bajo",
+        "ja": "背が低い",
+        "es": "背が低い"
+      }
+    ],
+    "synonyms": [
+      "elevado"
+    ],
+    "equivalents": {
+      "en": [
+        "tall",
+        "high"
+      ],
+      "de": [
+        "groß",
+        "hoch"
+      ],
+      "fr": [
+        "grand",
+        "haut"
+      ],
+      "it": [
+        "alto"
+      ],
+      "pt": [
+        "alto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "muy alto",
+        "ja": "とても背が高い"
+      },
+      {
+        "es": "un edificio alto",
+        "ja": "高い建物"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi hermano es alto y tiene el pelo corto.",
+        "ja": "兄は背が高くて短髪です。"
+      },
+      {
+        "es": "¿Cuánto mides? Soy alto, un metro ochenta.",
+        "ja": "身長はどれくらい？180センチで背が高い方です。"
+      }
+    ]
+  },
+  {
+    "id": "bajo",
+    "sid": "2026-00234",
+    "word": "bajo",
+    "ipa": "/ˈbaxo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. baja / pl. bajos, bajas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "背が低い",
+        "低い"
+      ],
+      "es": [
+        "De poca estatura o altura."
+      ]
+    },
+    "nuance": {
+      "ja": "alto の対義語。声が小さい・音が低いにも使う（en voz baja 小声で）。",
+      "es": "Es bajo pero fuerte."
+    },
+    "etymology": {
+      "ja": "後期ラテン語 bassus（低い・太い）から。イタリア語 basso も同語源でほぼ同じ形。",
+      "es": "Del latín bassus; el italiano basso es cognado."
+    },
+    "minimal": [
+      {
+        "word": "bajo",
+        "ja": "背が低い",
+        "es": "背が低い"
+      },
+      {
+        "word": "alto",
+        "ja": "背が高い",
+        "es": "背が高い"
+      }
+    ],
+    "synonyms": [
+      "pequeño"
+    ],
+    "equivalents": {
+      "en": [
+        "short",
+        "low"
+      ],
+      "de": [
+        "klein",
+        "niedrig"
+      ],
+      "fr": [
+        "petit",
+        "bas"
+      ],
+      "it": [
+        "basso"
+      ],
+      "pt": [
+        "baixo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en voz baja",
+        "ja": "小声で"
+      },
+      {
+        "es": "un hombre bajo",
+        "ja": "背の低い男性"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella es baja y tiene el pelo largo.",
+        "ja": "彼女は背が低くて髪が長いです。"
+      },
+      {
+        "es": "Habla en voz baja, por favor.",
+        "ja": "小声で話してください。"
+      }
+    ]
+  },
+  {
+    "id": "delgado",
+    "sid": "2026-00235",
+    "word": "delgado",
+    "ipa": "/delˈɣaðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. delgada / pl. delgados, delgadas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "痩せている、ほっそりした"
+      ],
+      "es": [
+        "De cuerpo fino, con poca grasa."
+      ]
+    },
+    "nuance": {
+      "ja": "gordo の対義語で、好意的な「スリム」。flaco はやや否定的。",
+      "es": "Es alta y delgada."
+    },
+    "etymology": {
+      "ja": "ラテン語 delicatus（繊細な）系から。イタリア語の「痩せた」は magro（macer 由来）で語根が違う。西 delgado／伊 magro の対で覚える。",
+      "es": "De delicatus; el italiano dice magro, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "delgado",
+        "ja": "ほっそりした",
+        "es": "ほっそりした"
+      },
+      {
+        "word": "gordo",
+        "ja": "太った",
+        "es": "太った"
+      }
+    ],
+    "synonyms": [
+      "flaco",
+      "fino"
+    ],
+    "equivalents": {
+      "en": [
+        "slim",
+        "thin"
+      ],
+      "de": [
+        "schlank",
+        "dünn"
+      ],
+      "fr": [
+        "mince"
+      ],
+      "it": [
+        "magro"
+      ],
+      "pt": [
+        "magro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "muy delgado",
+        "ja": "とても痩せている"
+      },
+      {
+        "es": "cintura delgada",
+        "ja": "細い腰"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La modelo es alta y delgada.",
+        "ja": "そのモデルは背が高くてほっそりしています。"
+      },
+      {
+        "es": "Está más delgado porque hace deporte.",
+        "ja": "スポーツをしているので痩せてきました。"
+      }
+    ]
+  },
+  {
+    "id": "gordo",
+    "sid": "2026-00236",
+    "word": "gordo",
+    "ipa": "/ˈɣoɾðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. gorda / pl. gordos, gordas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "太った、太っている"
+      ],
+      "es": [
+        "Con mucha grasa en el cuerpo."
+      ]
+    },
+    "nuance": {
+      "ja": "delgado の対義語。人に直接言うと失礼なことも。名詞で「太った人」とも。",
+      "es": "El gato está gordo."
+    },
+    "etymology": {
+      "ja": "ラテン語 gurdus（鈍い・太い）系から。イタリア語の「太った」は grasso（crassus 由来）で語根が違う。西 gordo／伊 grasso の対で覚える。",
+      "es": "Del latín gurdus; el italiano dice grasso, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "gordo",
+        "ja": "太った",
+        "es": "太った"
+      },
+      {
+        "word": "delgado",
+        "ja": "痩せた",
+        "es": "痩せた"
+      }
+    ],
+    "synonyms": [
+      "grueso"
+    ],
+    "equivalents": {
+      "en": [
+        "fat"
+      ],
+      "de": [
+        "dick"
+      ],
+      "fr": [
+        "gros"
+      ],
+      "it": [
+        "grasso"
+      ],
+      "pt": [
+        "gordo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar gordo",
+        "ja": "太っている（状態）"
+      },
+      {
+        "es": "un gato gordo",
+        "ja": "太った猫"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Nuestro perro está un poco gordo.",
+        "ja": "うちの犬は少し太っています。"
+      },
+      {
+        "es": "De niño era gordo, ahora es delgado.",
+        "ja": "子供の頃は太っていましたが、今は痩せています。"
+      }
+    ]
+  },
+  {
+    "id": "joven",
+    "sid": "2026-00237",
+    "word": "joven",
+    "ipa": "/ˈxoβen/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "男女同形 pl. jóvenes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "若い"
+      ],
+      "es": [
+        "De poca edad."
+      ]
+    },
+    "nuance": {
+      "ja": "男女同形、複数形 jóvenes（アクセント移動）。名詞では「若者」。",
+      "es": "Es joven y tiene el pelo largo."
+    },
+    "etymology": {
+      "ja": "ラテン語 iuvenis（若者）から。イタリア語 giovane も同語源で、語形は離れているが同根。",
+      "es": "Del latín iuvenis; el italiano giovane es cognado."
+    },
+    "minimal": [
+      {
+        "word": "joven",
+        "ja": "若い",
+        "es": "若い"
+      },
+      {
+        "word": "viejo",
+        "ja": "年老いた",
+        "es": "年老いた"
+      }
+    ],
+    "synonyms": [
+      "juvenil"
+    ],
+    "equivalents": {
+      "en": [
+        "young"
+      ],
+      "de": [
+        "jung"
+      ],
+      "fr": [
+        "jeune"
+      ],
+      "it": [
+        "giovane"
+      ],
+      "pt": [
+        "jovem"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "muy joven",
+        "ja": "とても若い"
+      },
+      {
+        "es": "gente joven",
+        "ja": "若い人たち"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La profesora es joven y lleva gafas.",
+        "ja": "その先生は若くて眼鏡をかけています。"
+      },
+      {
+        "es": "Parece más joven de lo que es.",
+        "ja": "実際の年齢より若く見えます。"
+      }
+    ]
+  },
+  {
+    "id": "guapo",
+    "sid": "2026-00238",
+    "word": "guapo",
+    "ipa": "/ˈɡwapo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. guapa / pl. guapos, guapas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ハンサムな、美しい（容姿）"
+      ],
+      "es": [
+        "De aspecto agradable, atractivo."
+      ]
+    },
+    "nuance": {
+      "ja": "男女どちらにも使う容姿の褒め言葉。物には bonito を使うことが多い。",
+      "es": "Es guapo, alto y moreno."
+    },
+    "etymology": {
+      "ja": "語源は諸説あり（俗ラテン語系とも）。イタリア語の「美しい」は bello（bellus 由来）で語根が違う。西 guapo／伊 bello の対で覚える。",
+      "es": "Origen discutido; el italiano dice bello, de otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "guapo",
+        "ja": "ハンサム・美しい",
+        "es": "ハンサム・美しい"
+      },
+      {
+        "word": "feo",
+        "ja": "醜い",
+        "es": "醜い"
+      }
+    ],
+    "synonyms": [
+      "atractivo",
+      "bonito"
+    ],
+    "equivalents": {
+      "en": [
+        "handsome",
+        "pretty"
+      ],
+      "de": [
+        "hübsch"
+      ],
+      "fr": [
+        "beau"
+      ],
+      "it": [
+        "bello"
+      ],
+      "pt": [
+        "bonito"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "muy guapo",
+        "ja": "とてもハンサム"
+      },
+      {
+        "es": "una chica guapa",
+        "ja": "美しい女の子"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El actor es guapo y tiene los ojos verdes.",
+        "ja": "その俳優はハンサムで緑の目をしています。"
+      },
+      {
+        "es": "¡Qué guapa estás hoy!",
+        "ja": "今日はとても綺麗だね！"
+      }
+    ]
+  },
+  {
+    "id": "fuerte",
+    "sid": "2026-00239",
+    "word": "fuerte",
+    "ipa": "/ˈfweɾte/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "男女同形 pl. fuertes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "強い、力強い"
+      ],
+      "es": [
+        "Con mucha fuerza."
+      ]
+    },
+    "nuance": {
+      "ja": "男女同形。体格のほか、味・音・風の強さにも使う。",
+      "es": "Es fuerte y tiene los brazos grandes."
+    },
+    "etymology": {
+      "ja": "ラテン語 fortis（強い）から。イタリア語 forte も同語源でほぼ同じ形（ue／o の対応）。",
+      "es": "Del latín fortis; el italiano forte es cognado."
+    },
+    "minimal": [
+      {
+        "word": "fuerte",
+        "ja": "強い",
+        "es": "強い"
+      },
+      {
+        "word": "débil",
+        "ja": "弱い",
+        "es": "弱い"
+      }
+    ],
+    "synonyms": [
+      "robusto"
+    ],
+    "equivalents": {
+      "en": [
+        "strong"
+      ],
+      "de": [
+        "stark"
+      ],
+      "fr": [
+        "fort"
+      ],
+      "it": [
+        "forte"
+      ],
+      "pt": [
+        "forte"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "muy fuerte",
+        "ja": "とても強い"
+      },
+      {
+        "es": "viento fuerte",
+        "ja": "強い風"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi padre es fuerte y alto.",
+        "ja": "父は力強くて背が高いです。"
+      },
+      {
+        "es": "Hoy hace un viento fuerte.",
+        "ja": "今日は強い風が吹いています。"
+      }
+    ]
+  },
+  {
+    "id": "débil",
+    "sid": "2026-00240",
+    "word": "débil",
+    "ipa": "/ˈdeβil/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "男女同形 pl. débiles"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "弱い、か弱い"
+      ],
+      "es": [
+        "Con poca fuerza."
+      ]
+    },
+    "nuance": {
+      "ja": "男女同形でアクセント付き。fuerte の対義語。",
+      "es": "Está débil porque está enfermo."
+    },
+    "etymology": {
+      "ja": "ラテン語 debilis（弱い）から。イタリア語 debole も同語源でほぼ同じ形。",
+      "es": "Del latín debilis; el italiano debole es cognado."
+    },
+    "minimal": [
+      {
+        "word": "débil",
+        "ja": "弱い",
+        "es": "弱い"
+      },
+      {
+        "word": "fuerte",
+        "ja": "強い",
+        "es": "強い"
+      }
+    ],
+    "synonyms": [
+      "frágil"
+    ],
+    "equivalents": {
+      "en": [
+        "weak"
+      ],
+      "de": [
+        "schwach"
+      ],
+      "fr": [
+        "faible"
+      ],
+      "it": [
+        "debole"
+      ],
+      "pt": [
+        "fraco",
+        "débil"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "muy débil",
+        "ja": "とても弱い"
+      },
+      {
+        "es": "sentirse débil",
+        "ja": "弱っている感じがする"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Después de la enfermedad está débil.",
+        "ja": "病気の後で弱っています。"
+      },
+      {
+        "es": "Es pequeña y débil, pero muy valiente.",
+        "ja": "彼女は小柄でか弱いですが、とても勇敢です。"
+      }
+    ]
+  }
+]
