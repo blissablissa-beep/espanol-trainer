@@ -1,0 +1,4304 @@
+[
+  {
+    "id": "tomar",
+    "sid": "2026-00121",
+    "word": "tomar",
+    "ipa": "/toˈmaɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "tomado",
+      "gerundPresent": "tomando",
+      "pattern": "tomar + transporte / comida / cosa"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "乗る",
+        "飲む・食べる",
+        "取る"
+      ],
+      "es": [
+        "Coger un transporte; comer o beber algo; agarrar."
+      ]
+    },
+    "nuance": {
+      "ja": "交通機関は tomar el tren / el autobús。飲み物も tomar un café と言う万能動詞。スペインでは「取る」に coger も使うが、中南米では俗語の意味があるため tomar が無難。",
+      "es": "Tomar el tren, tomar un café: verbo muy versátil."
+    },
+    "etymology": {
+      "ja": "語源は諸説あり、ラテン語の通常の「取る」prehendere 系ではない。イタリア語 prendere は prehendere 由来で語根が違う。西 tomar／伊 prendere の対で覚える。なお伊でも prendere il treno / un caffè と用法はそっくり。",
+      "es": "Origen discutido; el italiano prendere viene del latín prehendere."
+    },
+    "minimal": [
+      {
+        "word": "tomar",
+        "ja": "乗る・飲む・取る",
+        "es": "乗る・飲む・取る"
+      },
+      {
+        "word": "dejar",
+        "ja": "置く・やめる",
+        "es": "置く・やめる"
+      }
+    ],
+    "synonyms": [
+      "coger",
+      "agarrar"
+    ],
+    "equivalents": {
+      "en": [
+        "to take"
+      ],
+      "de": [
+        "nehmen"
+      ],
+      "fr": [
+        "prendre"
+      ],
+      "it": [
+        "prendere"
+      ],
+      "pt": [
+        "tomar",
+        "pegar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tomar el tren",
+        "ja": "電車に乗る"
+      },
+      {
+        "es": "tomar un café",
+        "ja": "コーヒーを飲む"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Dónde puedo tomar el autobús para el aeropuerto?",
+        "ja": "空港行きのバスはどこで乗れますか。"
+      },
+      {
+        "es": "Quisiera tomar algo frío, por favor.",
+        "ja": "冷たいものを何かいただきたいのですが。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "tomo",
+          "tomas",
+          "toma",
+          "tomamos",
+          "tomáis",
+          "toman"
+        ],
+        "Pretérito indefinido": [
+          "tomé",
+          "tomaste",
+          "tomó",
+          "tomamos",
+          "tomasteis",
+          "tomaron"
+        ],
+        "Futuro simple": [
+          "tomaré",
+          "tomarás",
+          "tomará",
+          "tomaremos",
+          "tomaréis",
+          "tomarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "tome",
+          "tomes",
+          "tome",
+          "tomemos",
+          "toméis",
+          "tomen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "tren",
+    "sid": "2026-00122",
+    "word": "tren",
+    "ipa": "/tɾen/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "trenes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "電車・列車"
+      ],
+      "es": [
+        "Vehículo que circula sobre raíles."
+      ]
+    },
+    "nuance": {
+      "ja": "tren de cercanías（近郊列車）、tren de alta velocidad（高速列車＝AVE）。",
+      "es": "Tren de cercanías, tren de alta velocidad."
+    },
+    "etymology": {
+      "ja": "フランス語 train 経由でラテン語 trahere（引く）から。イタリア語 treno と同語源。",
+      "es": "Del francés train, del latín trahere; cognado del italiano treno."
+    },
+    "minimal": [
+      {
+        "word": "tren",
+        "ja": "電車",
+        "es": "電車"
+      },
+      {
+        "word": "metro",
+        "ja": "地下鉄",
+        "es": "地下鉄"
+      }
+    ],
+    "synonyms": [
+      "ferrocarril"
+    ],
+    "equivalents": {
+      "en": [
+        "train"
+      ],
+      "de": [
+        "Zug"
+      ],
+      "fr": [
+        "train"
+      ],
+      "it": [
+        "treno"
+      ],
+      "pt": [
+        "trem"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tren de cercanías",
+        "ja": "近郊列車"
+      },
+      {
+        "es": "perder el tren",
+        "ja": "電車に乗り遅れる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El tren para Madrid sale a las diez.",
+        "ja": "マドリード行きの電車は10時に出ます。"
+      },
+      {
+        "es": "Perdone, ¿este tren va al centro?",
+        "ja": "すみません、この電車は中心部へ行きますか。"
+      }
+    ]
+  },
+  {
+    "id": "autobus",
+    "sid": "2026-00123",
+    "word": "autobús",
+    "ipa": "/awtoˈβus/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "autobuses"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "バス"
+      ],
+      "es": [
+        "Vehículo grande para transportar pasajeros por carretera."
+      ]
+    },
+    "nuance": {
+      "ja": "口語では bus とも。長距離バスは autocar と呼ぶことが多い。",
+      "es": "En el habla también se dice bus; el de larga distancia es el autocar."
+    },
+    "etymology": {
+      "ja": "auto-（自動車）＋bus（omnibus の略）の造語。イタリア語 autobus と同語源・同形。",
+      "es": "De automóvil y bus; idéntico al italiano autobus."
+    },
+    "minimal": [
+      {
+        "word": "autobús",
+        "ja": "バス",
+        "es": "バス"
+      },
+      {
+        "word": "autocar",
+        "ja": "長距離バス",
+        "es": "長距離バス"
+      }
+    ],
+    "synonyms": [
+      "bus",
+      "autocar"
+    ],
+    "equivalents": {
+      "en": [
+        "bus"
+      ],
+      "de": [
+        "Bus"
+      ],
+      "fr": [
+        "bus"
+      ],
+      "it": [
+        "autobus"
+      ],
+      "pt": [
+        "ônibus",
+        "autocarro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "parada de autobús",
+        "ja": "バス停"
+      },
+      {
+        "es": "subir al autobús",
+        "ja": "バスに乗る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Qué autobús va a la plaza mayor?",
+        "ja": "マヨール広場へはどのバスが行きますか。"
+      },
+      {
+        "es": "Bajamos en la próxima parada.",
+        "ja": "次の停留所で降ります。"
+      }
+    ]
+  },
+  {
+    "id": "metro",
+    "sid": "2026-00124",
+    "word": "metro",
+    "ipa": "/ˈmetɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "metros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "地下鉄",
+        "メートル"
+      ],
+      "es": [
+        "Ferrocarril urbano subterráneo; unidad de longitud."
+      ]
+    },
+    "nuance": {
+      "ja": "交通機関の metro は metropolitano の略。長さの「メートル」と同形なので文脈で判断。",
+      "es": "Abreviatura de metropolitano; no confundir con la unidad de longitud."
+    },
+    "etymology": {
+      "ja": "metropolitano（大都市の）の略で、ギリシャ語 mētēr（母）＋polis（都市）由来。イタリア語 metropolitana と同語源だが、伊では略さず metropolitana と言う。",
+      "es": "Abreviatura de metropolitano; en italiano se dice metropolitana."
+    },
+    "minimal": [
+      {
+        "word": "metro",
+        "ja": "地下鉄",
+        "es": "地下鉄"
+      },
+      {
+        "word": "tren",
+        "ja": "電車",
+        "es": "電車"
+      }
+    ],
+    "synonyms": [
+      "metropolitano"
+    ],
+    "equivalents": {
+      "en": [
+        "subway",
+        "metro"
+      ],
+      "de": [
+        "U-Bahn"
+      ],
+      "fr": [
+        "métro"
+      ],
+      "it": [
+        "metropolitana"
+      ],
+      "pt": [
+        "metrô"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estación de metro",
+        "ja": "地下鉄の駅"
+      },
+      {
+        "es": "en metro",
+        "ja": "地下鉄で"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Voy al museo en metro.",
+        "ja": "博物館へは地下鉄で行きます。"
+      },
+      {
+        "es": "¿Dónde está la estación de metro más cercana?",
+        "ja": "一番近い地下鉄の駅はどこですか。"
+      }
+    ]
+  },
+  {
+    "id": "billete",
+    "sid": "2026-00125",
+    "word": "billete",
+    "ipa": "/biˈʝete/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "billetes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "切符・チケット",
+        "紙幣"
+      ],
+      "es": [
+        "Papel o tarjeta que permite viajar o entrar; papel moneda."
+      ]
+    },
+    "nuance": {
+      "ja": "スペインでは切符も紙幣も billete。中南米では切符は boleto、紙幣も billete。",
+      "es": "En España sirve para el transporte y para el dinero en papel."
+    },
+    "etymology": {
+      "ja": "フランス語 billet 経由で、中世ラテン語 billa（文書）から。イタリア語 biglietto と同語源で、どちらもフランス語経由の借用。",
+      "es": "Del francés billet; cognado del italiano biglietto."
+    },
+    "minimal": [
+      {
+        "word": "billete",
+        "ja": "切符・紙幣",
+        "es": "切符・紙幣"
+      },
+      {
+        "word": "moneda",
+        "ja": "硬貨",
+        "es": "硬貨"
+      }
+    ],
+    "synonyms": [
+      "boleto",
+      "entrada"
+    ],
+    "equivalents": {
+      "en": [
+        "ticket"
+      ],
+      "de": [
+        "Fahrkarte"
+      ],
+      "fr": [
+        "billet"
+      ],
+      "it": [
+        "biglietto"
+      ],
+      "pt": [
+        "bilhete"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "billete de ida y vuelta",
+        "ja": "往復切符"
+      },
+      {
+        "es": "comprar un billete",
+        "ja": "切符を買う"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quisiera un billete de ida y vuelta para Sevilla.",
+        "ja": "セビーリャまでの往復切符をください。"
+      },
+      {
+        "es": "¿Cuánto cuesta el billete?",
+        "ja": "切符はいくらですか。"
+      }
+    ]
+  },
+  {
+    "id": "parada",
+    "sid": "2026-00126",
+    "word": "parada",
+    "ipa": "/paˈɾaða/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "paradas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "停留所・停車場"
+      ],
+      "es": [
+        "Lugar donde para el autobús o el tranvía."
+      ]
+    },
+    "nuance": {
+      "ja": "parada de autobús（バス停）。電車の駅は estación。",
+      "es": "Parada de autobús; la del tren es la estación."
+    },
+    "etymology": {
+      "ja": "parar（止まる）の派生。イタリア語 fermata は fermare（止める）由来で語根が違う。西 parada／伊 fermata の対で覚える。",
+      "es": "De parar; el italiano fermata viene de fermare."
+    },
+    "minimal": [
+      {
+        "word": "parada",
+        "ja": "停留所",
+        "es": "停留所"
+      },
+      {
+        "word": "estación",
+        "ja": "駅",
+        "es": "駅"
+      }
+    ],
+    "synonyms": [
+      "apeadero"
+    ],
+    "equivalents": {
+      "en": [
+        "stop"
+      ],
+      "de": [
+        "Haltestelle"
+      ],
+      "fr": [
+        "arrêt"
+      ],
+      "it": [
+        "fermata"
+      ],
+      "pt": [
+        "parada"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "parada de autobús",
+        "ja": "バス停"
+      },
+      {
+        "es": "próxima parada",
+        "ja": "次の停留所"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Cuál es la próxima parada?",
+        "ja": "次の停留所はどこですか。"
+      },
+      {
+        "es": "La parada está enfrente del hotel.",
+        "ja": "停留所はホテルの向かいにあります。"
+      }
+    ]
+  },
+  {
+    "id": "esquina",
+    "sid": "2026-00127",
+    "word": "esquina",
+    "ipa": "/esˈkina/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "esquinas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "角・曲がり角"
+      ],
+      "es": [
+        "Ángulo donde se juntan dos calles o dos paredes."
+      ]
+    },
+    "nuance": {
+      "ja": "道案内の要。en la esquina（角で）、doblar la esquina（角を曲がる）。部屋の隅は rincón。",
+      "es": "En la esquina; el rincón es el ángulo interior de una habitación."
+    },
+    "etymology": {
+      "ja": "ゲルマン語系（古フランク語 skina「骨・細片」）からとされる。イタリア語 angolo はラテン語 angulus 由来で語根が違う。西 esquina／伊 angolo の対で覚える。",
+      "es": "De origen germánico; el italiano angolo viene del latín angulus."
+    },
+    "minimal": [
+      {
+        "word": "esquina",
+        "ja": "（通りの）角",
+        "es": "（通りの）角"
+      },
+      {
+        "word": "rincón",
+        "ja": "（部屋の）隅",
+        "es": "（部屋の）隅"
+      }
+    ],
+    "synonyms": [
+      "ángulo"
+    ],
+    "equivalents": {
+      "en": [
+        "corner"
+      ],
+      "de": [
+        "Ecke"
+      ],
+      "fr": [
+        "coin"
+      ],
+      "it": [
+        "angolo"
+      ],
+      "pt": [
+        "esquina"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en la esquina",
+        "ja": "角で"
+      },
+      {
+        "es": "doblar la esquina",
+        "ja": "角を曲がる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Gire a la derecha en la segunda esquina.",
+        "ja": "2つ目の角を右に曲がってください。"
+      },
+      {
+        "es": "El banco está en la esquina de esta calle.",
+        "ja": "銀行はこの通りの角にあります。"
+      }
+    ]
+  },
+  {
+    "id": "puente",
+    "sid": "2026-00128",
+    "word": "puente",
+    "ipa": "/ˈpwente/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "puentes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "橋"
+      ],
+      "es": [
+        "Construcción para cruzar un río o una vía."
+      ]
+    },
+    "nuance": {
+      "ja": "男性名詞 el puente。puente colgante（吊り橋）。連休を挟む「飛び石連休」も puente と言う。",
+      "es": "Masculino: el puente. También es el fin de semana largo."
+    },
+    "etymology": {
+      "ja": "ラテン語 pons, pontis から。イタリア語 ponte と同語源。",
+      "es": "Del latín pons; cognado del italiano ponte."
+    },
+    "minimal": [
+      {
+        "word": "puente",
+        "ja": "橋",
+        "es": "橋"
+      },
+      {
+        "word": "río",
+        "ja": "川",
+        "es": "川"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "bridge"
+      ],
+      "de": [
+        "Brücke"
+      ],
+      "fr": [
+        "pont"
+      ],
+      "it": [
+        "ponte"
+      ],
+      "pt": [
+        "ponte"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "cruzar el puente",
+        "ja": "橋を渡る"
+      },
+      {
+        "es": "puente de piedra",
+        "ja": "石橋"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Cruce el puente y siga recto.",
+        "ja": "橋を渡ってまっすぐ行ってください。"
+      },
+      {
+        "es": "El hotel está al otro lado del puente.",
+        "ja": "ホテルは橋の向こう側にあります。"
+      }
+    ]
+  },
+  {
+    "id": "plaza",
+    "sid": "2026-00129",
+    "word": "plaza",
+    "ipa": "/ˈplaθa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "plazas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "広場",
+        "席・空き"
+      ],
+      "es": [
+        "Espacio abierto en una ciudad; sitio o asiento disponible."
+      ]
+    },
+    "nuance": {
+      "ja": "plaza mayor（中央広場）。「席」plaza libre、駐車スペース plaza de aparcamiento の意味もある。",
+      "es": "Plaza mayor; también un asiento o sitio libre."
+    },
+    "etymology": {
+      "ja": "ラテン語 platea（広い通り）から、ギリシャ語 plateia 由来。イタリア語 piazza と同語源。",
+      "es": "Del latín platea; cognado del italiano piazza."
+    },
+    "minimal": [
+      {
+        "word": "plaza",
+        "ja": "広場",
+        "es": "広場"
+      },
+      {
+        "word": "calle",
+        "ja": "通り",
+        "es": "通り"
+      }
+    ],
+    "synonyms": [
+      "plazoleta"
+    ],
+    "equivalents": {
+      "en": [
+        "square"
+      ],
+      "de": [
+        "Platz"
+      ],
+      "fr": [
+        "place"
+      ],
+      "it": [
+        "piazza"
+      ],
+      "pt": [
+        "praça"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "plaza mayor",
+        "ja": "中央広場"
+      },
+      {
+        "es": "plaza de toros",
+        "ja": "闘牛場"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Perdone, ¿para ir a la plaza mayor?",
+        "ja": "すみません、マヨール広場へはどう行きますか。"
+      },
+      {
+        "es": "La catedral está en esta plaza.",
+        "ja": "大聖堂はこの広場にあります。"
+      }
+    ]
+  },
+  {
+    "id": "mapa",
+    "sid": "2026-00130",
+    "word": "mapa",
+    "ipa": "/ˈmapa/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "mapas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "地図"
+      ],
+      "es": [
+        "Representación de un territorio o de una ciudad."
+      ]
+    },
+    "nuance": {
+      "ja": "-a で終わるが男性名詞 el mapa。市街地図は plano とも言う。",
+      "es": "Masculino aunque termina en -a: el mapa. El de la ciudad también es plano."
+    },
+    "etymology": {
+      "ja": "中世ラテン語 mappa（布・図）から。イタリア語 mappa と同語源だが、伊で市街図は pianta が普通。",
+      "es": "Del latín medieval mappa; en italiano el plano urbano es pianta."
+    },
+    "minimal": [
+      {
+        "word": "mapa",
+        "ja": "地図",
+        "es": "地図"
+      },
+      {
+        "word": "plano",
+        "ja": "市街図・平面図",
+        "es": "市街図・平面図"
+      }
+    ],
+    "synonyms": [
+      "plano"
+    ],
+    "equivalents": {
+      "en": [
+        "map"
+      ],
+      "de": [
+        "Karte",
+        "Stadtplan"
+      ],
+      "fr": [
+        "plan",
+        "carte"
+      ],
+      "it": [
+        "mappa",
+        "pianta"
+      ],
+      "pt": [
+        "mapa"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mapa de la ciudad",
+        "ja": "市街地図"
+      },
+      {
+        "es": "mirar el mapa",
+        "ja": "地図を見る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Tiene un mapa de la ciudad?",
+        "ja": "市街地図はありますか。"
+      },
+      {
+        "es": "¿Puede señalarlo en el mapa?",
+        "ja": "地図で指してもらえますか。"
+      }
+    ]
+  },
+  {
+    "id": "girar",
+    "sid": "2026-00131",
+    "word": "girar",
+    "ipa": "/xiˈɾaɾ/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "girado",
+      "gerundPresent": "girando",
+      "pattern": "girar a la derecha / izquierda"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "曲がる",
+        "回る・回す"
+      ],
+      "es": [
+        "Cambiar de dirección; dar vueltas."
+      ]
+    },
+    "nuance": {
+      "ja": "道案内では girar a la derecha/izquierda。車のハンドル操作や回転全般にも使う。",
+      "es": "Girar a la derecha o a la izquierda."
+    },
+    "etymology": {
+      "ja": "ラテン語 gyrare（回る）、ギリシャ語 gyros（円）から。イタリア語 girare と同語源。",
+      "es": "Del latín gyrare; cognado del italiano girare."
+    },
+    "minimal": [
+      {
+        "word": "girar",
+        "ja": "曲がる・回る",
+        "es": "曲がる・回る"
+      },
+      {
+        "word": "seguir recto",
+        "ja": "まっすぐ行く",
+        "es": "まっすぐ行く"
+      }
+    ],
+    "synonyms": [
+      "doblar",
+      "torcer"
+    ],
+    "equivalents": {
+      "en": [
+        "to turn"
+      ],
+      "de": [
+        "abbiegen",
+        "drehen"
+      ],
+      "fr": [
+        "tourner"
+      ],
+      "it": [
+        "girare"
+      ],
+      "pt": [
+        "virar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "girar a la derecha",
+        "ja": "右に曲がる"
+      },
+      {
+        "es": "girar a la izquierda",
+        "ja": "左に曲がる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Gire a la izquierda en el semáforo.",
+        "ja": "信号を左に曲がってください。"
+      },
+      {
+        "es": "Después del puente, gire a la derecha.",
+        "ja": "橋を渡ったら右に曲がってください。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "giro",
+          "giras",
+          "gira",
+          "giramos",
+          "giráis",
+          "giran"
+        ],
+        "Pretérito indefinido": [
+          "giré",
+          "giraste",
+          "giró",
+          "giramos",
+          "girasteis",
+          "giraron"
+        ],
+        "Futuro simple": [
+          "giraré",
+          "girarás",
+          "girará",
+          "giraremos",
+          "giraréis",
+          "girarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "gire",
+          "gires",
+          "gire",
+          "giremos",
+          "giréis",
+          "giren"
+        ]
+      }
+    }
+  },
+  {
+    "id": "cruzar",
+    "sid": "2026-00132",
+    "word": "cruzar",
+    "ipa": "/kɾuˈθaɾ/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "cruzado",
+      "gerundPresent": "cruzando",
+      "pattern": "cruzar + calle / puente / río"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "渡る・横切る"
+      ],
+      "es": [
+        "Pasar de un lado a otro."
+      ]
+    },
+    "nuance": {
+      "ja": "cruzar la calle（通りを渡る）。z→c の綴り変化（crucé, cruce）に注意。",
+      "es": "Cruzar la calle; ojo con el cambio z→c: crucé, cruce."
+    },
+    "etymology": {
+      "ja": "cruz（十字）からの派生で、ラテン語 crux 由来。イタリア語 attraversare は trans-（向こうへ）＋versare 由来で語根が違う。西 cruzar／伊 attraversare の対で覚える。",
+      "es": "De cruz; el italiano attraversare tiene otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "cruzar",
+        "ja": "渡る",
+        "es": "渡る"
+      },
+      {
+        "word": "seguir",
+        "ja": "進み続ける",
+        "es": "進み続ける"
+      }
+    ],
+    "synonyms": [
+      "atravesar"
+    ],
+    "equivalents": {
+      "en": [
+        "to cross"
+      ],
+      "de": [
+        "überqueren"
+      ],
+      "fr": [
+        "traverser"
+      ],
+      "it": [
+        "attraversare"
+      ],
+      "pt": [
+        "atravessar",
+        "cruzar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "cruzar la calle",
+        "ja": "通りを渡る"
+      },
+      {
+        "es": "cruzar el puente",
+        "ja": "橋を渡る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Cruce la calle por el paso de peatones.",
+        "ja": "横断歩道で通りを渡ってください。"
+      },
+      {
+        "es": "No cruce aquí, es peligroso.",
+        "ja": "ここは危険なので渡らないでください。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "cruzo",
+          "cruzas",
+          "cruza",
+          "cruzamos",
+          "cruzáis",
+          "cruzan"
+        ],
+        "Pretérito indefinido": [
+          "crucé",
+          "cruzaste",
+          "cruzó",
+          "cruzamos",
+          "cruzasteis",
+          "cruzaron"
+        ],
+        "Futuro simple": [
+          "cruzaré",
+          "cruzarás",
+          "cruzará",
+          "cruzaremos",
+          "cruzaréis",
+          "cruzarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "cruce",
+          "cruces",
+          "cruce",
+          "crucemos",
+          "crucéis",
+          "crucen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "recto",
+    "sid": "2026-00133",
+    "word": "recto",
+    "ipa": "/ˈrekto/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      },
+      "pattern": "seguir / ir recto"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "まっすぐに"
+      ],
+      "es": [
+        "Sin torcer, en línea recta."
+      ]
+    },
+    "nuance": {
+      "ja": "seguir recto / todo recto で「まっすぐ進む」。形容詞「まっすぐな・正しい」の意味もある。",
+      "es": "Seguir recto, todo recto."
+    },
+    "etymology": {
+      "ja": "ラテン語 rectus（まっすぐな）から。イタリア語 dritto は directus 由来の別系統で、伊の道案内は sempre dritto。西 recto／伊 dritto の対で覚える。",
+      "es": "Del latín rectus; el italiano dritto viene de directus."
+    },
+    "minimal": [
+      {
+        "word": "recto",
+        "ja": "まっすぐ",
+        "es": "まっすぐ"
+      },
+      {
+        "word": "a la derecha",
+        "ja": "右へ",
+        "es": "右へ"
+      }
+    ],
+    "synonyms": [
+      "derecho"
+    ],
+    "equivalents": {
+      "en": [
+        "straight"
+      ],
+      "de": [
+        "geradeaus"
+      ],
+      "fr": [
+        "tout droit"
+      ],
+      "it": [
+        "dritto"
+      ],
+      "pt": [
+        "em frente",
+        "reto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "seguir recto",
+        "ja": "まっすぐ進む"
+      },
+      {
+        "es": "todo recto",
+        "ja": "ずっとまっすぐ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Siga todo recto hasta la plaza.",
+        "ja": "広場までずっとまっすぐ行ってください。"
+      },
+      {
+        "es": "¿Voy bien por aquí? — Sí, siga recto.",
+        "ja": "この道で合っていますか。— はい、まっすぐです。"
+      }
+    ]
+  },
+  {
+    "id": "perderse",
+    "sid": "2026-00134",
+    "word": "perderse",
+    "ipa": "/peɾˈðeɾse/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "perdido",
+      "gerundPresent": "perdiéndose",
+      "pattern": "perderse en + lugar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "道に迷う",
+        "失われる"
+      ],
+      "es": [
+        "No encontrar el camino; extraviarse."
+      ]
+    },
+    "nuance": {
+      "ja": "再帰動詞。母音変化 e→ie（me pierdo）。「乗り遅れる」は perder el tren（再帰なし）。",
+      "es": "Verbo pronominal con cambio e→ie: me pierdo."
+    },
+    "etymology": {
+      "ja": "ラテン語 perdere（失う）から。イタリア語 perdersi と同語源・同形の再帰動詞。",
+      "es": "Del latín perdere; cognado del italiano perdersi."
+    },
+    "minimal": [
+      {
+        "word": "perderse",
+        "ja": "道に迷う",
+        "es": "道に迷う"
+      },
+      {
+        "word": "perder",
+        "ja": "失う・乗り遅れる",
+        "es": "失う・乗り遅れる"
+      }
+    ],
+    "synonyms": [
+      "extraviarse"
+    ],
+    "equivalents": {
+      "en": [
+        "to get lost"
+      ],
+      "de": [
+        "sich verlaufen"
+      ],
+      "fr": [
+        "se perdre"
+      ],
+      "it": [
+        "perdersi"
+      ],
+      "pt": [
+        "perder-se"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "perderse en la ciudad",
+        "ja": "街で迷う"
+      },
+      {
+        "es": "estar perdido",
+        "ja": "迷っている"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Perdone, estoy perdido. ¿Dónde está la estación?",
+        "ja": "すみません、道に迷いました。駅はどこですか。"
+      },
+      {
+        "es": "Me perdí en el barrio viejo.",
+        "ja": "旧市街で迷ってしまいました。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "me pierdo",
+          "te pierdes",
+          "se pierde",
+          "nos perdemos",
+          "os perdéis",
+          "se pierden"
+        ],
+        "Pretérito indefinido": [
+          "me perdí",
+          "te perdiste",
+          "se perdió",
+          "nos perdimos",
+          "os perdisteis",
+          "se perdieron"
+        ],
+        "Futuro simple": [
+          "me perderé",
+          "te perderás",
+          "se perderá",
+          "nos perderemos",
+          "os perderéis",
+          "se perderán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "me pierda",
+          "te pierdas",
+          "se pierda",
+          "nos perdamos",
+          "os perdáis",
+          "se pierdan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "entrar",
+    "sid": "2026-00135",
+    "word": "entrar",
+    "ipa": "/enˈtɾaɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "entrado",
+      "gerundPresent": "entrando",
+      "pattern": "entrar en + lugar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "入る"
+      ],
+      "es": [
+        "Pasar al interior de un lugar."
+      ]
+    },
+    "nuance": {
+      "ja": "entrar en la tienda のように en を伴うのが基本（a も可）。salir の反対。",
+      "es": "Entrar en un lugar; lo contrario de salir."
+    },
+    "etymology": {
+      "ja": "ラテン語 intrare（入る）から。イタリア語 entrare と同語源。",
+      "es": "Del latín intrare; cognado del italiano entrare."
+    },
+    "minimal": [
+      {
+        "word": "entrar",
+        "ja": "入る",
+        "es": "入る"
+      },
+      {
+        "word": "salir",
+        "ja": "出る",
+        "es": "出る"
+      }
+    ],
+    "synonyms": [
+      "ingresar"
+    ],
+    "equivalents": {
+      "en": [
+        "to enter"
+      ],
+      "de": [
+        "eintreten"
+      ],
+      "fr": [
+        "entrer"
+      ],
+      "it": [
+        "entrare"
+      ],
+      "pt": [
+        "entrar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "entrar en la tienda",
+        "ja": "店に入る"
+      },
+      {
+        "es": "prohibido entrar",
+        "ja": "立入禁止"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Podemos entrar ya?",
+        "ja": "もう入ってもいいですか。"
+      },
+      {
+        "es": "Entre por esta puerta, por favor.",
+        "ja": "こちらのドアからお入りください。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "entro",
+          "entras",
+          "entra",
+          "entramos",
+          "entráis",
+          "entran"
+        ],
+        "Pretérito indefinido": [
+          "entré",
+          "entraste",
+          "entró",
+          "entramos",
+          "entrasteis",
+          "entraron"
+        ],
+        "Futuro simple": [
+          "entraré",
+          "entrarás",
+          "entrará",
+          "entraremos",
+          "entraréis",
+          "entrarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "entre",
+          "entres",
+          "entre",
+          "entremos",
+          "entréis",
+          "entren"
+        ]
+      }
+    }
+  },
+  {
+    "id": "subir",
+    "sid": "2026-00136",
+    "word": "subir",
+    "ipa": "/suˈβiɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "subido",
+      "gerundPresent": "subiendo",
+      "pattern": "subir a + transporte / lugar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "上がる・登る",
+        "（乗り物に）乗る"
+      ],
+      "es": [
+        "Ir hacia arriba; montar en un transporte."
+      ]
+    },
+    "nuance": {
+      "ja": "subir al autobús / al tren で乗車。階段は subir las escaleras。bajar の反対。",
+      "es": "Subir al autobús; lo contrario de bajar."
+    },
+    "etymology": {
+      "ja": "ラテン語 subire（下から行く→上がる）から。イタリア語 salire は salire（跳ぶ→上がる）由来で語根が違う。西 subir／伊 salire の対で覚える。なお西 salir は「出る」で伊 salire と意味がずれる。",
+      "es": "Del latín subire; el italiano salire tiene otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "subir",
+        "ja": "上がる・乗る",
+        "es": "上がる・乗る"
+      },
+      {
+        "word": "bajar",
+        "ja": "下りる・降りる",
+        "es": "下りる・降りる"
+      }
+    ],
+    "synonyms": [
+      "montar"
+    ],
+    "equivalents": {
+      "en": [
+        "to go up",
+        "to get on"
+      ],
+      "de": [
+        "hinaufgehen",
+        "einsteigen"
+      ],
+      "fr": [
+        "monter"
+      ],
+      "it": [
+        "salire"
+      ],
+      "pt": [
+        "subir"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "subir al autobús",
+        "ja": "バスに乗る"
+      },
+      {
+        "es": "subir las escaleras",
+        "ja": "階段を上がる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Suba al autobús por la puerta de delante.",
+        "ja": "前のドアからバスに乗ってください。"
+      },
+      {
+        "es": "La habitación está arriba; hay que subir dos pisos.",
+        "ja": "部屋は上です。2階分上がってください。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "subo",
+          "subes",
+          "sube",
+          "subimos",
+          "subís",
+          "suben"
+        ],
+        "Pretérito indefinido": [
+          "subí",
+          "subiste",
+          "subió",
+          "subimos",
+          "subisteis",
+          "subieron"
+        ],
+        "Futuro simple": [
+          "subiré",
+          "subirás",
+          "subirá",
+          "subiremos",
+          "subiréis",
+          "subirán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "suba",
+          "subas",
+          "suba",
+          "subamos",
+          "subáis",
+          "suban"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bajar",
+    "sid": "2026-00137",
+    "word": "bajar",
+    "ipa": "/baˈxaɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "bajado",
+      "gerundPresent": "bajando",
+      "pattern": "bajar de + transporte / bajar a + lugar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "下りる",
+        "（乗り物から）降りる"
+      ],
+      "es": [
+        "Ir hacia abajo; descender de un transporte."
+      ]
+    },
+    "nuance": {
+      "ja": "bajar del autobús（バスを降りる）。「値段が下がる」bajar el precio にも使う。",
+      "es": "Bajar del autobús; lo contrario de subir."
+    },
+    "etymology": {
+      "ja": "bajo（低い）、ラテン語 bassus 由来の派生。イタリア語 scendere は descendere 由来で語根が違う。西 bajar／伊 scendere の対で覚える。",
+      "es": "De bajo; el italiano scendere viene de descendere."
+    },
+    "minimal": [
+      {
+        "word": "bajar",
+        "ja": "下りる・降りる",
+        "es": "下りる・降りる"
+      },
+      {
+        "word": "subir",
+        "ja": "上がる・乗る",
+        "es": "上がる・乗る"
+      }
+    ],
+    "synonyms": [
+      "descender"
+    ],
+    "equivalents": {
+      "en": [
+        "to go down",
+        "to get off"
+      ],
+      "de": [
+        "hinuntergehen",
+        "aussteigen"
+      ],
+      "fr": [
+        "descendre"
+      ],
+      "it": [
+        "scendere"
+      ],
+      "pt": [
+        "descer",
+        "baixar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "bajar del tren",
+        "ja": "電車を降りる"
+      },
+      {
+        "es": "bajar las escaleras",
+        "ja": "階段を下りる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Bajo en la próxima parada.",
+        "ja": "次の停留所で降ります。"
+      },
+      {
+        "es": "¿Dónde tengo que bajar para ir al museo?",
+        "ja": "博物館へはどこで降りればいいですか。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "bajo",
+          "bajas",
+          "baja",
+          "bajamos",
+          "bajáis",
+          "bajan"
+        ],
+        "Pretérito indefinido": [
+          "bajé",
+          "bajaste",
+          "bajó",
+          "bajamos",
+          "bajasteis",
+          "bajaron"
+        ],
+        "Futuro simple": [
+          "bajaré",
+          "bajarás",
+          "bajará",
+          "bajaremos",
+          "bajaréis",
+          "bajarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "baje",
+          "bajes",
+          "baje",
+          "bajemos",
+          "bajéis",
+          "bajen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "enfrente",
+    "sid": "2026-00138",
+    "word": "enfrente",
+    "ipa": "/enˈfɾente/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      },
+      "pattern": "enfrente de + lugar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "向かいに・正面に"
+      ],
+      "es": [
+        "Delante, al otro lado."
+      ]
+    },
+    "nuance": {
+      "ja": "enfrente de la estación（駅の向かいに）。estar enfrente の形でよく使う。",
+      "es": "Enfrente de la estación."
+    },
+    "etymology": {
+      "ja": "en＋frente（正面、ラテン語 frons「額」）の複合。イタリア語 di fronte も同じ frons 由来で同語源の言い回し。",
+      "es": "De en + frente; el italiano di fronte comparte la raíz frons."
+    },
+    "minimal": [
+      {
+        "word": "enfrente",
+        "ja": "向かいに",
+        "es": "向かいに"
+      },
+      {
+        "word": "detrás",
+        "ja": "後ろに",
+        "es": "後ろに"
+      }
+    ],
+    "synonyms": [
+      "delante"
+    ],
+    "equivalents": {
+      "en": [
+        "opposite",
+        "in front"
+      ],
+      "de": [
+        "gegenüber"
+      ],
+      "fr": [
+        "en face"
+      ],
+      "it": [
+        "di fronte"
+      ],
+      "pt": [
+        "em frente"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "enfrente de la estación",
+        "ja": "駅の向かいに"
+      },
+      {
+        "es": "justo enfrente",
+        "ja": "ちょうど向かいに"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El hotel está enfrente de la estación.",
+        "ja": "ホテルは駅の向かいにあります。"
+      },
+      {
+        "es": "Hay una farmacia justo enfrente.",
+        "ja": "ちょうど向かいに薬局があります。"
+      }
+    ]
+  },
+  {
+    "id": "detras",
+    "sid": "2026-00139",
+    "word": "detrás",
+    "ipa": "/deˈtɾas/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      },
+      "pattern": "detrás de + lugar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "後ろに・裏に"
+      ],
+      "es": [
+        "En la parte posterior."
+      ]
+    },
+    "nuance": {
+      "ja": "detrás de la iglesia（教会の裏に）。アクセント記号に注意。",
+      "es": "Detrás de la iglesia."
+    },
+    "etymology": {
+      "ja": "de＋tras（後ろ、ラテン語 trans「向こう側」）から。イタリア語 dietro は de retro 由来で語根が違う。西 detrás／伊 dietro の対で覚える。",
+      "es": "De de + tras; el italiano dietro viene de de retro."
+    },
+    "minimal": [
+      {
+        "word": "detrás",
+        "ja": "後ろに",
+        "es": "後ろに"
+      },
+      {
+        "word": "delante",
+        "ja": "前に",
+        "es": "前に"
+      }
+    ],
+    "synonyms": [
+      "atrás"
+    ],
+    "equivalents": {
+      "en": [
+        "behind"
+      ],
+      "de": [
+        "hinter"
+      ],
+      "fr": [
+        "derrière"
+      ],
+      "it": [
+        "dietro"
+      ],
+      "pt": [
+        "atrás"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "detrás de la iglesia",
+        "ja": "教会の裏に"
+      },
+      {
+        "es": "por detrás",
+        "ja": "後ろから"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La parada está detrás del museo.",
+        "ja": "停留所は博物館の裏にあります。"
+      },
+      {
+        "es": "Siga por la calle detrás de la plaza.",
+        "ja": "広場の裏の通りを進んでください。"
+      }
+    ]
+  },
+  {
+    "id": "lado",
+    "sid": "2026-00140",
+    "word": "lado",
+    "ipa": "/ˈlaðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "lados"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "側・横"
+      ],
+      "es": [
+        "Parte lateral; costado."
+      ]
+    },
+    "nuance": {
+      "ja": "al lado de（〜の隣に）が道案内の定番。al otro lado（向こう側に）も頻出。",
+      "es": "Al lado de: junto a. Al otro lado: en la parte opuesta."
+    },
+    "etymology": {
+      "ja": "ラテン語 latus（側面）から。イタリア語 lato と同語源。伊の「隣に」は accanto / vicino a が普通。",
+      "es": "Del latín latus; cognado del italiano lato."
+    },
+    "minimal": [
+      {
+        "word": "al lado de",
+        "ja": "〜の隣に",
+        "es": "〜の隣に"
+      },
+      {
+        "word": "enfrente de",
+        "ja": "〜の向かいに",
+        "es": "〜の向かいに"
+      }
+    ],
+    "synonyms": [
+      "costado"
+    ],
+    "equivalents": {
+      "en": [
+        "side"
+      ],
+      "de": [
+        "Seite"
+      ],
+      "fr": [
+        "côté"
+      ],
+      "it": [
+        "lato"
+      ],
+      "pt": [
+        "lado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "al lado de la estación",
+        "ja": "駅の隣に"
+      },
+      {
+        "es": "al otro lado del río",
+        "ja": "川の向こう側に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El restaurante está al lado del hotel.",
+        "ja": "レストランはホテルの隣にあります。"
+      },
+      {
+        "es": "¿Hay un banco por aquí cerca? — Sí, al lado de la farmacia.",
+        "ja": "この近くに銀行はありますか。— はい、薬局の隣です。"
+      }
+    ]
+  },
+  {
+    "id": "semaforo",
+    "sid": "2026-00141",
+    "word": "semáforo",
+    "ipa": "/seˈmafoɾo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "semáforos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "信号機"
+      ],
+      "es": [
+        "Aparato con luces para regular el tráfico."
+      ]
+    },
+    "nuance": {
+      "ja": "道案内の目印。en el semáforo（信号のところで）。",
+      "es": "En el semáforo: punto de referencia para dar direcciones."
+    },
+    "etymology": {
+      "ja": "ギリシャ語 sēma（合図）＋phoros（運ぶもの）の近代造語。イタリア語 semaforo と同語源・ほぼ同形。",
+      "es": "Del griego sēma + phoros; casi idéntico al italiano semaforo."
+    },
+    "minimal": [
+      {
+        "word": "semáforo",
+        "ja": "信号機",
+        "es": "信号機"
+      },
+      {
+        "word": "esquina",
+        "ja": "角",
+        "es": "角"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "traffic light"
+      ],
+      "de": [
+        "Ampel"
+      ],
+      "fr": [
+        "feu"
+      ],
+      "it": [
+        "semaforo"
+      ],
+      "pt": [
+        "semáforo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en el semáforo",
+        "ja": "信号のところで"
+      },
+      {
+        "es": "semáforo en rojo",
+        "ja": "赤信号"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En el semáforo, gire a la derecha.",
+        "ja": "信号を右に曲がってください。"
+      },
+      {
+        "es": "Espere a que el semáforo esté en verde.",
+        "ja": "信号が青になるまで待ってください。"
+      }
+    ]
+  },
+  {
+    "id": "aeropuerto",
+    "sid": "2026-00142",
+    "word": "aeropuerto",
+    "ipa": "/aeɾoˈpweɾto/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "aeropuertos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "空港"
+      ],
+      "es": [
+        "Lugar donde despegan y aterrizan los aviones."
+      ]
+    },
+    "nuance": {
+      "ja": "ir al aeropuerto。puerto（港）を含む複合語。",
+      "es": "Ir al aeropuerto."
+    },
+    "etymology": {
+      "ja": "aéreo＋puerto（港、ラテン語 portus）の複合。イタリア語 aeroporto と同語源・同形。",
+      "es": "De aéreo + puerto; idéntico al italiano aeroporto."
+    },
+    "minimal": [
+      {
+        "word": "aeropuerto",
+        "ja": "空港",
+        "es": "空港"
+      },
+      {
+        "word": "estación",
+        "ja": "駅",
+        "es": "駅"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "airport"
+      ],
+      "de": [
+        "Flughafen"
+      ],
+      "fr": [
+        "aéroport"
+      ],
+      "it": [
+        "aeroporto"
+      ],
+      "pt": [
+        "aeroporto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ir al aeropuerto",
+        "ja": "空港へ行く"
+      },
+      {
+        "es": "autobús al aeropuerto",
+        "ja": "空港行きバス"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Cuánto cuesta un taxi al aeropuerto?",
+        "ja": "空港までタクシーでいくらですか。"
+      },
+      {
+        "es": "El autobús al aeropuerto sale de la plaza.",
+        "ja": "空港行きバスは広場から出ます。"
+      }
+    ]
+  },
+  {
+    "id": "hotel",
+    "sid": "2026-00143",
+    "word": "hotel",
+    "ipa": "/oˈtel/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "hoteles"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ホテル"
+      ],
+      "es": [
+        "Establecimiento donde se alojan los viajeros."
+      ]
+    },
+    "nuance": {
+      "ja": "h は発音しない。reservar un hotel（ホテルを予約する）。",
+      "es": "La h no se pronuncia. Reservar un hotel."
+    },
+    "etymology": {
+      "ja": "フランス語 hôtel 経由でラテン語 hospitale（客間）から。イタリア語 albergo はゲルマン語系で語根が違う（伊でも hotel は通じる）。西 hotel／伊 albergo の対で覚える。",
+      "es": "Del francés hôtel; el italiano albergo es de origen germánico."
+    },
+    "minimal": [
+      {
+        "word": "hotel",
+        "ja": "ホテル",
+        "es": "ホテル"
+      },
+      {
+        "word": "habitación",
+        "ja": "部屋",
+        "es": "部屋"
+      }
+    ],
+    "synonyms": [
+      "alojamiento"
+    ],
+    "equivalents": {
+      "en": [
+        "hotel"
+      ],
+      "de": [
+        "Hotel"
+      ],
+      "fr": [
+        "hôtel"
+      ],
+      "it": [
+        "albergo",
+        "hotel"
+      ],
+      "pt": [
+        "hotel"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "reservar un hotel",
+        "ja": "ホテルを予約する"
+      },
+      {
+        "es": "hotel céntrico",
+        "ja": "中心部のホテル"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Hay un hotel barato cerca de la estación?",
+        "ja": "駅の近くに安いホテルはありますか。"
+      },
+      {
+        "es": "Nuestro hotel está en el centro.",
+        "ja": "私たちのホテルは中心部にあります。"
+      }
+    ]
+  },
+  {
+    "id": "habitacion",
+    "sid": "2026-00144",
+    "word": "habitación",
+    "ipa": "/aβitaˈθjon/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "habitaciones"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "部屋（特にホテルの客室）"
+      ],
+      "es": [
+        "Cuarto de una casa o de un hotel."
+      ]
+    },
+    "nuance": {
+      "ja": "ホテルでは habitación doble（ダブルルーム）、habitación individual（シングル）。家の部屋は cuarto とも。",
+      "es": "Habitación doble, habitación individual."
+    },
+    "etymology": {
+      "ja": "ラテン語 habitatio（住むこと）から。イタリア語 camera はギリシャ語 kamara（丸天井の部屋）由来で語根が違う。西 habitación／伊 camera の対で覚える。",
+      "es": "Del latín habitatio; el italiano camera viene del griego kamara."
+    },
+    "minimal": [
+      {
+        "word": "habitación",
+        "ja": "部屋",
+        "es": "部屋"
+      },
+      {
+        "word": "casa",
+        "ja": "家",
+        "es": "家"
+      }
+    ],
+    "synonyms": [
+      "cuarto",
+      "dormitorio"
+    ],
+    "equivalents": {
+      "en": [
+        "room"
+      ],
+      "de": [
+        "Zimmer"
+      ],
+      "fr": [
+        "chambre"
+      ],
+      "it": [
+        "camera"
+      ],
+      "pt": [
+        "quarto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "habitación doble",
+        "ja": "ダブルルーム"
+      },
+      {
+        "es": "habitación con baño",
+        "ja": "バス付きの部屋"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quisiera una habitación doble para dos noches.",
+        "ja": "ダブルルームを2泊お願いします。"
+      },
+      {
+        "es": "¿La habitación tiene wifi?",
+        "ja": "部屋にWi-Fiはありますか。"
+      }
+    ]
+  },
+  {
+    "id": "llave",
+    "sid": "2026-00145",
+    "word": "llave",
+    "ipa": "/ˈʝaβe/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "llaves"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "鍵"
+      ],
+      "es": [
+        "Instrumento para abrir o cerrar una cerradura."
+      ]
+    },
+    "nuance": {
+      "ja": "llave de la habitación（部屋の鍵）。「蛇口」も llave と言う地域がある。",
+      "es": "La llave de la habitación."
+    },
+    "etymology": {
+      "ja": "ラテン語 clavis（鍵）から。イタリア語 chiave と同語源で、cl- が西 ll-、伊 chi- に変化した対応が分かる。",
+      "es": "Del latín clavis; cognado del italiano chiave."
+    },
+    "minimal": [
+      {
+        "word": "llave",
+        "ja": "鍵",
+        "es": "鍵"
+      },
+      {
+        "word": "puerta",
+        "ja": "ドア",
+        "es": "ドア"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "key"
+      ],
+      "de": [
+        "Schlüssel"
+      ],
+      "fr": [
+        "clé"
+      ],
+      "it": [
+        "chiave"
+      ],
+      "pt": [
+        "chave"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "llave de la habitación",
+        "ja": "部屋の鍵"
+      },
+      {
+        "es": "dejar la llave",
+        "ja": "鍵を預ける"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Me da la llave de la habitación 203?",
+        "ja": "203号室の鍵をください。"
+      },
+      {
+        "es": "Dejamos la llave en recepción.",
+        "ja": "鍵はフロントに預けます。"
+      }
+    ]
+  },
+  {
+    "id": "reserva",
+    "sid": "2026-00146",
+    "word": "reserva",
+    "ipa": "/reˈseɾβa/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "reservas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "予約"
+      ],
+      "es": [
+        "Acción de guardar un sitio, una mesa o una habitación."
+      ]
+    },
+    "nuance": {
+      "ja": "hacer/tener una reserva。動詞は reservar。",
+      "es": "Hacer una reserva, tener una reserva."
+    },
+    "etymology": {
+      "ja": "reservar（取っておく、ラテン語 reservare）の派生。イタリア語 prenotazione は praenotare（前もって記す）由来で語根が違う。西 reserva／伊 prenotazione の対で覚える。",
+      "es": "De reservar; el italiano prenotazione tiene otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "reserva",
+        "ja": "予約",
+        "es": "予約"
+      },
+      {
+        "word": "billete",
+        "ja": "切符",
+        "es": "切符"
+      }
+    ],
+    "synonyms": [
+      "reservación"
+    ],
+    "equivalents": {
+      "en": [
+        "reservation"
+      ],
+      "de": [
+        "Reservierung"
+      ],
+      "fr": [
+        "réservation"
+      ],
+      "it": [
+        "prenotazione"
+      ],
+      "pt": [
+        "reserva"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hacer una reserva",
+        "ja": "予約する"
+      },
+      {
+        "es": "sin reserva",
+        "ja": "予約なしで"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo una reserva a nombre de Tanaka.",
+        "ja": "タナカの名前で予約しています。"
+      },
+      {
+        "es": "¿Necesito reserva para cenar aquí?",
+        "ja": "ここで夕食を取るのに予約は必要ですか。"
+      }
+    ]
+  },
+  {
+    "id": "pedir",
+    "sid": "2026-00147",
+    "word": "pedir",
+    "ipa": "/peˈðiɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "pedido",
+      "gerundPresent": "pidiendo",
+      "pattern": "pedir + comida / cosa"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "注文する",
+        "頼む・求める"
+      ],
+      "es": [
+        "Solicitar algo; encargar comida o bebida."
+      ]
+    },
+    "nuance": {
+      "ja": "母音変化 e→i（pido, pidió）。レストランの注文は pedir。preguntar（質問する）と混同注意。",
+      "es": "Cambio e→i: pido, pidió. No confundir con preguntar."
+    },
+    "etymology": {
+      "ja": "ラテン語 petere（求める）から。イタリア語 chiedere は quaerere（探す・尋ねる）由来で語根が違う。西 pedir／伊 chiedere の対で覚える。伊の注文は ordinare も使う。",
+      "es": "Del latín petere; el italiano chiedere viene de quaerere."
+    },
+    "minimal": [
+      {
+        "word": "pedir",
+        "ja": "注文する・頼む",
+        "es": "注文する・頼む"
+      },
+      {
+        "word": "preguntar",
+        "ja": "質問する",
+        "es": "質問する"
+      }
+    ],
+    "synonyms": [
+      "solicitar",
+      "encargar"
+    ],
+    "equivalents": {
+      "en": [
+        "to order",
+        "to ask for"
+      ],
+      "de": [
+        "bestellen"
+      ],
+      "fr": [
+        "commander",
+        "demander"
+      ],
+      "it": [
+        "chiedere",
+        "ordinare"
+      ],
+      "pt": [
+        "pedir"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pedir la cuenta",
+        "ja": "会計を頼む"
+      },
+      {
+        "es": "pedir un café",
+        "ja": "コーヒーを注文する"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Qué va a pedir? — Para mí, la paella, por favor.",
+        "ja": "何になさいますか。— 私はパエリアをください。"
+      },
+      {
+        "es": "Perdone, quisiéramos pedir.",
+        "ja": "すみません、注文をお願いします。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "pido",
+          "pides",
+          "pide",
+          "pedimos",
+          "pedís",
+          "piden"
+        ],
+        "Pretérito indefinido": [
+          "pedí",
+          "pediste",
+          "pidió",
+          "pedimos",
+          "pedisteis",
+          "pidieron"
+        ],
+        "Futuro simple": [
+          "pediré",
+          "pedirás",
+          "pedirá",
+          "pediremos",
+          "pediréis",
+          "pedirán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "pida",
+          "pidas",
+          "pida",
+          "pidamos",
+          "pidáis",
+          "pidan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "menu",
+    "sid": "2026-00148",
+    "word": "menú",
+    "ipa": "/meˈnu/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "menús"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "メニュー",
+        "定食（menú del día）"
+      ],
+      "es": [
+        "Lista de platos de un restaurante; comida completa a precio fijo."
+      ]
+    },
+    "nuance": {
+      "ja": "menú del día は昼の定食。品書きそのものは carta とも言う（la carta, por favor）。",
+      "es": "El menú del día es la comida completa; la lista de platos es la carta."
+    },
+    "etymology": {
+      "ja": "フランス語 menu（細かい→明細）から。イタリア語 menù と同語源の借用。",
+      "es": "Del francés menu; cognado del italiano menù."
+    },
+    "minimal": [
+      {
+        "word": "menú",
+        "ja": "メニュー・定食",
+        "es": "メニュー・定食"
+      },
+      {
+        "word": "carta",
+        "ja": "品書き",
+        "es": "品書き"
+      }
+    ],
+    "synonyms": [
+      "carta"
+    ],
+    "equivalents": {
+      "en": [
+        "menu"
+      ],
+      "de": [
+        "Speisekarte",
+        "Menü"
+      ],
+      "fr": [
+        "menu",
+        "carte"
+      ],
+      "it": [
+        "menù"
+      ],
+      "pt": [
+        "menu",
+        "cardápio"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "menú del día",
+        "ja": "本日の定食"
+      },
+      {
+        "es": "ver el menú",
+        "ja": "メニューを見る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Me trae el menú, por favor?",
+        "ja": "メニューを持ってきていただけますか。"
+      },
+      {
+        "es": "El menú del día cuesta doce euros.",
+        "ja": "本日の定食は12ユーロです。"
+      }
+    ]
+  },
+  {
+    "id": "camarero",
+    "sid": "2026-00149",
+    "word": "camarero",
+    "ipa": "/kamaˈɾeɾo/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "camareros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ウェイター・店員"
+      ],
+      "es": [
+        "Persona que sirve en un restaurante o bar."
+      ]
+    },
+    "nuance": {
+      "ja": "女性は camarera。呼びかけは ¡Perdone! が丁寧で、¡Camarero! と直接呼ぶのはやや粗い。",
+      "es": "Femenino: camarera. Para llamar, mejor ¡Perdone!"
+    },
+    "etymology": {
+      "ja": "cámara（部屋・宮廷の間）からの派生で、もとは「部屋係」。イタリア語 cameriere と同語源。",
+      "es": "De cámara; cognado del italiano cameriere."
+    },
+    "minimal": [
+      {
+        "word": "camarero",
+        "ja": "ウェイター",
+        "es": "ウェイター"
+      },
+      {
+        "word": "cliente",
+        "ja": "客",
+        "es": "客"
+      }
+    ],
+    "synonyms": [
+      "mesero"
+    ],
+    "equivalents": {
+      "en": [
+        "waiter"
+      ],
+      "de": [
+        "Kellner"
+      ],
+      "fr": [
+        "serveur"
+      ],
+      "it": [
+        "cameriere"
+      ],
+      "pt": [
+        "garçom"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "llamar al camarero",
+        "ja": "店員を呼ぶ"
+      },
+      {
+        "es": "el camarero trae la cuenta",
+        "ja": "店員が会計を持ってくる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Perdone, ¿me trae la cuenta, por favor?",
+        "ja": "すみません、お会計をお願いします。"
+      },
+      {
+        "es": "El camarero es muy amable.",
+        "ja": "店員さんはとても親切です。"
+      }
+    ]
+  },
+  {
+    "id": "mesa",
+    "sid": "2026-00150",
+    "word": "mesa",
+    "ipa": "/ˈmesa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "mesas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "テーブル・食卓"
+      ],
+      "es": [
+        "Mueble con tablero horizontal para comer o trabajar."
+      ]
+    },
+    "nuance": {
+      "ja": "mesa para dos（2名席）。poner la mesa（食卓を整える）。",
+      "es": "Mesa para dos; poner la mesa."
+    },
+    "etymology": {
+      "ja": "ラテン語 mensa（食卓）から。イタリア語 tavolo は tabula（板）由来で語根が違う。西 mesa／伊 tavolo の対で覚える。",
+      "es": "Del latín mensa; el italiano tavolo viene de tabula."
+    },
+    "minimal": [
+      {
+        "word": "mesa",
+        "ja": "テーブル",
+        "es": "テーブル"
+      },
+      {
+        "word": "silla",
+        "ja": "椅子",
+        "es": "椅子"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "table"
+      ],
+      "de": [
+        "Tisch"
+      ],
+      "fr": [
+        "table"
+      ],
+      "it": [
+        "tavolo"
+      ],
+      "pt": [
+        "mesa"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mesa para dos",
+        "ja": "2名席"
+      },
+      {
+        "es": "reservar una mesa",
+        "ja": "席を予約する"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Tienen una mesa para dos?",
+        "ja": "2名席はありますか。"
+      },
+      {
+        "es": "Quisiera una mesa junto a la ventana.",
+        "ja": "窓際の席をお願いします。"
+      }
+    ]
+  },
+  {
+    "id": "vaso",
+    "sid": "2026-00151",
+    "word": "vaso",
+    "ipa": "/ˈbaso/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "vasos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "グラス・コップ"
+      ],
+      "es": [
+        "Recipiente para beber."
+      ]
+    },
+    "nuance": {
+      "ja": "vaso de agua（水のグラス）。ワイングラスは copa。",
+      "es": "Un vaso de agua; la copa es para el vino."
+    },
+    "etymology": {
+      "ja": "ラテン語 vasum（容器）から。イタリア語 bicchiere は中世ラテン語 bicarium 由来で語根が違う。西 vaso／伊 bicchiere の対で覚える。",
+      "es": "Del latín vasum; el italiano bicchiere tiene otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "vaso",
+        "ja": "グラス",
+        "es": "グラス"
+      },
+      {
+        "word": "copa",
+        "ja": "ワイングラス",
+        "es": "ワイングラス"
+      }
+    ],
+    "synonyms": [
+      "copa"
+    ],
+    "equivalents": {
+      "en": [
+        "glass"
+      ],
+      "de": [
+        "Glas"
+      ],
+      "fr": [
+        "verre"
+      ],
+      "it": [
+        "bicchiere"
+      ],
+      "pt": [
+        "copo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "vaso de agua",
+        "ja": "水のグラス"
+      },
+      {
+        "es": "un vaso de vino",
+        "ja": "ワイン1杯"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Me trae un vaso de agua, por favor?",
+        "ja": "水を1杯いただけますか。"
+      },
+      {
+        "es": "Quisiera un vaso de vino tinto.",
+        "ja": "赤ワインを1杯ください。"
+      }
+    ]
+  },
+  {
+    "id": "botella",
+    "sid": "2026-00152",
+    "word": "botella",
+    "ipa": "/boˈteʝa/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "botellas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "瓶・ボトル"
+      ],
+      "es": [
+        "Recipiente de vidrio o plástico para líquidos."
+      ]
+    },
+    "nuance": {
+      "ja": "botella de agua / de vino。una botella entera（1本丸ごと）。",
+      "es": "Botella de agua, botella de vino."
+    },
+    "etymology": {
+      "ja": "中世ラテン語 butticula（小さな樽）から、フランス語 bouteille 経由。イタリア語 bottiglia と同語源。",
+      "es": "Del francés bouteille; cognado del italiano bottiglia."
+    },
+    "minimal": [
+      {
+        "word": "botella",
+        "ja": "瓶",
+        "es": "瓶"
+      },
+      {
+        "word": "vaso",
+        "ja": "グラス",
+        "es": "グラス"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "bottle"
+      ],
+      "de": [
+        "Flasche"
+      ],
+      "fr": [
+        "bouteille"
+      ],
+      "it": [
+        "bottiglia"
+      ],
+      "pt": [
+        "garrafa"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "botella de vino",
+        "ja": "ワインのボトル"
+      },
+      {
+        "es": "botella de agua",
+        "ja": "水のボトル"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Me trae una botella de agua sin gas?",
+        "ja": "ガスなしの水を1本ください。"
+      },
+      {
+        "es": "Compartimos una botella de vino blanco.",
+        "ja": "白ワインを1本分け合いました。"
+      }
+    ]
+  },
+  {
+    "id": "desayuno",
+    "sid": "2026-00153",
+    "word": "desayuno",
+    "ipa": "/desaˈʝuno/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "desayunos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "朝食"
+      ],
+      "es": [
+        "Primera comida del día."
+      ]
+    },
+    "nuance": {
+      "ja": "動詞は desayunar。ホテルの desayuno incluido（朝食付き）。",
+      "es": "El verbo es desayunar. Desayuno incluido."
+    },
+    "etymology": {
+      "ja": "des-（解く）＋ayuno（断食、ラテン語 ieiunium）で「断食を解く」が原義。イタリア語 colazione は collatio 由来で語根が違う。西 desayuno／伊 colazione の対で覚える。",
+      "es": "De des- + ayuno; el italiano colazione tiene otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "desayuno",
+        "ja": "朝食",
+        "es": "朝食"
+      },
+      {
+        "word": "cena",
+        "ja": "夕食",
+        "es": "夕食"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "breakfast"
+      ],
+      "de": [
+        "Frühstück"
+      ],
+      "fr": [
+        "petit déjeuner"
+      ],
+      "it": [
+        "colazione"
+      ],
+      "pt": [
+        "café da manhã"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tomar el desayuno",
+        "ja": "朝食を取る"
+      },
+      {
+        "es": "desayuno incluido",
+        "ja": "朝食付き"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿A qué hora es el desayuno?",
+        "ja": "朝食は何時ですか。"
+      },
+      {
+        "es": "El desayuno está incluido en el precio.",
+        "ja": "朝食は料金に含まれています。"
+      }
+    ]
+  },
+  {
+    "id": "almuerzo",
+    "sid": "2026-00154",
+    "word": "almuerzo",
+    "ipa": "/alˈmweɾθo/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "almuerzos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "昼食"
+      ],
+      "es": [
+        "Comida del mediodía."
+      ]
+    },
+    "nuance": {
+      "ja": "スペインの昼食は14時ごろと遅め。動詞 almorzar（母音変化 o→ue）。",
+      "es": "En España se almuerza hacia las dos."
+    },
+    "etymology": {
+      "ja": "ラテン語 admordere（かじる）系の古形からとされる。イタリア語 pranzo は prandium 由来で語根が違う。西 almuerzo／伊 pranzo の対で覚える。",
+      "es": "De origen latino distinto; el italiano pranzo viene de prandium."
+    },
+    "minimal": [
+      {
+        "word": "almuerzo",
+        "ja": "昼食",
+        "es": "昼食"
+      },
+      {
+        "word": "desayuno",
+        "ja": "朝食",
+        "es": "朝食"
+      }
+    ],
+    "synonyms": [
+      "comida"
+    ],
+    "equivalents": {
+      "en": [
+        "lunch"
+      ],
+      "de": [
+        "Mittagessen"
+      ],
+      "fr": [
+        "déjeuner"
+      ],
+      "it": [
+        "pranzo"
+      ],
+      "pt": [
+        "almoço"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hora del almuerzo",
+        "ja": "昼食の時間"
+      },
+      {
+        "es": "almuerzo ligero",
+        "ja": "軽い昼食"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Dónde almorzamos hoy?",
+        "ja": "今日はどこで昼食を取りますか。"
+      },
+      {
+        "es": "El almuerzo es a las dos.",
+        "ja": "昼食は2時です。"
+      }
+    ]
+  },
+  {
+    "id": "cena",
+    "sid": "2026-00155",
+    "word": "cena",
+    "ipa": "/ˈθena/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "cenas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "夕食"
+      ],
+      "es": [
+        "Comida de la noche."
+      ]
+    },
+    "nuance": {
+      "ja": "スペインの夕食は21時以降が普通。動詞は cenar。",
+      "es": "En España se cena a partir de las nueve."
+    },
+    "etymology": {
+      "ja": "ラテン語 cena（夕食）から。イタリア語 cena と同語源・同形。",
+      "es": "Del latín cena; idéntico al italiano cena."
+    },
+    "minimal": [
+      {
+        "word": "cena",
+        "ja": "夕食",
+        "es": "夕食"
+      },
+      {
+        "word": "desayuno",
+        "ja": "朝食",
+        "es": "朝食"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "dinner"
+      ],
+      "de": [
+        "Abendessen"
+      ],
+      "fr": [
+        "dîner"
+      ],
+      "it": [
+        "cena"
+      ],
+      "pt": [
+        "jantar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hora de la cena",
+        "ja": "夕食の時間"
+      },
+      {
+        "es": "cena ligera",
+        "ja": "軽い夕食"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿A qué hora cenamos?",
+        "ja": "夕食は何時にしますか。"
+      },
+      {
+        "es": "Reservé una mesa para la cena.",
+        "ja": "夕食の席を予約しました。"
+      }
+    ]
+  },
+  {
+    "id": "postre",
+    "sid": "2026-00156",
+    "word": "postre",
+    "ipa": "/ˈpostɾe/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "postres"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "デザート"
+      ],
+      "es": [
+        "Plato dulce al final de la comida."
+      ]
+    },
+    "nuance": {
+      "ja": "de postre（デザートに）。¿Qué hay de postre?（デザートは何がありますか）。",
+      "es": "De postre; ¿qué hay de postre?"
+    },
+    "etymology": {
+      "ja": "ラテン語 posterus（後の）から、「食事の後に出るもの」が原義。イタリア語 dolce（甘いもの）とは語根が違う。西 postre／伊 dolce の対で覚える。",
+      "es": "Del latín posterus; el italiano dolce tiene otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "postre",
+        "ja": "デザート",
+        "es": "デザート"
+      },
+      {
+        "word": "dulce",
+        "ja": "甘い・お菓子",
+        "es": "甘い・お菓子"
+      }
+    ],
+    "synonyms": [
+      "dulce"
+    ],
+    "equivalents": {
+      "en": [
+        "dessert"
+      ],
+      "de": [
+        "Nachtisch"
+      ],
+      "fr": [
+        "dessert"
+      ],
+      "it": [
+        "dolce",
+        "dessert"
+      ],
+      "pt": [
+        "sobremesa"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "de postre",
+        "ja": "デザートに"
+      },
+      {
+        "es": "postre de chocolate",
+        "ja": "チョコレートのデザート"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Qué hay de postre?",
+        "ja": "デザートは何がありますか。"
+      },
+      {
+        "es": "De postre quiero un helado.",
+        "ja": "デザートにアイスクリームをください。"
+      }
+    ]
+  },
+  {
+    "id": "propina",
+    "sid": "2026-00157",
+    "word": "propina",
+    "ipa": "/pɾoˈpina/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "propinas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "チップ"
+      ],
+      "es": [
+        "Dinero extra que se da por un servicio."
+      ]
+    },
+    "nuance": {
+      "ja": "スペインでは義務ではなく、サービスが良ければ小銭を置く程度。",
+      "es": "En España no es obligatoria; se deja algo si el servicio es bueno."
+    },
+    "etymology": {
+      "ja": "ラテン語 propinare（酒を勧める、ギリシャ語由来）から。イタリア語 mancia はフランス語 manche 経由の別系統で語根が違う。西 propina／伊 mancia の対で覚える。",
+      "es": "Del latín propinare; el italiano mancia tiene otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "propina",
+        "ja": "チップ",
+        "es": "チップ"
+      },
+      {
+        "word": "cuenta",
+        "ja": "会計",
+        "es": "会計"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "tip"
+      ],
+      "de": [
+        "Trinkgeld"
+      ],
+      "fr": [
+        "pourboire"
+      ],
+      "it": [
+        "mancia"
+      ],
+      "pt": [
+        "gorjeta"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "dejar propina",
+        "ja": "チップを置く"
+      },
+      {
+        "es": "propina incluida",
+        "ja": "チップ込み"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Dejamos una propina de dos euros.",
+        "ja": "2ユーロのチップを置きました。"
+      },
+      {
+        "es": "¿La propina está incluida?",
+        "ja": "チップは含まれていますか。"
+      }
+    ]
+  },
+  {
+    "id": "rico",
+    "sid": "2026-00158",
+    "word": "rico",
+    "ipa": "/ˈriko/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "美味しい",
+        "金持ちの・豊かな"
+      ],
+      "es": [
+        "Sabroso; que tiene mucho dinero."
+      ]
+    },
+    "nuance": {
+      "ja": "estar rico で「美味しい」、ser rico で「金持ち」。ser/estar の意味差が出る代表例。",
+      "es": "Estar rico: sabroso. Ser rico: tener dinero."
+    },
+    "etymology": {
+      "ja": "ゲルマン語系（古高ドイツ語 rihhi「力のある」）から。イタリア語 ricco と同語源だが、伊で「美味しい」は buono が普通。西 rico（美味しい）／伊 buono の対で覚える。",
+      "es": "De origen germánico; cognado del italiano ricco, pero «sabroso» en italiano es buono."
+    },
+    "minimal": [
+      {
+        "word": "estar rico",
+        "ja": "美味しい",
+        "es": "美味しい"
+      },
+      {
+        "word": "ser rico",
+        "ja": "金持ちだ",
+        "es": "金持ちだ"
+      }
+    ],
+    "synonyms": [
+      "sabroso",
+      "delicioso"
+    ],
+    "equivalents": {
+      "en": [
+        "delicious",
+        "rich"
+      ],
+      "de": [
+        "lecker",
+        "reich"
+      ],
+      "fr": [
+        "délicieux",
+        "riche"
+      ],
+      "it": [
+        "buono",
+        "ricco"
+      ],
+      "pt": [
+        "gostoso",
+        "rico"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar muy rico",
+        "ja": "とても美味しい"
+      },
+      {
+        "es": "¡Qué rico!",
+        "ja": "なんて美味しいんだろう"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La paella está muy rica.",
+        "ja": "パエリアがとても美味しいです。"
+      },
+      {
+        "es": "¡Qué rico está este postre!",
+        "ja": "このデザート、なんて美味しいんでしょう。"
+      }
+    ]
+  },
+  {
+    "id": "picante",
+    "sid": "2026-00159",
+    "word": "picante",
+    "ipa": "/piˈkante/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "辛い"
+      ],
+      "es": [
+        "Que pica, como la guindilla."
+      ]
+    },
+    "nuance": {
+      "ja": "¿Pica?（辛いですか）。辛さ控えめは poco picante、辛くないは sin picante / no pica。",
+      "es": "Poco picante; no pica si no es picante."
+    },
+    "etymology": {
+      "ja": "picar（刺す・つつく）の現在分詞から。イタリア語 piccante と同語源で、どちらも「刺すような辛さ」が原義。",
+      "es": "De picar; cognado del italiano piccante."
+    },
+    "minimal": [
+      {
+        "word": "picante",
+        "ja": "辛い",
+        "es": "辛い"
+      },
+      {
+        "word": "dulce",
+        "ja": "甘い",
+        "es": "甘い"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "spicy"
+      ],
+      "de": [
+        "scharf"
+      ],
+      "fr": [
+        "épicé",
+        "piquant"
+      ],
+      "it": [
+        "piccante"
+      ],
+      "pt": [
+        "picante"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "poco picante",
+        "ja": "辛さ控えめ"
+      },
+      {
+        "es": "muy picante",
+        "ja": "とても辛い"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Este plato es picante?",
+        "ja": "この料理は辛いですか。"
+      },
+      {
+        "es": "Sin picante, por favor.",
+        "ja": "辛くしないでください。"
+      }
+    ]
+  },
+  {
+    "id": "sin",
+    "sid": "2026-00160",
+    "word": "sin",
+    "ipa": "/sin/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "preposition",
+      "label": {
+        "ja": "前置詞",
+        "es": "preposición"
+      },
+      "pattern": "sin + sustantivo/infinitivo"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜なしで"
+      ],
+      "es": [
+        "Indica ausencia o carencia."
+      ]
+    },
+    "nuance": {
+      "ja": "con の反対。注文では sin hielo（氷なし）、sin azúcar（砂糖なし）、para llevar と並ぶ実用表現。sin + 不定詞で「〜せずに」。",
+      "es": "Lo contrario de con: sin hielo, sin azúcar."
+    },
+    "etymology": {
+      "ja": "ラテン語 sine（なしに）から。イタリア語 senza は absentia（不在）由来で語根が違う。西 sin／伊 senza の対で覚える。",
+      "es": "Del latín sine; el italiano senza viene de absentia."
+    },
+    "minimal": [
+      {
+        "word": "sin",
+        "ja": "〜なしで",
+        "es": "〜なしで"
+      },
+      {
+        "word": "con",
+        "ja": "〜と一緒に・〜入りで",
+        "es": "〜と一緒に・〜入りで"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "without"
+      ],
+      "de": [
+        "ohne"
+      ],
+      "fr": [
+        "sans"
+      ],
+      "it": [
+        "senza"
+      ],
+      "pt": [
+        "sem"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "sin hielo",
+        "ja": "氷なしで"
+      },
+      {
+        "es": "sin azúcar",
+        "ja": "砂糖なしで"
+      },
+      {
+        "es": "para llevar",
+        "ja": "持ち帰りで"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Un café sin azúcar, por favor.",
+        "ja": "砂糖なしのコーヒーをください。"
+      },
+      {
+        "es": "¿Es para llevar o para tomar aquí?",
+        "ja": "持ち帰りですか、店内でお召し上がりですか。"
+      }
+    ]
+  }
+]

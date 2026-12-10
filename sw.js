@@ -1,5 +1,5 @@
 "use strict";
-const CACHE = "espanol-trainer-v2";
+const CACHE = "espanol-trainer-v3";
 const ASSETS = [
   "./",
   "./index.html",
@@ -9,7 +9,8 @@ const ASSETS = [
   "./icon.svg",
   "./data/words.json?v=1",
   "./data/words2.json?v=1",
-  "./data/words3.json?v=1"
+  "./data/words3.json?v=1",
+  "./data/words4.json?v=1"
 ];
 
 self.addEventListener("install", (event) => {
