@@ -1,0 +1,4001 @@
+[
+  {
+    "id": "piso",
+    "sid": "2026-00161",
+    "word": "piso",
+    "ipa": "/ˈpiso/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "pisos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "マンションの一室",
+        "階・フロア"
+      ],
+      "es": [
+        "Vivienda en un edificio; planta de un edificio."
+      ]
+    },
+    "nuance": {
+      "ja": "スペインでは piso が集合住宅の一室の普通の言い方。primer piso は「2階」（地上階は planta baja）。",
+      "es": "Vivo en un piso; primer piso = segunda planta."
+    },
+    "etymology": {
+      "ja": "ラテン語 pinsare（踏み固める）由来の pisar から。イタリア語は階が piano、住戸が appartamento で語根が違う。西 piso／伊 piano・appartamento の対で覚える。",
+      "es": "De pisar; el italiano dice piano y appartamento."
+    },
+    "minimal": [
+      {
+        "word": "piso",
+        "ja": "マンションの一室",
+        "es": "マンションの一室"
+      },
+      {
+        "word": "casa",
+        "ja": "家",
+        "es": "家"
+      }
+    ],
+    "synonyms": [
+      "apartamento",
+      "planta"
+    ],
+    "equivalents": {
+      "en": [
+        "flat",
+        "floor"
+      ],
+      "de": [
+        "Wohnung",
+        "Stock"
+      ],
+      "fr": [
+        "appartement",
+        "étage"
+      ],
+      "it": [
+        "appartamento",
+        "piano"
+      ],
+      "pt": [
+        "apartamento",
+        "andar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "piso de alquiler",
+        "ja": "賃貸マンション"
+      },
+      {
+        "es": "primer piso",
+        "ja": "2階"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Vivo en un piso pequeño cerca del centro.",
+        "ja": "中心部近くの小さなマンションに住んでいます。"
+      },
+      {
+        "es": "Mi oficina está en el tercer piso.",
+        "ja": "私の事務所は4階にあります。"
+      }
+    ]
+  },
+  {
+    "id": "apartamento",
+    "sid": "2026-00162",
+    "word": "apartamento",
+    "ipa": "/apaɾtaˈmento/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "apartamentos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "アパートメント・マンションの一室"
+      ],
+      "es": [
+        "Vivienda independiente en un edificio."
+      ]
+    },
+    "nuance": {
+      "ja": "piso よりやや改まった・中南米寄りの言い方。apartamento turístico は民泊。",
+      "es": "Apartamento turístico = alquiler vacacional."
+    },
+    "etymology": {
+      "ja": "イタリア語 appartamento と同語源（apartar「離す」系、仏 appartement 経由）。スペインでは日常語は piso の方が普通。",
+      "es": "Del francés appartement, como el italiano appartamento."
+    },
+    "minimal": [
+      {
+        "word": "apartamento",
+        "ja": "アパートメント・マンションの一室",
+        "es": "アパートメント・マンションの一室"
+      },
+      {
+        "word": "piso",
+        "ja": "マンション",
+        "es": "マンション"
+      }
+    ],
+    "synonyms": [
+      "piso"
+    ],
+    "equivalents": {
+      "en": [
+        "apartment"
+      ],
+      "de": [
+        "Apartment"
+      ],
+      "fr": [
+        "appartement"
+      ],
+      "it": [
+        "appartamento"
+      ],
+      "pt": [
+        "apartamento"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "apartamento turístico",
+        "ja": "民泊・観光用アパート"
+      },
+      {
+        "es": "alquilar un apartamento",
+        "ja": "アパートを借りる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Buscamos un apartamento con dos dormitorios.",
+        "ja": "寝室2つのアパートを探しています。"
+      },
+      {
+        "es": "El apartamento está en el centro.",
+        "ja": "アパートは中心部にあります。"
+      }
+    ]
+  },
+  {
+    "id": "dormitorio",
+    "sid": "2026-00163",
+    "word": "dormitorio",
+    "ipa": "/doɾmiˈtoɾjo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "dormitorios"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "寝室"
+      ],
+      "es": [
+        "Habitación para dormir."
+      ]
+    },
+    "nuance": {
+      "ja": "家の間取り説明の定番語。piso de dos dormitorios（2LDK相当の言い方）。",
+      "es": "Piso de dos dormitorios."
+    },
+    "etymology": {
+      "ja": "ラテン語 dormitorium（寝る場所）から。イタリア語は camera da letto と言い、dormitorio は寮の共同寝室など限定的。西 dormitorio／伊 camera da letto の対で覚える。",
+      "es": "Del latín dormitorium; el italiano dice camera da letto."
+    },
+    "minimal": [
+      {
+        "word": "dormitorio",
+        "ja": "寝室",
+        "es": "寝室"
+      },
+      {
+        "word": "habitación",
+        "ja": "部屋",
+        "es": "部屋"
+      }
+    ],
+    "synonyms": [
+      "cuarto"
+    ],
+    "equivalents": {
+      "en": [
+        "bedroom"
+      ],
+      "de": [
+        "Schlafzimmer"
+      ],
+      "fr": [
+        "chambre"
+      ],
+      "it": [
+        "camera da letto"
+      ],
+      "pt": [
+        "quarto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "dormitorio principal",
+        "ja": "主寝室"
+      },
+      {
+        "es": "piso de tres dormitorios",
+        "ja": "寝室3つのマンション"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El dormitorio tiene una ventana grande.",
+        "ja": "寝室には大きな窓があります。"
+      },
+      {
+        "es": "Los niños duermen en el dormitorio pequeño.",
+        "ja": "子供たちは小さい寝室で寝ます。"
+      }
+    ]
+  },
+  {
+    "id": "cocina",
+    "sid": "2026-00164",
+    "word": "cocina",
+    "ipa": "/koˈθina/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "cocinas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "台所・キッチン",
+        "料理"
+      ],
+      "es": [
+        "Habitación para cocinar; arte de cocinar."
+      ]
+    },
+    "nuance": {
+      "ja": "部屋も料理も cocina。cocina española（スペイン料理）。",
+      "es": "La cocina española es famosa."
+    },
+    "etymology": {
+      "ja": "ラテン語 coquina から、イタリア語 cucina と同語源。形も意味もほぼ同じで覚えやすい。",
+      "es": "Del latín coquina, como el italiano cucina."
+    },
+    "minimal": [
+      {
+        "word": "cocina",
+        "ja": "台所・キッチン",
+        "es": "台所・キッチン"
+      },
+      {
+        "word": "comedor",
+        "ja": "食堂",
+        "es": "食堂"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "kitchen",
+        "cuisine"
+      ],
+      "de": [
+        "Küche"
+      ],
+      "fr": [
+        "cuisine"
+      ],
+      "it": [
+        "cucina"
+      ],
+      "pt": [
+        "cozinha"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "cocina española",
+        "ja": "スペイン料理"
+      },
+      {
+        "es": "muebles de cocina",
+        "ja": "キッチン家具"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La cocina es pequeña pero luminosa.",
+        "ja": "台所は小さいですが明るいです。"
+      },
+      {
+        "es": "Me gusta la cocina italiana.",
+        "ja": "イタリア料理が好きです。"
+      }
+    ]
+  },
+  {
+    "id": "bano",
+    "sid": "2026-00165",
+    "word": "baño",
+    "ipa": "/ˈbaɲo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "baños"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "浴室・トイレ",
+        "入浴"
+      ],
+      "es": [
+        "Habitación con ducha o bañera y váter; acción de bañarse."
+      ]
+    },
+    "nuance": {
+      "ja": "レストランでトイレを聞くときも ¿Dónde está el baño? が普通。",
+      "es": "¿Dónde está el baño?"
+    },
+    "etymology": {
+      "ja": "ラテン語 balneum から、イタリア語 bagno と同語源。ñ と gn の対応（西 ñ／伊 gn）も覚えどころ。",
+      "es": "Del latín balneum, como el italiano bagno."
+    },
+    "minimal": [
+      {
+        "word": "baño",
+        "ja": "浴室・トイレ",
+        "es": "浴室・トイレ"
+      },
+      {
+        "word": "ducha",
+        "ja": "シャワー",
+        "es": "シャワー"
+      }
+    ],
+    "synonyms": [
+      "aseo",
+      "servicio"
+    ],
+    "equivalents": {
+      "en": [
+        "bathroom"
+      ],
+      "de": [
+        "Bad",
+        "Toilette"
+      ],
+      "fr": [
+        "salle de bain",
+        "toilettes"
+      ],
+      "it": [
+        "bagno"
+      ],
+      "pt": [
+        "banheiro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "cuarto de baño",
+        "ja": "浴室"
+      },
+      {
+        "es": "baño completo",
+        "ja": "バス・トイレ付き"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Perdone, ¿dónde está el baño?",
+        "ja": "すみません、トイレはどこですか。"
+      },
+      {
+        "es": "El baño está al fondo, a la derecha.",
+        "ja": "トイレは奥の右側です。"
+      }
+    ]
+  },
+  {
+    "id": "salon",
+    "sid": "2026-00166",
+    "word": "salón",
+    "ipa": "/saˈlon/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "salones"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "リビング・居間",
+        "ホール・大広間"
+      ],
+      "es": [
+        "Habitación principal para estar y recibir visitas."
+      ]
+    },
+    "nuance": {
+      "ja": "家の salón はリビング。salón de actos は講堂。",
+      "es": "El salón tiene un sofá grande."
+    },
+    "etymology": {
+      "ja": "イタリア語 salone と同語源（sala の拡大形）だが、伊 salone は大広間寄りで、家のリビングは soggiorno と言うことが多い。用法のずれに注意。",
+      "es": "Como el italiano salone, pero en casa el italiano dice soggiorno."
+    },
+    "minimal": [
+      {
+        "word": "salón",
+        "ja": "リビング・居間",
+        "es": "リビング・居間"
+      },
+      {
+        "word": "comedor",
+        "ja": "食堂",
+        "es": "食堂"
+      }
+    ],
+    "synonyms": [
+      "sala de estar"
+    ],
+    "equivalents": {
+      "en": [
+        "living room",
+        "hall"
+      ],
+      "de": [
+        "Wohnzimmer",
+        "Saal"
+      ],
+      "fr": [
+        "salon"
+      ],
+      "it": [
+        "soggiorno",
+        "salone"
+      ],
+      "pt": [
+        "sala de estar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "salón-comedor",
+        "ja": "リビングダイニング"
+      },
+      {
+        "es": "salón de actos",
+        "ja": "講堂"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El salón tiene mucha luz.",
+        "ja": "リビングはとても明るいです。"
+      },
+      {
+        "es": "Vemos la tele en el salón.",
+        "ja": "リビングでテレビを見ます。"
+      }
+    ]
+  },
+  {
+    "id": "comedor",
+    "sid": "2026-00167",
+    "word": "comedor",
+    "ipa": "/komeˈðoɾ/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "comedores"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "食堂・ダイニング"
+      ],
+      "es": [
+        "Habitación para comer."
+      ]
+    },
+    "nuance": {
+      "ja": "comer＋-dor（場所）。salón-comedor で一体型も多い。",
+      "es": "Comemos en el comedor."
+    },
+    "etymology": {
+      "ja": "comer から作られた語。イタリア語は sala da pranzo と言い、対応する一語がない。西 comedor／伊 sala da pranzo の対で覚える。",
+      "es": "De comer; el italiano dice sala da pranzo."
+    },
+    "minimal": [
+      {
+        "word": "comedor",
+        "ja": "食堂・ダイニング",
+        "es": "食堂・ダイニング"
+      },
+      {
+        "word": "cocina",
+        "ja": "台所",
+        "es": "台所"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "dining room"
+      ],
+      "de": [
+        "Esszimmer"
+      ],
+      "fr": [
+        "salle à manger"
+      ],
+      "it": [
+        "sala da pranzo"
+      ],
+      "pt": [
+        "sala de jantar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "salón-comedor",
+        "ja": "リビングダイニング"
+      },
+      {
+        "es": "mesa de comedor",
+        "ja": "ダイニングテーブル"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El comedor está junto a la cocina.",
+        "ja": "食堂は台所の隣です。"
+      },
+      {
+        "es": "Cenamos en el comedor con amigos.",
+        "ja": "友達と食堂で夕食を取ります。"
+      }
+    ]
+  },
+  {
+    "id": "jardin",
+    "sid": "2026-00168",
+    "word": "jardín",
+    "ipa": "/xaɾˈðin/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "jardines"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "庭・庭園"
+      ],
+      "es": [
+        "Terreno con plantas junto a una casa."
+      ]
+    },
+    "nuance": {
+      "ja": "jardín botánico は植物園。",
+      "es": "La casa tiene un jardín."
+    },
+    "etymology": {
+      "ja": "古フランス語 jardin 経由で、イタリア語 giardino と同語源（ゲルマン語系「囲い」）。西 j-／伊 gi- の対応。",
+      "es": "Del francés jardin, como el italiano giardino."
+    },
+    "minimal": [
+      {
+        "word": "jardín",
+        "ja": "庭・庭園",
+        "es": "庭・庭園"
+      },
+      {
+        "word": "terraza",
+        "ja": "テラス",
+        "es": "テラス"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "garden"
+      ],
+      "de": [
+        "Garten"
+      ],
+      "fr": [
+        "jardin"
+      ],
+      "it": [
+        "giardino"
+      ],
+      "pt": [
+        "jardim"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "jardín botánico",
+        "ja": "植物園"
+      },
+      {
+        "es": "silla de jardín",
+        "ja": "庭用椅子"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Los niños juegan en el jardín.",
+        "ja": "子供たちは庭で遊んでいます。"
+      },
+      {
+        "es": "El jardín tiene muchas flores.",
+        "ja": "庭には花がたくさんあります。"
+      }
+    ]
+  },
+  {
+    "id": "terraza",
+    "sid": "2026-00169",
+    "word": "terraza",
+    "ipa": "/teˈraθa/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "terrazas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "テラス・バルコニー",
+        "（カフェの）屋外席"
+      ],
+      "es": [
+        "Espacio exterior de una casa o de un bar."
+      ]
+    },
+    "nuance": {
+      "ja": "カフェの屋外席も terraza。en la terraza（テラス席で）。",
+      "es": "Tomamos café en la terraza."
+    },
+    "etymology": {
+      "ja": "terra（土）系でイタリア語 terrazza と同語源。意味もほぼ同じ。",
+      "es": "Como el italiano terrazza."
+    },
+    "minimal": [
+      {
+        "word": "terraza",
+        "ja": "テラス・バルコニー",
+        "es": "テラス・バルコニー"
+      },
+      {
+        "word": "balcón",
+        "ja": "バルコニー",
+        "es": "バルコニー"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "terrace"
+      ],
+      "de": [
+        "Terrasse"
+      ],
+      "fr": [
+        "terrasse"
+      ],
+      "it": [
+        "terrazza"
+      ],
+      "pt": [
+        "terraço"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "terraza con vistas",
+        "ja": "眺めのよいテラス"
+      },
+      {
+        "es": "mesa en la terraza",
+        "ja": "テラス席"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Desayunamos en la terraza.",
+        "ja": "テラスで朝食を取ります。"
+      },
+      {
+        "es": "¿Tienen mesa en la terraza?",
+        "ja": "テラス席はありますか。"
+      }
+    ]
+  },
+  {
+    "id": "balcon",
+    "sid": "2026-00170",
+    "word": "balcón",
+    "ipa": "/balˈkon/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "balcones"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "バルコニー"
+      ],
+      "es": [
+        "Plataforma exterior con barandilla en una ventana o puerta."
+      ]
+    },
+    "nuance": {
+      "ja": "terraza より小さい張り出し。",
+      "es": "Salgo al balcón."
+    },
+    "etymology": {
+      "ja": "イタリア語 balcone と同語源。形も意味もほぼ同じ。",
+      "es": "Como el italiano balcone."
+    },
+    "minimal": [
+      {
+        "word": "balcón",
+        "ja": "バルコニー",
+        "es": "バルコニー"
+      },
+      {
+        "word": "terraza",
+        "ja": "テラス",
+        "es": "テラス"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "balcony"
+      ],
+      "de": [
+        "Balkon"
+      ],
+      "fr": [
+        "balcon"
+      ],
+      "it": [
+        "balcone"
+      ],
+      "pt": [
+        "varanda"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "salir al balcón",
+        "ja": "バルコニーに出る"
+      },
+      {
+        "es": "balcón con flores",
+        "ja": "花のあるバルコニー"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Desde el balcón se ve el mar.",
+        "ja": "バルコニーから海が見えます。"
+      },
+      {
+        "es": "Pongo las plantas en el balcón.",
+        "ja": "植物をバルコニーに置きます。"
+      }
+    ]
+  },
+  {
+    "id": "puerta",
+    "sid": "2026-00171",
+    "word": "puerta",
+    "ipa": "/ˈpweɾta/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "puertas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ドア・扉",
+        "門"
+      ],
+      "es": [
+        "Abertura para entrar y salir, con su hoja."
+      ]
+    },
+    "nuance": {
+      "ja": "puerta principal（玄関ドア）。a la puerta de（〜の前で）。",
+      "es": "Cierra la puerta, por favor."
+    },
+    "etymology": {
+      "ja": "ラテン語 porta から、イタリア語 porta と同語源。西 ue／伊 o の母音対応（puerta/porta、bueno/buono）。",
+      "es": "Del latín porta, como el italiano porta."
+    },
+    "minimal": [
+      {
+        "word": "puerta",
+        "ja": "ドア・扉",
+        "es": "ドア・扉"
+      },
+      {
+        "word": "ventana",
+        "ja": "窓",
+        "es": "窓"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "door",
+        "gate"
+      ],
+      "de": [
+        "Tür",
+        "Tor"
+      ],
+      "fr": [
+        "porte"
+      ],
+      "it": [
+        "porta"
+      ],
+      "pt": [
+        "porta"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "puerta principal",
+        "ja": "玄関ドア"
+      },
+      {
+        "es": "llamar a la puerta",
+        "ja": "ドアをノックする"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Puedes cerrar la puerta?",
+        "ja": "ドアを閉めてくれる？"
+      },
+      {
+        "es": "Te espero en la puerta del hotel.",
+        "ja": "ホテルの入口で待っています。"
+      }
+    ]
+  },
+  {
+    "id": "ventana",
+    "sid": "2026-00172",
+    "word": "ventana",
+    "ipa": "/benˈtana/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "ventanas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "窓"
+      ],
+      "es": [
+        "Abertura en la pared para luz y aire."
+      ]
+    },
+    "nuance": {
+      "ja": "ventana の語源は viento（風）。junto a la ventana（窓際）。",
+      "es": "Abre la ventana."
+    },
+    "etymology": {
+      "ja": "viento（風）から作られた語で、イタリア語 finestra はラテン語 fenestra 由来。語根が違う。西 ventana／伊 finestra の対で覚える。",
+      "es": "De viento; el italiano finestra viene del latín fenestra."
+    },
+    "minimal": [
+      {
+        "word": "ventana",
+        "ja": "窓",
+        "es": "窓"
+      },
+      {
+        "word": "puerta",
+        "ja": "ドア",
+        "es": "ドア"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "window"
+      ],
+      "de": [
+        "Fenster"
+      ],
+      "fr": [
+        "fenêtre"
+      ],
+      "it": [
+        "finestra"
+      ],
+      "pt": [
+        "janela"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "junto a la ventana",
+        "ja": "窓際に"
+      },
+      {
+        "es": "abrir la ventana",
+        "ja": "窓を開ける"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quisiera una mesa junto a la ventana.",
+        "ja": "窓際の席をお願いします。"
+      },
+      {
+        "es": "La ventana del dormitorio da al jardín.",
+        "ja": "寝室の窓は庭に面しています。"
+      }
+    ]
+  },
+  {
+    "id": "pared",
+    "sid": "2026-00173",
+    "word": "pared",
+    "ipa": "/paˈɾeð/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "paredes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "壁"
+      ],
+      "es": [
+        "Muro interior de una habitación."
+      ]
+    },
+    "nuance": {
+      "ja": "家の内壁は pared、外壁・塀は muro が多い。",
+      "es": "Hay un cuadro en la pared."
+    },
+    "etymology": {
+      "ja": "ラテン語 paries から、イタリア語 parete と同語源。",
+      "es": "Del latín paries, como el italiano parete."
+    },
+    "minimal": [
+      {
+        "word": "pared",
+        "ja": "壁",
+        "es": "壁"
+      },
+      {
+        "word": "suelo",
+        "ja": "床",
+        "es": "床"
+      }
+    ],
+    "synonyms": [
+      "muro"
+    ],
+    "equivalents": {
+      "en": [
+        "wall"
+      ],
+      "de": [
+        "Wand"
+      ],
+      "fr": [
+        "mur"
+      ],
+      "it": [
+        "parete"
+      ],
+      "pt": [
+        "parede"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pared blanca",
+        "ja": "白い壁"
+      },
+      {
+        "es": "colgar en la pared",
+        "ja": "壁に掛ける"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay fotos en la pared del salón.",
+        "ja": "リビングの壁に写真があります。"
+      },
+      {
+        "es": "La pared es de color blanco.",
+        "ja": "壁は白色です。"
+      }
+    ]
+  },
+  {
+    "id": "suelo",
+    "sid": "2026-00174",
+    "word": "suelo",
+    "ipa": "/ˈswelo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "suelos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "床",
+        "地面・土地"
+      ],
+      "es": [
+        "Superficie inferior de una habitación; terreno."
+      ]
+    },
+    "nuance": {
+      "ja": "en el suelo（床に）。suelo de madera（木の床）。",
+      "es": "El suelo es de madera."
+    },
+    "etymology": {
+      "ja": "ラテン語 solum（土台・地面）から。イタリア語 pavimento は pavire（踏み固める）由来で語根が違う。西 suelo／伊 pavimento の対で覚える。",
+      "es": "Del latín solum; el italiano pavimento viene de pavire."
+    },
+    "minimal": [
+      {
+        "word": "suelo",
+        "ja": "床",
+        "es": "床"
+      },
+      {
+        "word": "techo",
+        "ja": "天井",
+        "es": "天井"
+      }
+    ],
+    "synonyms": [
+      "piso"
+    ],
+    "equivalents": {
+      "en": [
+        "floor",
+        "ground"
+      ],
+      "de": [
+        "Boden",
+        "Fußboden"
+      ],
+      "fr": [
+        "sol",
+        "plancher"
+      ],
+      "it": [
+        "pavimento",
+        "suolo"
+      ],
+      "pt": [
+        "chão"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "suelo de madera",
+        "ja": "木の床"
+      },
+      {
+        "es": "en el suelo",
+        "ja": "床に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El gato duerme en el suelo.",
+        "ja": "猫は床で寝ています。"
+      },
+      {
+        "es": "El suelo de la cocina es de baldosas.",
+        "ja": "台所の床はタイルです。"
+      }
+    ]
+  },
+  {
+    "id": "techo",
+    "sid": "2026-00175",
+    "word": "techo",
+    "ipa": "/ˈtetʃo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "techos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "天井",
+        "屋根"
+      ],
+      "es": [
+        "Parte superior interior de una habitación; cubierta de un edificio."
+      ]
+    },
+    "nuance": {
+      "ja": "天井も屋根も techo。tejado は瓦屋根。",
+      "es": "El techo es alto."
+    },
+    "etymology": {
+      "ja": "ラテン語 tectum（覆い）から、イタリア語 tetto と同語源。",
+      "es": "Del latín tectum, como el italiano tetto."
+    },
+    "minimal": [
+      {
+        "word": "techo",
+        "ja": "天井",
+        "es": "天井"
+      },
+      {
+        "word": "suelo",
+        "ja": "床",
+        "es": "床"
+      }
+    ],
+    "synonyms": [
+      "tejado"
+    ],
+    "equivalents": {
+      "en": [
+        "ceiling",
+        "roof"
+      ],
+      "de": [
+        "Decke",
+        "Dach"
+      ],
+      "fr": [
+        "plafond",
+        "toit"
+      ],
+      "it": [
+        "soffitto",
+        "tetto"
+      ],
+      "pt": [
+        "teto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "techo alto",
+        "ja": "高い天井"
+      },
+      {
+        "es": "bajo techo",
+        "ja": "屋根の下で・屋内で"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El salón tiene el techo muy alto.",
+        "ja": "リビングは天井がとても高いです。"
+      },
+      {
+        "es": "Hay una lámpara en el techo.",
+        "ja": "天井にランプがあります。"
+      }
+    ]
+  },
+  {
+    "id": "escalera",
+    "sid": "2026-00176",
+    "word": "escalera",
+    "ipa": "/eskaˈleɾa/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "escaleras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "階段",
+        "はしご"
+      ],
+      "es": [
+        "Serie de peldaños para subir y bajar."
+      ]
+    },
+    "nuance": {
+      "ja": "escalera mecánica はエスカレーター。por la escalera（階段で）。",
+      "es": "Subimos por la escalera."
+    },
+    "etymology": {
+      "ja": "scala（梯子）系だが、イタリア語は scala のまま。西 escalera／伊 scala の対で、語形が離れている。",
+      "es": "De scala; el italiano dice scala."
+    },
+    "minimal": [
+      {
+        "word": "escalera",
+        "ja": "階段",
+        "es": "階段"
+      },
+      {
+        "word": "ascensor",
+        "ja": "エレベーター",
+        "es": "エレベーター"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "stairs",
+        "ladder"
+      ],
+      "de": [
+        "Treppe",
+        "Leiter"
+      ],
+      "fr": [
+        "escalier"
+      ],
+      "it": [
+        "scala"
+      ],
+      "pt": [
+        "escada"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "escalera mecánica",
+        "ja": "エスカレーター"
+      },
+      {
+        "es": "subir la escalera",
+        "ja": "階段を上がる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El baño está arriba, por la escalera.",
+        "ja": "トイレは階段を上がった上です。"
+      },
+      {
+        "es": "No hay ascensor, hay que subir por la escalera.",
+        "ja": "エレベーターがないので階段で上がらなければなりません。"
+      }
+    ]
+  },
+  {
+    "id": "ascensor",
+    "sid": "2026-00177",
+    "word": "ascensor",
+    "ipa": "/asθenˈsoɾ/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "ascensores"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "エレベーター"
+      ],
+      "es": [
+        "Aparato para subir y bajar entre pisos."
+      ]
+    },
+    "nuance": {
+      "ja": "tomar el ascensor（エレベーターに乗る）。",
+      "es": "El ascensor no funciona."
+    },
+    "etymology": {
+      "ja": "ascender（上がる）から、イタリア語 ascensore と同語源。",
+      "es": "Como el italiano ascensore."
+    },
+    "minimal": [
+      {
+        "word": "ascensor",
+        "ja": "エレベーター",
+        "es": "エレベーター"
+      },
+      {
+        "word": "escalera",
+        "ja": "階段",
+        "es": "階段"
+      }
+    ],
+    "synonyms": [
+      "elevador"
+    ],
+    "equivalents": {
+      "en": [
+        "lift",
+        "elevator"
+      ],
+      "de": [
+        "Aufzug"
+      ],
+      "fr": [
+        "ascenseur"
+      ],
+      "it": [
+        "ascensore"
+      ],
+      "pt": [
+        "elevador"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tomar el ascensor",
+        "ja": "エレベーターに乗る"
+      },
+      {
+        "es": "ascensor averiado",
+        "ja": "故障中のエレベーター"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Subimos en ascensor al quinto piso.",
+        "ja": "エレベーターで6階へ上がります。"
+      },
+      {
+        "es": "El ascensor está averiado hoy.",
+        "ja": "今日エレベーターは故障しています。"
+      }
+    ]
+  },
+  {
+    "id": "alquiler",
+    "sid": "2026-00178",
+    "word": "alquiler",
+    "ipa": "/alkiˈleɾ/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "alquileres"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "家賃",
+        "賃貸・レンタル"
+      ],
+      "es": [
+        "Precio por usar una casa, un coche, etc."
+      ]
+    },
+    "nuance": {
+      "ja": "¿Cuánto es el alquiler? は家探しの定番。de alquiler（賃貸の）。",
+      "es": "¿Cuánto es el alquiler?"
+    },
+    "etymology": {
+      "ja": "アラビア語 al-kirā（賃料）由来。イタリア語 affitto はラテン語系で語根が違う。西 alquiler／伊 affitto の対で覚える。",
+      "es": "Del árabe al-kirā; el italiano affitto es de origen latino."
+    },
+    "minimal": [
+      {
+        "word": "alquiler",
+        "ja": "家賃",
+        "es": "家賃"
+      },
+      {
+        "word": "reserva",
+        "ja": "予約",
+        "es": "予約"
+      }
+    ],
+    "synonyms": [
+      "renta"
+    ],
+    "equivalents": {
+      "en": [
+        "rent",
+        "rental"
+      ],
+      "de": [
+        "Miete"
+      ],
+      "fr": [
+        "loyer",
+        "location"
+      ],
+      "it": [
+        "affitto"
+      ],
+      "pt": [
+        "aluguel"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "piso de alquiler",
+        "ja": "賃貸マンション"
+      },
+      {
+        "es": "alquiler de coches",
+        "ja": "レンタカー"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Cuánto es el alquiler del piso?",
+        "ja": "マンションの家賃はいくらですか。"
+      },
+      {
+        "es": "El alquiler incluye el agua.",
+        "ja": "家賃には水道代が含まれています。"
+      }
+    ]
+  },
+  {
+    "id": "mudarse",
+    "sid": "2026-00179",
+    "word": "mudarse",
+    "ipa": "/muˈðaɾse/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "再帰動詞",
+        "es": "verbo pronominal"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "mudado",
+      "gerundPresent": "mudándose",
+      "pattern": "mudarse a + lugar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "引っ越す"
+      ],
+      "es": [
+        "Cambiar de casa o de ciudad."
+      ]
+    },
+    "nuance": {
+      "ja": "mudarse a Madrid（マドリードへ引っ越す）。mudanza は引っ越しそのもの。服を着替えるは cambiarse。",
+      "es": "Mudarse a otra ciudad; la mudanza."
+    },
+    "etymology": {
+      "ja": "ラテン語 mutare（変える）から。イタリア語 traslocare／trasferirsi は locus／ferre 系で語根が違う。西 mudarse／伊 traslocare の対で覚える。",
+      "es": "Del latín mutare; el italiano dice traslocare."
+    },
+    "minimal": [
+      {
+        "word": "mudarse",
+        "ja": "引っ越す",
+        "es": "引っ越す"
+      },
+      {
+        "word": "quedarse",
+        "ja": "留まる",
+        "es": "留まる"
+      }
+    ],
+    "synonyms": [
+      "trasladarse"
+    ],
+    "equivalents": {
+      "en": [
+        "to move (house)"
+      ],
+      "de": [
+        "umziehen"
+      ],
+      "fr": [
+        "déménager"
+      ],
+      "it": [
+        "traslocare",
+        "trasferirsi"
+      ],
+      "pt": [
+        "mudar-se"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mudarse a otra ciudad",
+        "ja": "別の町へ引っ越す"
+      },
+      {
+        "es": "hacer la mudanza",
+        "ja": "引っ越しをする"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Nos mudamos a un piso más grande en junio.",
+        "ja": "6月に大きなマンションへ引っ越します。"
+      },
+      {
+        "es": "¿Cuándo te mudas?",
+        "ja": "いつ引っ越すの？"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "me mudo",
+          "te mudas",
+          "se muda",
+          "nos mudamos",
+          "os mudáis",
+          "se mudan"
+        ],
+        "Pretérito indefinido": [
+          "me mudé",
+          "te mudaste",
+          "se mudó",
+          "nos mudamos",
+          "os mudasteis",
+          "se mudaron"
+        ],
+        "Futuro simple": [
+          "me mudaré",
+          "te mudarás",
+          "se mudará",
+          "nos mudaremos",
+          "os mudaréis",
+          "se mudarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "me mude",
+          "te mudes",
+          "se mude",
+          "nos mudemos",
+          "os mudéis",
+          "se muden"
+        ]
+      }
+    }
+  },
+  {
+    "id": "vecino",
+    "sid": "2026-00180",
+    "word": "vecino",
+    "ipa": "/beˈθino/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "vecinos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "隣人",
+        "近所の人"
+      ],
+      "es": [
+        "Persona que vive cerca."
+      ]
+    },
+    "nuance": {
+      "ja": "女性は vecina。pueblo vecino（隣の村）とも。",
+      "es": "Mi vecino es muy amable."
+    },
+    "etymology": {
+      "ja": "ラテン語 vicinus（近くの）から、イタリア語 vicino と同語源。ただし伊 vicino は「近い」形容詞が主で、隣人は vicino di casa と言う。",
+      "es": "Del latín vicinus, como el italiano vicino."
+    },
+    "minimal": [
+      {
+        "word": "vecino",
+        "ja": "隣人",
+        "es": "隣人"
+      },
+      {
+        "word": "amigo",
+        "ja": "友達",
+        "es": "友達"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "neighbour"
+      ],
+      "de": [
+        "Nachbar"
+      ],
+      "fr": [
+        "voisin"
+      ],
+      "it": [
+        "vicino di casa"
+      ],
+      "pt": [
+        "vizinho"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "vecino de arriba",
+        "ja": "上の階の住人"
+      },
+      {
+        "es": "buenos vecinos",
+        "ja": "よい隣人たち"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi vecina tiene un perro pequeño.",
+        "ja": "隣の女性は小さい犬を飼っています。"
+      },
+      {
+        "es": "Los vecinos son muy tranquilos.",
+        "ja": "近所の人たちはとても静かです。"
+      }
+    ]
+  },
+  {
+    "id": "silla",
+    "sid": "2026-00181",
+    "word": "silla",
+    "ipa": "/ˈsiʎa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "sillas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "椅子"
+      ],
+      "es": [
+        "Asiento con respaldo para una persona."
+      ]
+    },
+    "nuance": {
+      "ja": "mesa とセットで覚える。sentarse en una silla。",
+      "es": "Siéntate en esta silla."
+    },
+    "etymology": {
+      "ja": "ラテン語 sella（腰掛け）から。イタリア語 sedia は sedere（座る）系で語根が違う。西 silla／伊 sedia の対で覚える。",
+      "es": "Del latín sella; el italiano sedia viene de sedere."
+    },
+    "minimal": [
+      {
+        "word": "silla",
+        "ja": "椅子",
+        "es": "椅子"
+      },
+      {
+        "word": "mesa",
+        "ja": "テーブル",
+        "es": "テーブル"
+      }
+    ],
+    "synonyms": [
+      "asiento"
+    ],
+    "equivalents": {
+      "en": [
+        "chair"
+      ],
+      "de": [
+        "Stuhl"
+      ],
+      "fr": [
+        "chaise"
+      ],
+      "it": [
+        "sedia"
+      ],
+      "pt": [
+        "cadeira"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "silla de madera",
+        "ja": "木の椅子"
+      },
+      {
+        "es": "sentarse en una silla",
+        "ja": "椅子に座る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay cuatro sillas en el comedor.",
+        "ja": "食堂に椅子が4脚あります。"
+      },
+      {
+        "es": "Esta silla es muy cómoda.",
+        "ja": "この椅子はとても座り心地がよいです。"
+      }
+    ]
+  },
+  {
+    "id": "sofa",
+    "sid": "2026-00182",
+    "word": "sofá",
+    "ipa": "/soˈfa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "sofás"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ソファ"
+      ],
+      "es": [
+        "Asiento largo y blando para varias personas."
+      ]
+    },
+    "nuance": {
+      "ja": "sofá cama はソファベッド。",
+      "es": "El sofá está en el salón."
+    },
+    "etymology": {
+      "ja": "アラビア語由来で仏 canapé 経由。イタリア語 divano はペルシア語系で語根が違う。西 sofá／伊 divano の対で覚える。",
+      "es": "De origen árabe; el italiano divano es de origen persa."
+    },
+    "minimal": [
+      {
+        "word": "sofá",
+        "ja": "ソファ",
+        "es": "ソファ"
+      },
+      {
+        "word": "silla",
+        "ja": "椅子",
+        "es": "椅子"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "sofa"
+      ],
+      "de": [
+        "Sofa"
+      ],
+      "fr": [
+        "canapé"
+      ],
+      "it": [
+        "divano"
+      ],
+      "pt": [
+        "sofá"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "sofá cama",
+        "ja": "ソファベッド"
+      },
+      {
+        "es": "sentarse en el sofá",
+        "ja": "ソファに座る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Vemos películas en el sofá.",
+        "ja": "ソファで映画を見ます。"
+      },
+      {
+        "es": "El sofá es de color gris.",
+        "ja": "ソファは灰色です。"
+      }
+    ]
+  },
+  {
+    "id": "cama",
+    "sid": "2026-00183",
+    "word": "cama",
+    "ipa": "/ˈkama/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "camas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ベッド・寝台"
+      ],
+      "es": [
+        "Mueble para dormir."
+      ]
+    },
+    "nuance": {
+      "ja": "hacer la cama（ベッドを整える）、ir a la cama（寝る）。",
+      "es": "Es hora de ir a la cama."
+    },
+    "etymology": {
+      "ja": "後期ラテン語 cama から。イタリア語 letto は lectus 由来で語根が違う。西 cama／伊 letto の対で覚える。",
+      "es": "Del latín tardío cama; el italiano letto viene de lectus."
+    },
+    "minimal": [
+      {
+        "word": "cama",
+        "ja": "ベッド・寝台",
+        "es": "ベッド・寝台"
+      },
+      {
+        "word": "dormitorio",
+        "ja": "寝室",
+        "es": "寝室"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "bed"
+      ],
+      "de": [
+        "Bett"
+      ],
+      "fr": [
+        "lit"
+      ],
+      "it": [
+        "letto"
+      ],
+      "pt": [
+        "cama"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hacer la cama",
+        "ja": "ベッドを整える"
+      },
+      {
+        "es": "cama doble",
+        "ja": "ダブルベッド"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La cama es muy cómoda.",
+        "ja": "ベッドはとても寝心地がよいです。"
+      },
+      {
+        "es": "Los niños van a la cama a las nueve.",
+        "ja": "子供たちは9時に寝ます。"
+      }
+    ]
+  },
+  {
+    "id": "armario",
+    "sid": "2026-00184",
+    "word": "armario",
+    "ipa": "/aɾˈmaɾjo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "armarios"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "クローゼット・衣装だんす"
+      ],
+      "es": [
+        "Mueble con puertas para guardar ropa."
+      ]
+    },
+    "nuance": {
+      "ja": "armario empotrado は作り付けクローゼット。",
+      "es": "La ropa está en el armario."
+    },
+    "etymology": {
+      "ja": "イタリア語 armadio と同語源（armarium、元は武器庫）だが、伊 armadio は食器棚なども指し、西 armario は主に衣装だんす。意味のずれに注意。",
+      "es": "Como el italiano armadio, pero en español es sobre todo para la ropa."
+    },
+    "minimal": [
+      {
+        "word": "armario",
+        "ja": "クローゼット・衣装だんす",
+        "es": "クローゼット・衣装だんす"
+      },
+      {
+        "word": "estantería",
+        "ja": "棚",
+        "es": "棚"
+      }
+    ],
+    "synonyms": [
+      "ropero"
+    ],
+    "equivalents": {
+      "en": [
+        "wardrobe",
+        "closet"
+      ],
+      "de": [
+        "Kleiderschrank"
+      ],
+      "fr": [
+        "armoire"
+      ],
+      "it": [
+        "armadio"
+      ],
+      "pt": [
+        "armário"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "armario empotrado",
+        "ja": "作り付けクローゼット"
+      },
+      {
+        "es": "guardar en el armario",
+        "ja": "クローゼットにしまう"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El dormitorio tiene un armario grande.",
+        "ja": "寝室には大きなクローゼットがあります。"
+      },
+      {
+        "es": "Guardo los abrigos en el armario.",
+        "ja": "コートをクローゼットにしまいます。"
+      }
+    ]
+  },
+  {
+    "id": "estanteria",
+    "sid": "2026-00185",
+    "word": "estantería",
+    "ipa": "/estanteˈɾia/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "estanterías"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "棚・本棚"
+      ],
+      "es": [
+        "Mueble con estantes para libros u objetos."
+      ]
+    },
+    "nuance": {
+      "ja": "estante は棚板一枚。",
+      "es": "Los libros están en la estantería."
+    },
+    "etymology": {
+      "ja": "estante（立つもの）から。イタリア語 scaffale は足場系で語根が違う。西 estantería／伊 scaffale・libreria の対で覚える。",
+      "es": "De estante; el italiano dice scaffale o libreria."
+    },
+    "minimal": [
+      {
+        "word": "estantería",
+        "ja": "棚・本棚",
+        "es": "棚・本棚"
+      },
+      {
+        "word": "armario",
+        "ja": "クローゼット",
+        "es": "クローゼット"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "shelf",
+        "bookcase"
+      ],
+      "de": [
+        "Regal"
+      ],
+      "fr": [
+        "étagère"
+      ],
+      "it": [
+        "scaffale",
+        "libreria"
+      ],
+      "pt": [
+        "estante"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estantería de libros",
+        "ja": "本棚"
+      },
+      {
+        "es": "en la estantería",
+        "ja": "棚に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay muchos libros en la estantería.",
+        "ja": "棚に本がたくさんあります。"
+      },
+      {
+        "es": "La estantería está junto a la ventana.",
+        "ja": "棚は窓の隣にあります。"
+      }
+    ]
+  },
+  {
+    "id": "escritorio",
+    "sid": "2026-00186",
+    "word": "escritorio",
+    "ipa": "/eskɾiˈtoɾjo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "escritorios"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "机・デスク"
+      ],
+      "es": [
+        "Mesa para escribir o trabajar."
+      ]
+    },
+    "nuance": {
+      "ja": "パソコンのデスクトップも escritorio。",
+      "es": "Trabajo en mi escritorio."
+    },
+    "etymology": {
+      "ja": "escribir から。イタリア語 scrivania は scrivere 系だが語形が違う。西 escritorio／伊 scrivania の対で覚える。",
+      "es": "De escribir; el italiano dice scrivania."
+    },
+    "minimal": [
+      {
+        "word": "escritorio",
+        "ja": "机・デスク",
+        "es": "机・デスク"
+      },
+      {
+        "word": "mesa",
+        "ja": "テーブル",
+        "es": "テーブル"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "desk"
+      ],
+      "de": [
+        "Schreibtisch"
+      ],
+      "fr": [
+        "bureau"
+      ],
+      "it": [
+        "scrivania"
+      ],
+      "pt": [
+        "escrivaninha"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "escritorio de madera",
+        "ja": "木の机"
+      },
+      {
+        "es": "en el escritorio",
+        "ja": "机の上に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi escritorio está junto a la ventana.",
+        "ja": "私の机は窓の隣にあります。"
+      },
+      {
+        "es": "Hay papeles sobre el escritorio.",
+        "ja": "机の上に書類があります。"
+      }
+    ]
+  },
+  {
+    "id": "lampara",
+    "sid": "2026-00187",
+    "word": "lámpara",
+    "ipa": "/ˈlampaɾa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "lámparas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ランプ・照明器具"
+      ],
+      "es": [
+        "Aparato que da luz."
+      ]
+    },
+    "nuance": {
+      "ja": "lámpara de mesa（卓上ランプ）、encender la lámpara。",
+      "es": "Enciende la lámpara."
+    },
+    "etymology": {
+      "ja": "ギリシャ語 lampas から、イタリア語 lampada と同語源。",
+      "es": "Como el italiano lampada."
+    },
+    "minimal": [
+      {
+        "word": "lámpara",
+        "ja": "ランプ・照明器具",
+        "es": "ランプ・照明器具"
+      },
+      {
+        "word": "luz",
+        "ja": "光",
+        "es": "光"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "lamp"
+      ],
+      "de": [
+        "Lampe"
+      ],
+      "fr": [
+        "lampe"
+      ],
+      "it": [
+        "lampada"
+      ],
+      "pt": [
+        "lâmpada"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "lámpara de mesa",
+        "ja": "卓上ランプ"
+      },
+      {
+        "es": "encender la lámpara",
+        "ja": "ランプをつける"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay una lámpara junto al sofá.",
+        "ja": "ソファの隣にランプがあります。"
+      },
+      {
+        "es": "Apaga la lámpara, por favor.",
+        "ja": "ランプを消してください。"
+      }
+    ]
+  },
+  {
+    "id": "espejo",
+    "sid": "2026-00188",
+    "word": "espejo",
+    "ipa": "/esˈpexo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "espejos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "鏡"
+      ],
+      "es": [
+        "Superficie que refleja la imagen."
+      ]
+    },
+    "nuance": {
+      "ja": "mirarse en el espejo（鏡を見る）。",
+      "es": "Me miro en el espejo."
+    },
+    "etymology": {
+      "ja": "ラテン語 speculum から、イタリア語 specchio と同語源。西 j／伊 cchi の対応。",
+      "es": "Del latín speculum, como el italiano specchio."
+    },
+    "minimal": [
+      {
+        "word": "espejo",
+        "ja": "鏡",
+        "es": "鏡"
+      },
+      {
+        "word": "ventana",
+        "ja": "窓",
+        "es": "窓"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "mirror"
+      ],
+      "de": [
+        "Spiegel"
+      ],
+      "fr": [
+        "miroir"
+      ],
+      "it": [
+        "specchio"
+      ],
+      "pt": [
+        "espelho"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "espejo del baño",
+        "ja": "浴室の鏡"
+      },
+      {
+        "es": "mirarse en el espejo",
+        "ja": "鏡を見る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay un espejo grande en el baño.",
+        "ja": "浴室に大きな鏡があります。"
+      },
+      {
+        "es": "El espejo está en la pared.",
+        "ja": "鏡は壁にあります。"
+      }
+    ]
+  },
+  {
+    "id": "alfombra",
+    "sid": "2026-00189",
+    "word": "alfombra",
+    "ipa": "/alˈfombɾa/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "alfombras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "絨毯・カーペット"
+      ],
+      "es": [
+        "Tejido grueso para cubrir el suelo."
+      ]
+    },
+    "nuance": {
+      "ja": "al- で始まるアラビア語借用語の典型。",
+      "es": "La alfombra es roja."
+    },
+    "etymology": {
+      "ja": "アラビア語 al-ḥumra 由来。イタリア語 tappeto はギリシャ語系で語根が違う。西 alfombra／伊 tappeto の対で覚える。",
+      "es": "Del árabe al-ḥumra; el italiano tappeto es de origen griego."
+    },
+    "minimal": [
+      {
+        "word": "alfombra",
+        "ja": "絨毯・カーペット",
+        "es": "絨毯・カーペット"
+      },
+      {
+        "word": "suelo",
+        "ja": "床",
+        "es": "床"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "carpet",
+        "rug"
+      ],
+      "de": [
+        "Teppich"
+      ],
+      "fr": [
+        "tapis"
+      ],
+      "it": [
+        "tappeto"
+      ],
+      "pt": [
+        "tapete"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "alfombra roja",
+        "ja": "赤い絨毯"
+      },
+      {
+        "es": "en la alfombra",
+        "ja": "絨毯の上に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay una alfombra bajo la mesa.",
+        "ja": "テーブルの下に絨毯があります。"
+      },
+      {
+        "es": "El gato duerme sobre la alfombra.",
+        "ja": "猫は絨毯の上で寝ています。"
+      }
+    ]
+  },
+  {
+    "id": "cortina",
+    "sid": "2026-00190",
+    "word": "cortina",
+    "ipa": "/koɾˈtina/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "cortinas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "カーテン"
+      ],
+      "es": [
+        "Tela que cubre una ventana."
+      ]
+    },
+    "nuance": {
+      "ja": "correr la cortina（カーテンを開閉する）。",
+      "es": "Abre las cortinas."
+    },
+    "etymology": {
+      "ja": "ラテン語 cortina から、イタリア語 cortina と同語源。ただし伊の日常語は tenda（西 tienda＝店、と混同注意）。",
+      "es": "Como el italiano cortina; en italiano se dice también tenda."
+    },
+    "minimal": [
+      {
+        "word": "cortina",
+        "ja": "カーテン",
+        "es": "カーテン"
+      },
+      {
+        "word": "ventana",
+        "ja": "窓",
+        "es": "窓"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "curtain"
+      ],
+      "de": [
+        "Vorhang"
+      ],
+      "fr": [
+        "rideau"
+      ],
+      "it": [
+        "tenda",
+        "cortina"
+      ],
+      "pt": [
+        "cortina"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "cortinas blancas",
+        "ja": "白いカーテン"
+      },
+      {
+        "es": "cerrar las cortinas",
+        "ja": "カーテンを閉める"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Las cortinas son de color azul.",
+        "ja": "カーテンは青色です。"
+      },
+      {
+        "es": "Cierra las cortinas, por favor.",
+        "ja": "カーテンを閉めてください。"
+      }
+    ]
+  },
+  {
+    "id": "nevera",
+    "sid": "2026-00191",
+    "word": "nevera",
+    "ipa": "/neˈβeɾa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "neveras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "冷蔵庫"
+      ],
+      "es": [
+        "Aparato para conservar fríos los alimentos."
+      ]
+    },
+    "nuance": {
+      "ja": "nieve（雪）から。frigorífico とも言う。",
+      "es": "La leche está en la nevera."
+    },
+    "etymology": {
+      "ja": "nieve（雪）から作られた語。イタリア語 frigorifero は frigus（寒さ）系で語根が違う。西 nevera／伊 frigorifero の対で覚える。",
+      "es": "De nieve; el italiano frigorifero viene de frigus."
+    },
+    "minimal": [
+      {
+        "word": "nevera",
+        "ja": "冷蔵庫",
+        "es": "冷蔵庫"
+      },
+      {
+        "word": "cocina",
+        "ja": "台所",
+        "es": "台所"
+      }
+    ],
+    "synonyms": [
+      "frigorífico"
+    ],
+    "equivalents": {
+      "en": [
+        "fridge"
+      ],
+      "de": [
+        "Kühlschrank"
+      ],
+      "fr": [
+        "réfrigérateur"
+      ],
+      "it": [
+        "frigorifero"
+      ],
+      "pt": [
+        "geladeira"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en la nevera",
+        "ja": "冷蔵庫に"
+      },
+      {
+        "es": "nevera llena",
+        "ja": "いっぱいの冷蔵庫"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Hay leche en la nevera?",
+        "ja": "冷蔵庫に牛乳はありますか。"
+      },
+      {
+        "es": "La nevera está en la cocina.",
+        "ja": "冷蔵庫は台所にあります。"
+      }
+    ]
+  },
+  {
+    "id": "horno",
+    "sid": "2026-00192",
+    "word": "horno",
+    "ipa": "/ˈoɾno/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "hornos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "オーブン・窯"
+      ],
+      "es": [
+        "Aparato para cocinar con calor seco."
+      ]
+    },
+    "nuance": {
+      "ja": "al horno（オーブン焼き）。microondas は電子レンジ。",
+      "es": "Pollo al horno."
+    },
+    "etymology": {
+      "ja": "ラテン語 furnus から、イタリア語 forno と同語源。西 h-／伊 f- の対応（hacer/fare と同じ）。",
+      "es": "Del latín furnus, como el italiano forno."
+    },
+    "minimal": [
+      {
+        "word": "horno",
+        "ja": "オーブン・窯",
+        "es": "オーブン・窯"
+      },
+      {
+        "word": "cocina",
+        "ja": "台所",
+        "es": "台所"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "oven"
+      ],
+      "de": [
+        "Ofen"
+      ],
+      "fr": [
+        "four"
+      ],
+      "it": [
+        "forno"
+      ],
+      "pt": [
+        "forno"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "al horno",
+        "ja": "オーブン焼きで"
+      },
+      {
+        "es": "horno microondas",
+        "ja": "電子レンジ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El pan está en el horno.",
+        "ja": "パンはオーブンの中です。"
+      },
+      {
+        "es": "Me gusta el pescado al horno.",
+        "ja": "オーブン焼きの魚が好きです。"
+      }
+    ]
+  },
+  {
+    "id": "lavadora",
+    "sid": "2026-00193",
+    "word": "lavadora",
+    "ipa": "/laβaˈðoɾa/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "lavadoras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "洗濯機"
+      ],
+      "es": [
+        "Máquina para lavar la ropa."
+      ]
+    },
+    "nuance": {
+      "ja": "lavar＋-dora。poner la lavadora（洗濯機を回す）。",
+      "es": "Pon la lavadora."
+    },
+    "etymology": {
+      "ja": "lavar から。イタリア語 lavatrice は lavare 系だが語形が違う。西 lavadora／伊 lavatrice の対で覚える。",
+      "es": "De lavar; el italiano dice lavatrice."
+    },
+    "minimal": [
+      {
+        "word": "lavadora",
+        "ja": "洗濯機",
+        "es": "洗濯機"
+      },
+      {
+        "word": "baño",
+        "ja": "浴室",
+        "es": "浴室"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "washing machine"
+      ],
+      "de": [
+        "Waschmaschine"
+      ],
+      "fr": [
+        "lave-linge"
+      ],
+      "it": [
+        "lavatrice"
+      ],
+      "pt": [
+        "máquina de lavar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "poner la lavadora",
+        "ja": "洗濯機を回す"
+      },
+      {
+        "es": "lavadora nueva",
+        "ja": "新しい洗濯機"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La lavadora está en el baño.",
+        "ja": "洗濯機は浴室にあります。"
+      },
+      {
+        "es": "Pongo la lavadora por la mañana.",
+        "ja": "朝、洗濯機を回します。"
+      }
+    ]
+  },
+  {
+    "id": "ducha",
+    "sid": "2026-00194",
+    "word": "ducha",
+    "ipa": "/ˈdutʃa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "duchas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "シャワー"
+      ],
+      "es": [
+        "Baño con agua que cae desde arriba."
+      ]
+    },
+    "nuance": {
+      "ja": "ducharse（シャワーを浴びる）、tomar una ducha。",
+      "es": "Me doy una ducha."
+    },
+    "etymology": {
+      "ja": "イタリア語 doccia 経由でラテン語 ductio（水路）から。伊 doccia と同語源だが語形が離れている。",
+      "es": "Del italiano doccia, del latín ductio."
+    },
+    "minimal": [
+      {
+        "word": "ducha",
+        "ja": "シャワー",
+        "es": "シャワー"
+      },
+      {
+        "word": "baño",
+        "ja": "浴室",
+        "es": "浴室"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "shower"
+      ],
+      "de": [
+        "Dusche"
+      ],
+      "fr": [
+        "douche"
+      ],
+      "it": [
+        "doccia"
+      ],
+      "pt": [
+        "chuveiro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tomar una ducha",
+        "ja": "シャワーを浴びる"
+      },
+      {
+        "es": "ducha caliente",
+        "ja": "温かいシャワー"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Me ducho por la mañana.",
+        "ja": "朝シャワーを浴びます。"
+      },
+      {
+        "es": "La ducha está en el baño.",
+        "ja": "シャワーは浴室にあります。"
+      }
+    ]
+  },
+  {
+    "id": "toalla",
+    "sid": "2026-00195",
+    "word": "toalla",
+    "ipa": "/toˈaʎa/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "toallas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "タオル"
+      ],
+      "es": [
+        "Tela para secarse."
+      ]
+    },
+    "nuance": {
+      "ja": "toalla de playa（ビーチタオル）。",
+      "es": "Necesito una toalla."
+    },
+    "etymology": {
+      "ja": "ゲルマン語系（仏 touaille 経由）。イタリア語 asciugamano は asciugare＋mano の合成語で語根が違う。西 toalla／伊 asciugamano の対で覚える。",
+      "es": "De origen germánico; el italiano asciugamano es compuesto."
+    },
+    "minimal": [
+      {
+        "word": "toalla",
+        "ja": "タオル",
+        "es": "タオル"
+      },
+      {
+        "word": "ducha",
+        "ja": "シャワー",
+        "es": "シャワー"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "towel"
+      ],
+      "de": [
+        "Handtuch"
+      ],
+      "fr": [
+        "serviette"
+      ],
+      "it": [
+        "asciugamano"
+      ],
+      "pt": [
+        "toalha"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "toalla de playa",
+        "ja": "ビーチタオル"
+      },
+      {
+        "es": "toalla limpia",
+        "ja": "清潔なタオル"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Hay toallas en el baño?",
+        "ja": "浴室にタオルはありますか。"
+      },
+      {
+        "es": "La toalla está junto a la ducha.",
+        "ja": "タオルはシャワーの隣にあります。"
+      }
+    ]
+  },
+  {
+    "id": "plato",
+    "sid": "2026-00196",
+    "word": "plato",
+    "ipa": "/ˈplato/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "platos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "皿",
+        "料理・一品"
+      ],
+      "es": [
+        "Recipiente plano para la comida; comida preparada."
+      ]
+    },
+    "nuance": {
+      "ja": "plato principal（主菜）。lavar los platos（皿を洗う）。",
+      "es": "El plato del día."
+    },
+    "etymology": {
+      "ja": "ラテン語 plattus（平たい）から、イタリア語 piatto と同語源。",
+      "es": "Como el italiano piatto."
+    },
+    "minimal": [
+      {
+        "word": "plato",
+        "ja": "皿",
+        "es": "皿"
+      },
+      {
+        "word": "vaso",
+        "ja": "グラス",
+        "es": "グラス"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "plate",
+        "dish"
+      ],
+      "de": [
+        "Teller",
+        "Gericht"
+      ],
+      "fr": [
+        "assiette",
+        "plat"
+      ],
+      "it": [
+        "piatto"
+      ],
+      "pt": [
+        "prato"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "plato principal",
+        "ja": "主菜"
+      },
+      {
+        "es": "lavar los platos",
+        "ja": "皿を洗う"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Cuál es el plato del día?",
+        "ja": "本日の料理は何ですか。"
+      },
+      {
+        "es": "Pon los platos en la mesa.",
+        "ja": "皿をテーブルに置いてください。"
+      }
+    ]
+  },
+  {
+    "id": "tenedor",
+    "sid": "2026-00197",
+    "word": "tenedor",
+    "ipa": "/teneˈðoɾ/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "tenedores"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "フォーク"
+      ],
+      "es": [
+        "Utensilio con dientes para pinchar la comida."
+      ]
+    },
+    "nuance": {
+      "ja": "tener＋-dor（持つもの）。cuchillo とセット。",
+      "es": "Come con tenedor."
+    },
+    "etymology": {
+      "ja": "tener から作られた語。イタリア語 forchetta は forca（熊手）系で語根が違う。西 tenedor／伊 forchetta の対で覚える。",
+      "es": "De tener; el italiano forchetta viene de forca."
+    },
+    "minimal": [
+      {
+        "word": "tenedor",
+        "ja": "フォーク",
+        "es": "フォーク"
+      },
+      {
+        "word": "cuchillo",
+        "ja": "ナイフ",
+        "es": "ナイフ"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "fork"
+      ],
+      "de": [
+        "Gabel"
+      ],
+      "fr": [
+        "fourchette"
+      ],
+      "it": [
+        "forchetta"
+      ],
+      "pt": [
+        "garfo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tenedor y cuchillo",
+        "ja": "フォークとナイフ"
+      },
+      {
+        "es": "con el tenedor",
+        "ja": "フォークで"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Me trae un tenedor, por favor?",
+        "ja": "フォークをいただけますか。"
+      },
+      {
+        "es": "El tenedor está junto al plato.",
+        "ja": "フォークは皿の隣にあります。"
+      }
+    ]
+  },
+  {
+    "id": "cuchillo",
+    "sid": "2026-00198",
+    "word": "cuchillo",
+    "ipa": "/kuˈtʃiʎo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "cuchillos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ナイフ・包丁"
+      ],
+      "es": [
+        "Utensilio con hoja para cortar."
+      ]
+    },
+    "nuance": {
+      "ja": "cuchillo de cocina（包丁）。",
+      "es": "Corta el pan con el cuchillo."
+    },
+    "etymology": {
+      "ja": "ラテン語 cultellus（小刀）から。イタリア語 coltello も同じ cultellus 由来で同語源だが語形が離れている。",
+      "es": "Del latín cultellus, como el italiano coltello."
+    },
+    "minimal": [
+      {
+        "word": "cuchillo",
+        "ja": "ナイフ・包丁",
+        "es": "ナイフ・包丁"
+      },
+      {
+        "word": "tenedor",
+        "ja": "フォーク",
+        "es": "フォーク"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "knife"
+      ],
+      "de": [
+        "Messer"
+      ],
+      "fr": [
+        "couteau"
+      ],
+      "it": [
+        "coltello"
+      ],
+      "pt": [
+        "faca"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "cuchillo de cocina",
+        "ja": "包丁"
+      },
+      {
+        "es": "cortar con un cuchillo",
+        "ja": "ナイフで切る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Este cuchillo corta muy bien.",
+        "ja": "この包丁はよく切れます。"
+      },
+      {
+        "es": "Pon el cuchillo junto al plato.",
+        "ja": "ナイフを皿の隣に置いてください。"
+      }
+    ]
+  },
+  {
+    "id": "cuchara",
+    "sid": "2026-00199",
+    "word": "cuchara",
+    "ipa": "/kuˈtʃaɾa/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "cucharas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "スプーン"
+      ],
+      "es": [
+        "Utensilio cóncavo para líquidos y sopa."
+      ]
+    },
+    "nuance": {
+      "ja": "cucharada はスプーン一杯。cucharilla は小スプーン。",
+      "es": "Una cuchara de azúcar."
+    },
+    "etymology": {
+      "ja": "ラテン語 cochlearium から、イタリア語 cucchiaio と同語源。",
+      "es": "Como el italiano cucchiaio."
+    },
+    "minimal": [
+      {
+        "word": "cuchara",
+        "ja": "スプーン",
+        "es": "スプーン"
+      },
+      {
+        "word": "tenedor",
+        "ja": "フォーク",
+        "es": "フォーク"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "spoon"
+      ],
+      "de": [
+        "Löffel"
+      ],
+      "fr": [
+        "cuillère"
+      ],
+      "it": [
+        "cucchiaio"
+      ],
+      "pt": [
+        "colher"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "cuchara de sopa",
+        "ja": "スープスプーン"
+      },
+      {
+        "es": "una cuchara de azúcar",
+        "ja": "砂糖スプーン一杯"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Me trae una cuchara, por favor?",
+        "ja": "スプーンをいただけますか。"
+      },
+      {
+        "es": "Como la sopa con cuchara.",
+        "ja": "スープをスプーンで食べます。"
+      }
+    ]
+  },
+  {
+    "id": "reloj",
+    "sid": "2026-00200",
+    "word": "reloj",
+    "ipa": "/reˈlox/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "relojes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "travel",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "時計"
+      ],
+      "es": [
+        "Aparato para medir la hora."
+      ]
+    },
+    "nuance": {
+      "ja": "reloj de pulsera（腕時計）、reloj de pared（壁掛け時計）。",
+      "es": "¿Qué hora es? Mira el reloj."
+    },
+    "etymology": {
+      "ja": "ラテン語 horologium から、イタリア語 orologio と同語源だが語形が大きく離れている。",
+      "es": "Del latín horologium, como el italiano orologio."
+    },
+    "minimal": [
+      {
+        "word": "reloj",
+        "ja": "時計",
+        "es": "時計"
+      },
+      {
+        "word": "hora",
+        "ja": "時間",
+        "es": "時間"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "clock",
+        "watch"
+      ],
+      "de": [
+        "Uhr"
+      ],
+      "fr": [
+        "horloge",
+        "montre"
+      ],
+      "it": [
+        "orologio"
+      ],
+      "pt": [
+        "relógio"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "reloj de pulsera",
+        "ja": "腕時計"
+      },
+      {
+        "es": "reloj de pared",
+        "ja": "壁掛け時計"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay un reloj en la pared del salón.",
+        "ja": "リビングの壁に時計があります。"
+      },
+      {
+        "es": "Mi reloj es nuevo.",
+        "ja": "私の時計は新しいです。"
+      }
+    ]
+  }
+]
