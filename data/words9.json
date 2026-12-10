@@ -1,0 +1,3859 @@
+[
+  {
+    "id": "ayer",
+    "sid": "2026-00321",
+    "word": "ayer",
+    "ipa": "/aˈʝeɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "昨日"
+      ],
+      "es": [
+        "El día anterior a hoy."
+      ]
+    },
+    "nuance": {
+      "ja": "点過去の合図語。ayer fui（昨日行った）のように点過去と組む。ayer por la mañana＝昨日の朝。",
+      "es": "Ayer fui al cine."
+    },
+    "etymology": {
+      "ja": "ラテン語 heri から。イタリア語 ieri と同語源。西 a- が付いた形で、ieri と並べると対応が見える。",
+      "es": "El día anterior a hoy."
+    },
+    "minimal": [
+      {
+        "word": "ayer",
+        "ja": "昨日",
+        "es": "昨日"
+      },
+      {
+        "word": "mañana",
+        "ja": "明日",
+        "es": "明日"
+      }
+    ],
+    "synonyms": [
+      "el día anterior"
+    ],
+    "equivalents": {
+      "en": [
+        "yesterday"
+      ],
+      "de": [
+        "gestern"
+      ],
+      "fr": [
+        "hier"
+      ],
+      "it": [
+        "ieri"
+      ],
+      "pt": [
+        "ontem"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ayer por la mañana",
+        "ja": "昨日の朝"
+      },
+      {
+        "es": "ayer por la noche",
+        "ja": "昨日の夜"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ayer fui al cine.",
+        "ja": "昨日映画に行きました。"
+      },
+      {
+        "es": "Ayer hizo mucho frío.",
+        "ja": "昨日はとても寒かったです。"
+      }
+    ]
+  },
+  {
+    "id": "anoche",
+    "sid": "2026-00322",
+    "word": "anoche",
+    "ipa": "/aˈnotʃe/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "昨夜"
+      ],
+      "es": [
+        "La noche anterior."
+      ]
+    },
+    "nuance": {
+      "ja": "点過去の合図語。anoche vi una película（昨夜映画を見た）。今夜は esta noche で区別する。",
+      "es": "Anoche vi una película muy buena."
+    },
+    "etymology": {
+      "ja": "a＋noche（夜）の合成。イタリア語は ieri sera（昨日の夕方・夜）で、専用の副詞はない。西 anoche／伊 ieri sera と対で覚える。",
+      "es": "La noche anterior."
+    },
+    "minimal": [
+      {
+        "word": "anoche",
+        "ja": "昨夜",
+        "es": "昨夜"
+      },
+      {
+        "word": "esta noche",
+        "ja": "今夜",
+        "es": "今夜"
+      }
+    ],
+    "synonyms": [
+      "ayer por la noche"
+    ],
+    "equivalents": {
+      "en": [
+        "last night"
+      ],
+      "de": [
+        "gestern Abend"
+      ],
+      "fr": [
+        "hier soir"
+      ],
+      "it": [
+        "ieri sera"
+      ],
+      "pt": [
+        "ontem à noite"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "anoche tarde",
+        "ja": "昨夜遅く"
+      },
+      {
+        "es": "desde anoche",
+        "ja": "昨夜から"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Anoche vi una película muy buena.",
+        "ja": "昨夜とても良い映画を見ました。"
+      },
+      {
+        "es": "Anoche dormí muy bien.",
+        "ja": "昨夜はよく眠れました。"
+      }
+    ]
+  },
+  {
+    "id": "ahora",
+    "sid": "2026-00323",
+    "word": "ahora",
+    "ipa": "/aˈoɾa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "今、今すぐ"
+      ],
+      "es": [
+        "En este momento."
+      ]
+    },
+    "nuance": {
+      "ja": "ahora mismo＝今すぐ。hasta ahora＝今まで。進行形と組むことも多い（Ahora estoy estudiando）。",
+      "es": "Ahora estoy en casa."
+    },
+    "etymology": {
+      "ja": "ラテン語 hac hora（この時刻に）から。イタリア語は adesso（ad ipsum）や ora で、ahora とは別の作り。伊 ora は西 hora（時刻）に対応するので混同注意。",
+      "es": "En este momento."
+    },
+    "minimal": [
+      {
+        "word": "ahora",
+        "ja": "今",
+        "es": "今"
+      },
+      {
+        "word": "luego",
+        "ja": "あとで",
+        "es": "あとで"
+      }
+    ],
+    "synonyms": [
+      "en este momento"
+    ],
+    "equivalents": {
+      "en": [
+        "now"
+      ],
+      "de": [
+        "jetzt"
+      ],
+      "fr": [
+        "maintenant"
+      ],
+      "it": [
+        "adesso"
+      ],
+      "pt": [
+        "agora"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ahora mismo",
+        "ja": "今すぐ"
+      },
+      {
+        "es": "hasta ahora",
+        "ja": "今まで"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ahora estoy en casa.",
+        "ja": "今家にいます。"
+      },
+      {
+        "es": "Ahora mismo salgo.",
+        "ja": "今すぐ出ます。"
+      }
+    ]
+  },
+  {
+    "id": "luego",
+    "sid": "2026-00324",
+    "word": "luego",
+    "ipa": "/ˈlweɣo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "あとで、それから"
+      ],
+      "es": [
+        "Después, más tarde."
+      ]
+    },
+    "nuance": {
+      "ja": "hasta luego＝またあとで（別れの挨拶）。「それから」の順序にも使う。después とほぼ同義。",
+      "es": "Luego te llamo."
+    },
+    "etymology": {
+      "ja": "ラテン語 loco（その場で）から「すぐに」→「あとで」へ。イタリア語は dopo で全く別の語。西 luego／伊 dopo と対で覚える。",
+      "es": "Después, más tarde."
+    },
+    "minimal": [
+      {
+        "word": "luego",
+        "ja": "あとで",
+        "es": "あとで"
+      },
+      {
+        "word": "ahora",
+        "ja": "今",
+        "es": "今"
+      }
+    ],
+    "synonyms": [
+      "después",
+      "más tarde"
+    ],
+    "equivalents": {
+      "en": [
+        "later"
+      ],
+      "de": [
+        "später"
+      ],
+      "fr": [
+        "plus tard"
+      ],
+      "it": [
+        "dopo"
+      ],
+      "pt": [
+        "logo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hasta luego",
+        "ja": "またあとで"
+      },
+      {
+        "es": "luego te llamo",
+        "ja": "あとで電話するね"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Luego te llamo.",
+        "ja": "あとで電話します。"
+      },
+      {
+        "es": "Primero como y luego estudio.",
+        "ja": "まず食べて、それから勉強します。"
+      }
+    ]
+  },
+  {
+    "id": "después",
+    "sid": "2026-00325",
+    "word": "después",
+    "ipa": "/desˈpwes/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "あとで、その後"
+      ],
+      "es": [
+        "Más tarde, a continuación."
+      ]
+    },
+    "nuance": {
+      "ja": "después de＋名詞／不定詞（〜のあとで）。después de comer＝食べたあとで。反対は antes de。",
+      "es": "Después de la clase voy a casa."
+    },
+    "etymology": {
+      "ja": "de＋ex＋post の合成。イタリア語は dopo（de post）で、材料は似ているが語形は別。西 después de／伊 dopo と対で覚える。",
+      "es": "Más tarde, a continuación."
+    },
+    "minimal": [
+      {
+        "word": "después",
+        "ja": "あとで",
+        "es": "あとで"
+      },
+      {
+        "word": "antes",
+        "ja": "前に",
+        "es": "前に"
+      }
+    ],
+    "synonyms": [
+      "luego"
+    ],
+    "equivalents": {
+      "en": [
+        "afterwards"
+      ],
+      "de": [
+        "danach"
+      ],
+      "fr": [
+        "après"
+      ],
+      "it": [
+        "dopo"
+      ],
+      "pt": [
+        "depois"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "después de comer",
+        "ja": "食べたあとで"
+      },
+      {
+        "es": "después de la clase",
+        "ja": "授業のあとで"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Después de la clase voy a casa.",
+        "ja": "授業のあと家に帰ります。"
+      },
+      {
+        "es": "Comemos y después paseamos.",
+        "ja": "食べてから散歩します。"
+      }
+    ]
+  },
+  {
+    "id": "antes",
+    "sid": "2026-00326",
+    "word": "antes",
+    "ipa": "/ˈantes/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "前に、以前に"
+      ],
+      "es": [
+        "En un tiempo anterior."
+      ]
+    },
+    "nuance": {
+      "ja": "antes de＋名詞／不定詞（〜の前に）。antes de salir＝出る前に。反対は después de。",
+      "es": "Antes de salir, cierro la puerta."
+    },
+    "etymology": {
+      "ja": "ラテン語 ante から。イタリア語は prima（primus 系）で別の語。西 antes de／伊 prima di と対で覚える。",
+      "es": "En un tiempo anterior."
+    },
+    "minimal": [
+      {
+        "word": "antes",
+        "ja": "前に",
+        "es": "前に"
+      },
+      {
+        "word": "después",
+        "ja": "あとで",
+        "es": "あとで"
+      }
+    ],
+    "synonyms": [
+      "previamente"
+    ],
+    "equivalents": {
+      "en": [
+        "before"
+      ],
+      "de": [
+        "vorher"
+      ],
+      "fr": [
+        "avant"
+      ],
+      "it": [
+        "prima"
+      ],
+      "pt": [
+        "antes"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "antes de salir",
+        "ja": "出る前に"
+      },
+      {
+        "es": "antes de ayer",
+        "ja": "一昨日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Antes de salir, cierro la puerta.",
+        "ja": "出る前にドアを閉めます。"
+      },
+      {
+        "es": "Antes vivía en Madrid.",
+        "ja": "以前はマドリードに住んでいました。"
+      }
+    ]
+  },
+  {
+    "id": "pronto",
+    "sid": "2026-00327",
+    "word": "pronto",
+    "ipa": "/ˈpɾonto/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "すぐに、もうすぐ"
+      ],
+      "es": [
+        "En poco tiempo."
+      ]
+    },
+    "nuance": {
+      "ja": "hasta pronto＝また近いうちに。de pronto＝突然。temprano（早い時刻に）とは区別する。",
+      "es": "El tren llega pronto."
+    },
+    "etymology": {
+      "ja": "ラテン語 promptus（用意できた）から。イタリア語 pronto と同語源だが、伊 pronto は主に「用意ができた」で、副詞「すぐに」は presto。意味のずれに注意。",
+      "es": "En poco tiempo."
+    },
+    "minimal": [
+      {
+        "word": "pronto",
+        "ja": "もうすぐ",
+        "es": "もうすぐ"
+      },
+      {
+        "word": "tarde",
+        "ja": "遅く",
+        "es": "遅く"
+      }
+    ],
+    "synonyms": [
+      "en seguida"
+    ],
+    "equivalents": {
+      "en": [
+        "soon"
+      ],
+      "de": [
+        "bald"
+      ],
+      "fr": [
+        "bientôt"
+      ],
+      "it": [
+        "presto"
+      ],
+      "pt": [
+        "em breve"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hasta pronto",
+        "ja": "また近いうちに"
+      },
+      {
+        "es": "de pronto",
+        "ja": "突然"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El tren llega pronto.",
+        "ja": "電車はもうすぐ着きます。"
+      },
+      {
+        "es": "¡Hasta pronto!",
+        "ja": "また近いうちに！"
+      }
+    ]
+  },
+  {
+    "id": "temprano",
+    "sid": "2026-00328",
+    "word": "temprano",
+    "ipa": "/temˈpɾano/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "早く（早い時刻に）"
+      ],
+      "es": [
+        "A primera hora, antes de lo habitual."
+      ]
+    },
+    "nuance": {
+      "ja": "levantarse temprano＝早起きする。反対は tarde（遅く）。pronto（もうすぐ）との違いは「時刻が早い」点。",
+      "es": "Me levanto temprano todos los días."
+    },
+    "etymology": {
+      "ja": "ラテン語 temporaneus（時宜にかなった）から。イタリア語は presto で別の語。西 temprano／伊 presto と対で覚える。",
+      "es": "A primera hora, antes de lo habitual."
+    },
+    "minimal": [
+      {
+        "word": "temprano",
+        "ja": "早く",
+        "es": "早く"
+      },
+      {
+        "word": "tarde",
+        "ja": "遅く",
+        "es": "遅く"
+      }
+    ],
+    "synonyms": [
+      "a primera hora"
+    ],
+    "equivalents": {
+      "en": [
+        "early"
+      ],
+      "de": [
+        "früh"
+      ],
+      "fr": [
+        "tôt"
+      ],
+      "it": [
+        "presto"
+      ],
+      "pt": [
+        "cedo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "levantarse temprano",
+        "ja": "早起きする"
+      },
+      {
+        "es": "muy temprano",
+        "ja": "とても早く"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Me levanto temprano todos los días.",
+        "ja": "毎日早起きします。"
+      },
+      {
+        "es": "Hoy he llegado temprano.",
+        "ja": "今日は早く着きました。"
+      }
+    ]
+  },
+  {
+    "id": "siempre",
+    "sid": "2026-00329",
+    "word": "siempre",
+    "ipa": "/ˈsjempre/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "いつも"
+      ],
+      "es": [
+        "En todo momento, todas las veces."
+      ]
+    },
+    "nuance": {
+      "ja": "線過去・現在形の合図語（習慣）。siempre tomaba café（いつもコーヒーを飲んでいた）。反対は nunca。",
+      "es": "Siempre tomo café por la mañana."
+    },
+    "etymology": {
+      "ja": "ラテン語 semper から。イタリア語 sempre と同語源。西 ie／伊 e の母音対応（西 siempre／伊 sempre）。",
+      "es": "En todo momento, todas las veces."
+    },
+    "minimal": [
+      {
+        "word": "siempre",
+        "ja": "いつも",
+        "es": "いつも"
+      },
+      {
+        "word": "nunca",
+        "ja": "決して〜ない",
+        "es": "決して〜ない"
+      }
+    ],
+    "synonyms": [
+      "todo el tiempo"
+    ],
+    "equivalents": {
+      "en": [
+        "always"
+      ],
+      "de": [
+        "immer"
+      ],
+      "fr": [
+        "toujours"
+      ],
+      "it": [
+        "sempre"
+      ],
+      "pt": [
+        "sempre"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "siempre que",
+        "ja": "〜するたびに"
+      },
+      {
+        "es": "para siempre",
+        "ja": "永遠に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Siempre tomo café por la mañana.",
+        "ja": "いつも朝コーヒーを飲みます。"
+      },
+      {
+        "es": "Cuando era niño, siempre jugaba aquí.",
+        "ja": "子供の頃、いつもここで遊んでいました。"
+      }
+    ]
+  },
+  {
+    "id": "nunca",
+    "sid": "2026-00330",
+    "word": "nunca",
+    "ipa": "/ˈnuŋka/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "決して〜ない、一度も〜ない"
+      ],
+      "es": [
+        "En ningún momento."
+      ]
+    },
+    "nuance": {
+      "ja": "No he ido nunca＝一度も行ったことがない。動詞の前では no が不要（Nunca he ido）。反対は siempre。",
+      "es": "Nunca he ido a España."
+    },
+    "etymology": {
+      "ja": "ラテン語 numquam から。イタリア語は mai で全く別の語。西 nunca／伊 mai と対で覚える。",
+      "es": "En ningún momento."
+    },
+    "minimal": [
+      {
+        "word": "nunca",
+        "ja": "決して〜ない",
+        "es": "決して〜ない"
+      },
+      {
+        "word": "siempre",
+        "ja": "いつも",
+        "es": "いつも"
+      }
+    ],
+    "synonyms": [
+      "jamás"
+    ],
+    "equivalents": {
+      "en": [
+        "never"
+      ],
+      "de": [
+        "nie"
+      ],
+      "fr": [
+        "jamais"
+      ],
+      "it": [
+        "mai"
+      ],
+      "pt": [
+        "nunca"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "nunca más",
+        "ja": "二度と〜ない"
+      },
+      {
+        "es": "casi nunca",
+        "ja": "ほとんど〜ない"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Nunca he ido a España.",
+        "ja": "スペインに行ったことがありません。"
+      },
+      {
+        "es": "No fumo nunca.",
+        "ja": "決してタバコを吸いません。"
+      }
+    ]
+  },
+  {
+    "id": "a-menudo",
+    "sid": "2026-00331",
+    "word": "a menudo",
+    "ipa": "/a meˈnuðo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "しばしば、よく"
+      ],
+      "es": [
+        "Con frecuencia."
+      ]
+    },
+    "nuance": {
+      "ja": "頻度の副詞。siempre＞a menudo＞a veces＞nunca の順。文頭・文末どちらでも置ける。",
+      "es": "Voy al cine a menudo."
+    },
+    "etymology": {
+      "ja": "menudo（細かい、小さい）から「細かく頻繁に」。イタリア語は spesso で別の語。西 a menudo／伊 spesso と対で覚える。",
+      "es": "Con frecuencia."
+    },
+    "minimal": [
+      {
+        "word": "a menudo",
+        "ja": "しばしば",
+        "es": "しばしば"
+      },
+      {
+        "word": "a veces",
+        "ja": "ときどき",
+        "es": "ときどき"
+      }
+    ],
+    "synonyms": [
+      "frecuentemente"
+    ],
+    "equivalents": {
+      "en": [
+        "often"
+      ],
+      "de": [
+        "oft"
+      ],
+      "fr": [
+        "souvent"
+      ],
+      "it": [
+        "spesso"
+      ],
+      "pt": [
+        "frequentemente"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "muy a menudo",
+        "ja": "とても頻繁に"
+      },
+      {
+        "es": "a menudo por la tarde",
+        "ja": "午後にしばしば"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Voy al cine a menudo.",
+        "ja": "よく映画に行きます。"
+      },
+      {
+        "es": "A menudo estudio en la biblioteca.",
+        "ja": "しばしば図書館で勉強します。"
+      }
+    ]
+  },
+  {
+    "id": "cada",
+    "sid": "2026-00332",
+    "word": "cada",
+    "ipa": "/ˈkaða/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "男女同形・単数名詞と組む"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜ごとに、各〜"
+      ],
+      "es": [
+        "Todos y cada uno de un conjunto."
+      ]
+    },
+    "nuance": {
+      "ja": "cada día＝毎日、cada semana＝毎週。単数名詞と組み、動詞も単数。cada uno＝各自。",
+      "es": "Estudio español cada día."
+    },
+    "etymology": {
+      "ja": "ラテン語 cata（ギリシャ語経由）から。イタリア語は ogni で全く別の語。西 cada día／伊 ogni giorno と対で覚える。",
+      "es": "Todos y cada uno de un conjunto."
+    },
+    "minimal": [
+      {
+        "word": "cada",
+        "ja": "〜ごとに",
+        "es": "〜ごとに"
+      },
+      {
+        "word": "todo",
+        "ja": "すべての",
+        "es": "すべての"
+      }
+    ],
+    "synonyms": [
+      "todos los"
+    ],
+    "equivalents": {
+      "en": [
+        "each/every"
+      ],
+      "de": [
+        "jeder"
+      ],
+      "fr": [
+        "chaque"
+      ],
+      "it": [
+        "ogni"
+      ],
+      "pt": [
+        "cada"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "cada día",
+        "ja": "毎日"
+      },
+      {
+        "es": "cada semana",
+        "ja": "毎週"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estudio español cada día.",
+        "ja": "毎日スペイン語を勉強します。"
+      },
+      {
+        "es": "Cada mañana desayuno a las siete.",
+        "ja": "毎朝7時に朝食を取ります。"
+      }
+    ]
+  },
+  {
+    "id": "próximo",
+    "sid": "2026-00333",
+    "word": "próximo",
+    "ipa": "/ˈpɾoɣsimo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. próxima / pl. próximos, próximas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "次の、今度の"
+      ],
+      "es": [
+        "Que viene después, siguiente en el tiempo."
+      ]
+    },
+    "nuance": {
+      "ja": "el próximo lunes＝今度の月曜。el lunes que viene とも言う。la semana próxima（来週）は名詞の後にも置ける。",
+      "es": "El próximo lunes tengo un examen."
+    },
+    "etymology": {
+      "ja": "ラテン語 proximus から。イタリア語 prossimo と同語源で使い方もほぼ同じ。",
+      "es": "Que viene después, siguiente en el tiempo."
+    },
+    "minimal": [
+      {
+        "word": "próximo",
+        "ja": "次の",
+        "es": "次の"
+      },
+      {
+        "word": "pasado",
+        "ja": "この前の",
+        "es": "この前の"
+      }
+    ],
+    "synonyms": [
+      "siguiente"
+    ],
+    "equivalents": {
+      "en": [
+        "next"
+      ],
+      "de": [
+        "nächste"
+      ],
+      "fr": [
+        "prochain"
+      ],
+      "it": [
+        "prossimo"
+      ],
+      "pt": [
+        "próximo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "el próximo lunes",
+        "ja": "今度の月曜"
+      },
+      {
+        "es": "la semana próxima",
+        "ja": "来週"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El próximo lunes tengo un examen.",
+        "ja": "今度の月曜に試験があります。"
+      },
+      {
+        "es": "La semana próxima voy a Madrid.",
+        "ja": "来週マドリードに行きます。"
+      }
+    ]
+  },
+  {
+    "id": "último",
+    "sid": "2026-00334",
+    "word": "último",
+    "ipa": "/ˈultimo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. última / pl. últimos, últimas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "最後の、この前の"
+      ],
+      "es": [
+        "Que está al final; el más reciente."
+      ]
+    },
+    "nuance": {
+      "ja": "el último día＝最後の日、la semana última／la última semana＝先週。el año pasado（去年）と区別する。",
+      "es": "El último tren sale a las doce."
+    },
+    "etymology": {
+      "ja": "ラテン語 ultimus から。イタリア語 ultimo と同語源。西のアクセント記号 ú に注意。",
+      "es": "Que está al final; el más reciente."
+    },
+    "minimal": [
+      {
+        "word": "último",
+        "ja": "最後の",
+        "es": "最後の"
+      },
+      {
+        "word": "primero",
+        "ja": "最初の",
+        "es": "最初の"
+      }
+    ],
+    "synonyms": [
+      "final"
+    ],
+    "equivalents": {
+      "en": [
+        "last"
+      ],
+      "de": [
+        "letzte"
+      ],
+      "fr": [
+        "dernier"
+      ],
+      "it": [
+        "ultimo"
+      ],
+      "pt": [
+        "último"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "el último día",
+        "ja": "最後の日"
+      },
+      {
+        "es": "la última vez",
+        "ja": "前回"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El último tren sale a las doce.",
+        "ja": "最後の電車は12時に出ます。"
+      },
+      {
+        "es": "La última vez que te vi fue en mayo.",
+        "ja": "前回会ったのは5月でした。"
+      }
+    ]
+  },
+  {
+    "id": "siguiente",
+    "sid": "2026-00335",
+    "word": "siguiente",
+    "ipa": "/siˈɣjente/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "男女同形 pl. siguientes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "次の、翌〜"
+      ],
+      "es": [
+        "Que sigue o viene después."
+      ]
+    },
+    "nuance": {
+      "ja": "al día siguiente＝翌日に。el siguiente paso＝次のステップ。próximo より順序のニュアンスが強い。",
+      "es": "Al día siguiente salimos temprano."
+    },
+    "etymology": {
+      "ja": "seguir（続く）の現在分詞から。イタリア語 seguente と同語源で作りも同じ。",
+      "es": "Que sigue o viene después."
+    },
+    "minimal": [
+      {
+        "word": "siguiente",
+        "ja": "次の",
+        "es": "次の"
+      },
+      {
+        "word": "anterior",
+        "ja": "前の",
+        "es": "前の"
+      }
+    ],
+    "synonyms": [
+      "próximo"
+    ],
+    "equivalents": {
+      "en": [
+        "following/next"
+      ],
+      "de": [
+        "folgende"
+      ],
+      "fr": [
+        "suivant"
+      ],
+      "it": [
+        "seguente"
+      ],
+      "pt": [
+        "seguinte"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "al día siguiente",
+        "ja": "翌日に"
+      },
+      {
+        "es": "la página siguiente",
+        "ja": "次のページ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Al día siguiente salimos temprano.",
+        "ja": "翌日早く出発しました。"
+      },
+      {
+        "es": "Lee la página siguiente.",
+        "ja": "次のページを読んでください。"
+      }
+    ]
+  },
+  {
+    "id": "lunes",
+    "sid": "2026-00336",
+    "word": "lunes",
+    "ipa": "/ˈlunes/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "lunes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "月曜日"
+      ],
+      "es": [
+        "Día de la semana: 月曜日."
+      ]
+    },
+    "nuance": {
+      "ja": "曜日は男性名詞・小文字。el lunes＝今度の月曜日、los lunes＝毎週月曜日。単複同形で、複数は冠詞 los で示す。",
+      "es": "El lunes tengo clase de español."
+    },
+    "etymology": {
+      "ja": "Lunae dies（月の日）から。イタリア語 lunedì と同語源。曜日は小文字で書く（英語と違う）。",
+      "es": "Día de la semana: 月曜日."
+    },
+    "minimal": [
+      {
+        "word": "lunes",
+        "ja": "月曜日",
+        "es": "月曜日"
+      },
+      {
+        "word": "semana",
+        "ja": "週",
+        "es": "週"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "Monday"
+      ],
+      "de": [
+        "Montag"
+      ],
+      "fr": [
+        "lundi"
+      ],
+      "it": [
+        "lunedì"
+      ],
+      "pt": [
+        "segunda-feira"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "el lunes",
+        "ja": "今度の月曜日"
+      },
+      {
+        "es": "los lunes",
+        "ja": "毎週月曜日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El lunes tengo clase de español.",
+        "ja": "月曜日にスペイン語の授業があります。"
+      },
+      {
+        "es": "Los lunes trabajo hasta tarde.",
+        "ja": "毎週月曜日は遅くまで働きます。"
+      }
+    ]
+  },
+  {
+    "id": "martes",
+    "sid": "2026-00337",
+    "word": "martes",
+    "ipa": "/ˈmaɾtes/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "martes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "火曜日"
+      ],
+      "es": [
+        "Día de la semana: 火曜日."
+      ]
+    },
+    "nuance": {
+      "ja": "曜日は男性名詞・小文字。el martes＝今度の火曜日、los martes＝毎週火曜日。単複同形で、複数は冠詞 los で示す。",
+      "es": "El martes tengo clase de español."
+    },
+    "etymology": {
+      "ja": "Martis dies（マルスの日）から。イタリア語 martedì と同語源。曜日は小文字で書く（英語と違う）。",
+      "es": "Día de la semana: 火曜日."
+    },
+    "minimal": [
+      {
+        "word": "martes",
+        "ja": "火曜日",
+        "es": "火曜日"
+      },
+      {
+        "word": "semana",
+        "ja": "週",
+        "es": "週"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "Tuesday"
+      ],
+      "de": [
+        "Dienstag"
+      ],
+      "fr": [
+        "mardi"
+      ],
+      "it": [
+        "martedì"
+      ],
+      "pt": [
+        "terça-feira"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "el martes",
+        "ja": "今度の火曜日"
+      },
+      {
+        "es": "los martes",
+        "ja": "毎週火曜日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El martes tengo clase de español.",
+        "ja": "火曜日にスペイン語の授業があります。"
+      },
+      {
+        "es": "Los martes trabajo hasta tarde.",
+        "ja": "毎週火曜日は遅くまで働きます。"
+      }
+    ]
+  },
+  {
+    "id": "miércoles",
+    "sid": "2026-00338",
+    "word": "miércoles",
+    "ipa": "/ˈmjeɾkoles/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "miércoles"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "水曜日"
+      ],
+      "es": [
+        "Día de la semana: 水曜日."
+      ]
+    },
+    "nuance": {
+      "ja": "曜日は男性名詞・小文字。el miércoles＝今度の水曜日、los miércoles＝毎週水曜日。単複同形で、複数は冠詞 los で示す。",
+      "es": "El miércoles tengo clase de español."
+    },
+    "etymology": {
+      "ja": "Mercurii dies（メルクリウスの日）から。イタリア語 mercoledì と同語源。曜日は小文字で書く（英語と違う）。",
+      "es": "Día de la semana: 水曜日."
+    },
+    "minimal": [
+      {
+        "word": "miércoles",
+        "ja": "水曜日",
+        "es": "水曜日"
+      },
+      {
+        "word": "semana",
+        "ja": "週",
+        "es": "週"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "Wednesday"
+      ],
+      "de": [
+        "Mittwoch"
+      ],
+      "fr": [
+        "mercredi"
+      ],
+      "it": [
+        "mercoledì"
+      ],
+      "pt": [
+        "quarta-feira"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "el miércoles",
+        "ja": "今度の水曜日"
+      },
+      {
+        "es": "los miércoles",
+        "ja": "毎週水曜日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El miércoles tengo clase de español.",
+        "ja": "水曜日にスペイン語の授業があります。"
+      },
+      {
+        "es": "Los miércoles trabajo hasta tarde.",
+        "ja": "毎週水曜日は遅くまで働きます。"
+      }
+    ]
+  },
+  {
+    "id": "jueves",
+    "sid": "2026-00339",
+    "word": "jueves",
+    "ipa": "/ˈxweβes/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "jueves"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "木曜日"
+      ],
+      "es": [
+        "Día de la semana: 木曜日."
+      ]
+    },
+    "nuance": {
+      "ja": "曜日は男性名詞・小文字。el jueves＝今度の木曜日、los jueves＝毎週木曜日。単複同形で、複数は冠詞 los で示す。",
+      "es": "El jueves tengo clase de español."
+    },
+    "etymology": {
+      "ja": "Jovis dies（ユピテルの日）から。イタリア語 giovedì と同語源。曜日は小文字で書く（英語と違う）。",
+      "es": "Día de la semana: 木曜日."
+    },
+    "minimal": [
+      {
+        "word": "jueves",
+        "ja": "木曜日",
+        "es": "木曜日"
+      },
+      {
+        "word": "semana",
+        "ja": "週",
+        "es": "週"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "Thursday"
+      ],
+      "de": [
+        "Donnerstag"
+      ],
+      "fr": [
+        "jeudi"
+      ],
+      "it": [
+        "giovedì"
+      ],
+      "pt": [
+        "quinta-feira"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "el jueves",
+        "ja": "今度の木曜日"
+      },
+      {
+        "es": "los jueves",
+        "ja": "毎週木曜日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El jueves tengo clase de español.",
+        "ja": "木曜日にスペイン語の授業があります。"
+      },
+      {
+        "es": "Los jueves trabajo hasta tarde.",
+        "ja": "毎週木曜日は遅くまで働きます。"
+      }
+    ]
+  },
+  {
+    "id": "viernes",
+    "sid": "2026-00340",
+    "word": "viernes",
+    "ipa": "/ˈbjeɾnes/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "viernes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "金曜日"
+      ],
+      "es": [
+        "Día de la semana: 金曜日."
+      ]
+    },
+    "nuance": {
+      "ja": "曜日は男性名詞・小文字。el viernes＝今度の金曜日、los viernes＝毎週金曜日。単複同形で、複数は冠詞 los で示す。",
+      "es": "El viernes tengo clase de español."
+    },
+    "etymology": {
+      "ja": "Veneris dies（ウェヌスの日）から。イタリア語 venerdì と同語源。曜日は小文字で書く（英語と違う）。",
+      "es": "Día de la semana: 金曜日."
+    },
+    "minimal": [
+      {
+        "word": "viernes",
+        "ja": "金曜日",
+        "es": "金曜日"
+      },
+      {
+        "word": "semana",
+        "ja": "週",
+        "es": "週"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "Friday"
+      ],
+      "de": [
+        "Freitag"
+      ],
+      "fr": [
+        "vendredi"
+      ],
+      "it": [
+        "venerdì"
+      ],
+      "pt": [
+        "sexta-feira"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "el viernes",
+        "ja": "今度の金曜日"
+      },
+      {
+        "es": "los viernes",
+        "ja": "毎週金曜日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El viernes tengo clase de español.",
+        "ja": "金曜日にスペイン語の授業があります。"
+      },
+      {
+        "es": "Los viernes trabajo hasta tarde.",
+        "ja": "毎週金曜日は遅くまで働きます。"
+      }
+    ]
+  },
+  {
+    "id": "sábado",
+    "sid": "2026-00341",
+    "word": "sábado",
+    "ipa": "/ˈsaβaðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "sábados"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "土曜日"
+      ],
+      "es": [
+        "Día de la semana: 土曜日."
+      ]
+    },
+    "nuance": {
+      "ja": "曜日は男性名詞・小文字。el sábado＝今度の土曜日、los sábados＝毎週土曜日。",
+      "es": "El sábado tengo clase de español."
+    },
+    "etymology": {
+      "ja": "ヘブライ語 sabbat（安息日）から。イタリア語 sabato と同語源で、曜日の中で神名由来でない一つ。曜日は小文字で書く（英語と違う）。",
+      "es": "Día de la semana: 土曜日."
+    },
+    "minimal": [
+      {
+        "word": "sábado",
+        "ja": "土曜日",
+        "es": "土曜日"
+      },
+      {
+        "word": "semana",
+        "ja": "週",
+        "es": "週"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "Saturday"
+      ],
+      "de": [
+        "Samstag"
+      ],
+      "fr": [
+        "samedi"
+      ],
+      "it": [
+        "sabato"
+      ],
+      "pt": [
+        "sábado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "el sábado",
+        "ja": "今度の土曜日"
+      },
+      {
+        "es": "los sábados",
+        "ja": "毎週土曜日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El sábado tengo clase de español.",
+        "ja": "土曜日にスペイン語の授業があります。"
+      },
+      {
+        "es": "Los sábados trabajo hasta tarde.",
+        "ja": "毎週土曜日は遅くまで働きます。"
+      }
+    ]
+  },
+  {
+    "id": "domingo",
+    "sid": "2026-00342",
+    "word": "domingo",
+    "ipa": "/doˈmiŋɡo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "domingos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "日曜日"
+      ],
+      "es": [
+        "Día de la semana: 日曜日."
+      ]
+    },
+    "nuance": {
+      "ja": "曜日は男性名詞・小文字。el domingo＝今度の日曜日、los domingos＝毎週日曜日。",
+      "es": "El domingo tengo clase de español."
+    },
+    "etymology": {
+      "ja": "dies Dominicus（主の日）から。イタリア語 domenica と同語源だが、西は男性・伊は女性で性が違う。曜日は小文字で書く（英語と違う）。",
+      "es": "Día de la semana: 日曜日."
+    },
+    "minimal": [
+      {
+        "word": "domingo",
+        "ja": "日曜日",
+        "es": "日曜日"
+      },
+      {
+        "word": "semana",
+        "ja": "週",
+        "es": "週"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "Sunday"
+      ],
+      "de": [
+        "Sonntag"
+      ],
+      "fr": [
+        "dimanche"
+      ],
+      "it": [
+        "domenica"
+      ],
+      "pt": [
+        "domingo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "el domingo",
+        "ja": "今度の日曜日"
+      },
+      {
+        "es": "los domingos",
+        "ja": "毎週日曜日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El domingo tengo clase de español.",
+        "ja": "日曜日にスペイン語の授業があります。"
+      },
+      {
+        "es": "Los domingos trabajo hasta tarde.",
+        "ja": "毎週日曜日は遅くまで働きます。"
+      }
+    ]
+  },
+  {
+    "id": "enero",
+    "sid": "2026-00343",
+    "word": "enero",
+    "ipa": "/eˈneɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "eneros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "1月"
+      ],
+      "es": [
+        "Mes del año: 1月."
+      ]
+    },
+    "nuance": {
+      "ja": "月名は男性名詞・小文字。en enero＝1月に。日付は el＋日＋de＋月（el 10 de enero＝1月10日）。",
+      "es": "En enero hace frío en Madrid."
+    },
+    "etymology": {
+      "ja": "ラテン語の月名から。イタリア語 gennaio と同語源。月名は小文字で書く。",
+      "es": "Mes del año: 1月."
+    },
+    "minimal": [
+      {
+        "word": "enero",
+        "ja": "1月",
+        "es": "1月"
+      },
+      {
+        "word": "mes",
+        "ja": "月",
+        "es": "月"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "January"
+      ],
+      "de": [
+        "Januar"
+      ],
+      "fr": [
+        "janvier"
+      ],
+      "it": [
+        "gennaio"
+      ],
+      "pt": [
+        "janeiro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en enero",
+        "ja": "1月に"
+      },
+      {
+        "es": "el 10 de enero",
+        "ja": "1月10日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En enero hace frío en Madrid.",
+        "ja": "1月、マドリードは寒いです。"
+      },
+      {
+        "es": "Mi cumpleaños es el 10 de enero.",
+        "ja": "私の誕生日は1月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "febrero",
+    "sid": "2026-00344",
+    "word": "febrero",
+    "ipa": "/feˈβɾeɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "febreros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "2月"
+      ],
+      "es": [
+        "Mes del año: 2月."
+      ]
+    },
+    "nuance": {
+      "ja": "月名は男性名詞・小文字。en febrero＝2月に。日付は el＋日＋de＋月（el 10 de febrero＝2月10日）。",
+      "es": "En febrero hace frío en Madrid."
+    },
+    "etymology": {
+      "ja": "ラテン語の月名から。イタリア語 febbraio と同語源。月名は小文字で書く。",
+      "es": "Mes del año: 2月."
+    },
+    "minimal": [
+      {
+        "word": "febrero",
+        "ja": "2月",
+        "es": "2月"
+      },
+      {
+        "word": "mes",
+        "ja": "月",
+        "es": "月"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "February"
+      ],
+      "de": [
+        "Februar"
+      ],
+      "fr": [
+        "février"
+      ],
+      "it": [
+        "febbraio"
+      ],
+      "pt": [
+        "fevereiro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en febrero",
+        "ja": "2月に"
+      },
+      {
+        "es": "el 10 de febrero",
+        "ja": "2月10日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En febrero hace frío en Madrid.",
+        "ja": "2月、マドリードは寒いです。"
+      },
+      {
+        "es": "Mi cumpleaños es el 10 de febrero.",
+        "ja": "私の誕生日は2月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "marzo",
+    "sid": "2026-00345",
+    "word": "marzo",
+    "ipa": "/ˈmaɾθo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "marzos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "3月"
+      ],
+      "es": [
+        "Mes del año: 3月."
+      ]
+    },
+    "nuance": {
+      "ja": "月名は男性名詞・小文字。en marzo＝3月に。日付は el＋日＋de＋月（el 10 de marzo＝3月10日）。",
+      "es": "En marzo hace frío en Madrid."
+    },
+    "etymology": {
+      "ja": "ラテン語の月名から。イタリア語 marzo と同語源。月名は小文字で書く。",
+      "es": "Mes del año: 3月."
+    },
+    "minimal": [
+      {
+        "word": "marzo",
+        "ja": "3月",
+        "es": "3月"
+      },
+      {
+        "word": "mes",
+        "ja": "月",
+        "es": "月"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "March"
+      ],
+      "de": [
+        "März"
+      ],
+      "fr": [
+        "mars"
+      ],
+      "it": [
+        "marzo"
+      ],
+      "pt": [
+        "março"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en marzo",
+        "ja": "3月に"
+      },
+      {
+        "es": "el 10 de marzo",
+        "ja": "3月10日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En marzo hace frío en Madrid.",
+        "ja": "3月、マドリードは寒いです。"
+      },
+      {
+        "es": "Mi cumpleaños es el 10 de marzo.",
+        "ja": "私の誕生日は3月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "abril",
+    "sid": "2026-00346",
+    "word": "abril",
+    "ipa": "/aˈβɾil/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "abrils"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "4月"
+      ],
+      "es": [
+        "Mes del año: 4月."
+      ]
+    },
+    "nuance": {
+      "ja": "月名は男性名詞・小文字。en abril＝4月に。日付は el＋日＋de＋月（el 10 de abril＝4月10日）。",
+      "es": "En abril hace frío en Madrid."
+    },
+    "etymology": {
+      "ja": "ラテン語の月名から。イタリア語 aprile と同語源。月名は小文字で書く。",
+      "es": "Mes del año: 4月."
+    },
+    "minimal": [
+      {
+        "word": "abril",
+        "ja": "4月",
+        "es": "4月"
+      },
+      {
+        "word": "mes",
+        "ja": "月",
+        "es": "月"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "April"
+      ],
+      "de": [
+        "April"
+      ],
+      "fr": [
+        "avril"
+      ],
+      "it": [
+        "aprile"
+      ],
+      "pt": [
+        "abril"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en abril",
+        "ja": "4月に"
+      },
+      {
+        "es": "el 10 de abril",
+        "ja": "4月10日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En abril hace frío en Madrid.",
+        "ja": "4月、マドリードは寒いです。"
+      },
+      {
+        "es": "Mi cumpleaños es el 10 de abril.",
+        "ja": "私の誕生日は4月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "mayo",
+    "sid": "2026-00347",
+    "word": "mayo",
+    "ipa": "/ˈmaʝo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "mayos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "5月"
+      ],
+      "es": [
+        "Mes del año: 5月."
+      ]
+    },
+    "nuance": {
+      "ja": "月名は男性名詞・小文字。en mayo＝5月に。日付は el＋日＋de＋月（el 10 de mayo＝5月10日）。",
+      "es": "En mayo hace frío en Madrid."
+    },
+    "etymology": {
+      "ja": "ラテン語の月名から。イタリア語 maggio と同語源。月名は小文字で書く。",
+      "es": "Mes del año: 5月."
+    },
+    "minimal": [
+      {
+        "word": "mayo",
+        "ja": "5月",
+        "es": "5月"
+      },
+      {
+        "word": "mes",
+        "ja": "月",
+        "es": "月"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "May"
+      ],
+      "de": [
+        "Mai"
+      ],
+      "fr": [
+        "mai"
+      ],
+      "it": [
+        "maggio"
+      ],
+      "pt": [
+        "maio"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en mayo",
+        "ja": "5月に"
+      },
+      {
+        "es": "el 10 de mayo",
+        "ja": "5月10日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En mayo hace frío en Madrid.",
+        "ja": "5月、マドリードは寒いです。"
+      },
+      {
+        "es": "Mi cumpleaños es el 10 de mayo.",
+        "ja": "私の誕生日は5月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "junio",
+    "sid": "2026-00348",
+    "word": "junio",
+    "ipa": "/ˈxunjo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "junios"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "6月"
+      ],
+      "es": [
+        "Mes del año: 6月."
+      ]
+    },
+    "nuance": {
+      "ja": "月名は男性名詞・小文字。en junio＝6月に。日付は el＋日＋de＋月（el 10 de junio＝6月10日）。",
+      "es": "En junio hace frío en Madrid."
+    },
+    "etymology": {
+      "ja": "ラテン語の月名から。イタリア語 giugno と同語源。月名は小文字で書く。",
+      "es": "Mes del año: 6月."
+    },
+    "minimal": [
+      {
+        "word": "junio",
+        "ja": "6月",
+        "es": "6月"
+      },
+      {
+        "word": "mes",
+        "ja": "月",
+        "es": "月"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "June"
+      ],
+      "de": [
+        "Juni"
+      ],
+      "fr": [
+        "juin"
+      ],
+      "it": [
+        "giugno"
+      ],
+      "pt": [
+        "junho"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en junio",
+        "ja": "6月に"
+      },
+      {
+        "es": "el 10 de junio",
+        "ja": "6月10日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En junio hace frío en Madrid.",
+        "ja": "6月、マドリードは寒いです。"
+      },
+      {
+        "es": "Mi cumpleaños es el 10 de junio.",
+        "ja": "私の誕生日は6月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "julio",
+    "sid": "2026-00349",
+    "word": "julio",
+    "ipa": "/ˈxuljo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "julios"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "7月"
+      ],
+      "es": [
+        "Mes del año: 7月."
+      ]
+    },
+    "nuance": {
+      "ja": "月名は男性名詞・小文字。en julio＝7月に。日付は el＋日＋de＋月（el 10 de julio＝7月10日）。",
+      "es": "En julio hace frío en Madrid."
+    },
+    "etymology": {
+      "ja": "ラテン語の月名から。イタリア語 luglio と同語源。月名は小文字で書く。",
+      "es": "Mes del año: 7月."
+    },
+    "minimal": [
+      {
+        "word": "julio",
+        "ja": "7月",
+        "es": "7月"
+      },
+      {
+        "word": "mes",
+        "ja": "月",
+        "es": "月"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "July"
+      ],
+      "de": [
+        "Juli"
+      ],
+      "fr": [
+        "juillet"
+      ],
+      "it": [
+        "luglio"
+      ],
+      "pt": [
+        "julho"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en julio",
+        "ja": "7月に"
+      },
+      {
+        "es": "el 10 de julio",
+        "ja": "7月10日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En julio hace frío en Madrid.",
+        "ja": "7月、マドリードは寒いです。"
+      },
+      {
+        "es": "Mi cumpleaños es el 10 de julio.",
+        "ja": "私の誕生日は7月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "agosto",
+    "sid": "2026-00350",
+    "word": "agosto",
+    "ipa": "/aˈɣosto/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "agostos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "8月"
+      ],
+      "es": [
+        "Mes del año: 8月."
+      ]
+    },
+    "nuance": {
+      "ja": "月名は男性名詞・小文字。en agosto＝8月に。日付は el＋日＋de＋月（el 10 de agosto＝8月10日）。",
+      "es": "En agosto hace frío en Madrid."
+    },
+    "etymology": {
+      "ja": "ラテン語の月名から。イタリア語 agosto と同語源。月名は小文字で書く。",
+      "es": "Mes del año: 8月."
+    },
+    "minimal": [
+      {
+        "word": "agosto",
+        "ja": "8月",
+        "es": "8月"
+      },
+      {
+        "word": "mes",
+        "ja": "月",
+        "es": "月"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "August"
+      ],
+      "de": [
+        "August"
+      ],
+      "fr": [
+        "août"
+      ],
+      "it": [
+        "agosto"
+      ],
+      "pt": [
+        "agosto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en agosto",
+        "ja": "8月に"
+      },
+      {
+        "es": "el 10 de agosto",
+        "ja": "8月10日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En agosto hace frío en Madrid.",
+        "ja": "8月、マドリードは寒いです。"
+      },
+      {
+        "es": "Mi cumpleaños es el 10 de agosto.",
+        "ja": "私の誕生日は8月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "septiembre",
+    "sid": "2026-00351",
+    "word": "septiembre",
+    "ipa": "/sepˈtjembɾe/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "septiembres"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "9月"
+      ],
+      "es": [
+        "Mes del año: 9月."
+      ]
+    },
+    "nuance": {
+      "ja": "月名は男性名詞・小文字。en septiembre＝9月に。日付は el＋日＋de＋月（el 10 de septiembre＝9月10日）。",
+      "es": "En septiembre hace frío en Madrid."
+    },
+    "etymology": {
+      "ja": "ラテン語の月名から。イタリア語 settembre と同語源。月名は小文字で書く。",
+      "es": "Mes del año: 9月."
+    },
+    "minimal": [
+      {
+        "word": "septiembre",
+        "ja": "9月",
+        "es": "9月"
+      },
+      {
+        "word": "mes",
+        "ja": "月",
+        "es": "月"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "September"
+      ],
+      "de": [
+        "September"
+      ],
+      "fr": [
+        "septembre"
+      ],
+      "it": [
+        "settembre"
+      ],
+      "pt": [
+        "setembro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en septiembre",
+        "ja": "9月に"
+      },
+      {
+        "es": "el 10 de septiembre",
+        "ja": "9月10日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En septiembre hace frío en Madrid.",
+        "ja": "9月、マドリードは寒いです。"
+      },
+      {
+        "es": "Mi cumpleaños es el 10 de septiembre.",
+        "ja": "私の誕生日は9月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "octubre",
+    "sid": "2026-00352",
+    "word": "octubre",
+    "ipa": "/oɣˈtuβɾe/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "octubres"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "10月"
+      ],
+      "es": [
+        "Mes del año: 10月."
+      ]
+    },
+    "nuance": {
+      "ja": "月名は男性名詞・小文字。en octubre＝10月に。日付は el＋日＋de＋月（el 10 de octubre＝10月10日）。",
+      "es": "En octubre hace frío en Madrid."
+    },
+    "etymology": {
+      "ja": "ラテン語の月名から。イタリア語 ottobre と同語源。月名は小文字で書く。",
+      "es": "Mes del año: 10月."
+    },
+    "minimal": [
+      {
+        "word": "octubre",
+        "ja": "10月",
+        "es": "10月"
+      },
+      {
+        "word": "mes",
+        "ja": "月",
+        "es": "月"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "October"
+      ],
+      "de": [
+        "Oktober"
+      ],
+      "fr": [
+        "octobre"
+      ],
+      "it": [
+        "ottobre"
+      ],
+      "pt": [
+        "outubro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en octubre",
+        "ja": "10月に"
+      },
+      {
+        "es": "el 10 de octubre",
+        "ja": "10月10日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En octubre hace frío en Madrid.",
+        "ja": "10月、マドリードは寒いです。"
+      },
+      {
+        "es": "Mi cumpleaños es el 10 de octubre.",
+        "ja": "私の誕生日は10月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "noviembre",
+    "sid": "2026-00353",
+    "word": "noviembre",
+    "ipa": "/noˈβjembɾe/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "noviembres"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "11月"
+      ],
+      "es": [
+        "Mes del año: 11月."
+      ]
+    },
+    "nuance": {
+      "ja": "月名は男性名詞・小文字。en noviembre＝11月に。日付は el＋日＋de＋月（el 10 de noviembre＝11月10日）。",
+      "es": "En noviembre hace frío en Madrid."
+    },
+    "etymology": {
+      "ja": "ラテン語の月名から。イタリア語 novembre と同語源。月名は小文字で書く。",
+      "es": "Mes del año: 11月."
+    },
+    "minimal": [
+      {
+        "word": "noviembre",
+        "ja": "11月",
+        "es": "11月"
+      },
+      {
+        "word": "mes",
+        "ja": "月",
+        "es": "月"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "November"
+      ],
+      "de": [
+        "November"
+      ],
+      "fr": [
+        "novembre"
+      ],
+      "it": [
+        "novembre"
+      ],
+      "pt": [
+        "novembro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en noviembre",
+        "ja": "11月に"
+      },
+      {
+        "es": "el 10 de noviembre",
+        "ja": "11月10日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En noviembre hace frío en Madrid.",
+        "ja": "11月、マドリードは寒いです。"
+      },
+      {
+        "es": "Mi cumpleaños es el 10 de noviembre.",
+        "ja": "私の誕生日は11月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "diciembre",
+    "sid": "2026-00354",
+    "word": "diciembre",
+    "ipa": "/diˈθjembɾe/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "diciembres"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "12月"
+      ],
+      "es": [
+        "Mes del año: 12月."
+      ]
+    },
+    "nuance": {
+      "ja": "月名は男性名詞・小文字。en diciembre＝12月に。日付は el＋日＋de＋月（el 10 de diciembre＝12月10日）。",
+      "es": "En diciembre hace frío en Madrid."
+    },
+    "etymology": {
+      "ja": "ラテン語の月名から。イタリア語 dicembre と同語源。月名は小文字で書く。",
+      "es": "Mes del año: 12月."
+    },
+    "minimal": [
+      {
+        "word": "diciembre",
+        "ja": "12月",
+        "es": "12月"
+      },
+      {
+        "word": "mes",
+        "ja": "月",
+        "es": "月"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "December"
+      ],
+      "de": [
+        "Dezember"
+      ],
+      "fr": [
+        "décembre"
+      ],
+      "it": [
+        "dicembre"
+      ],
+      "pt": [
+        "dezembro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en diciembre",
+        "ja": "12月に"
+      },
+      {
+        "es": "el 10 de diciembre",
+        "ja": "12月10日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En diciembre hace frío en Madrid.",
+        "ja": "12月、マドリードは寒いです。"
+      },
+      {
+        "es": "Mi cumpleaños es el 10 de diciembre.",
+        "ja": "私の誕生日は12月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "fecha",
+    "sid": "2026-00355",
+    "word": "fecha",
+    "ipa": "/ˈfetʃa/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "fechas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "日付"
+      ],
+      "es": [
+        "Día, mes y año en que ocurre algo."
+      ]
+    },
+    "nuance": {
+      "ja": "¿Qué fecha es hoy?（今日は何日ですか）— Es el 10 de diciembre。fecha de nacimiento＝生年月日。",
+      "es": "¿Qué fecha es hoy?"
+    },
+    "etymology": {
+      "ja": "「作られた（日）」を表すラテン語 facta から。イタリア語は data で全く別の語。西 fecha／伊 data と対で覚える。",
+      "es": "Día, mes y año en que ocurre algo."
+    },
+    "minimal": [
+      {
+        "word": "fecha",
+        "ja": "日付",
+        "es": "日付"
+      },
+      {
+        "word": "día",
+        "ja": "日",
+        "es": "日"
+      }
+    ],
+    "synonyms": [
+      "día"
+    ],
+    "equivalents": {
+      "en": [
+        "date"
+      ],
+      "de": [
+        "Datum"
+      ],
+      "fr": [
+        "date"
+      ],
+      "it": [
+        "data"
+      ],
+      "pt": [
+        "data"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "fecha de nacimiento",
+        "ja": "生年月日"
+      },
+      {
+        "es": "qué fecha es hoy",
+        "ja": "今日は何日ですか"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Qué fecha es hoy?",
+        "ja": "今日は何日ですか。"
+      },
+      {
+        "es": "Es el 10 de diciembre.",
+        "ja": "12月10日です。"
+      }
+    ]
+  },
+  {
+    "id": "cumpleaños",
+    "sid": "2026-00356",
+    "word": "cumpleaños",
+    "ipa": "/kumpleˈaɲos/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "cumpleaños"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "誕生日"
+      ],
+      "es": [
+        "Día en que una persona cumple años."
+      ]
+    },
+    "nuance": {
+      "ja": "¡Feliz cumpleaños!＝誕生日おめでとう。単複同形。¿Cuándo es tu cumpleaños?＝誕生日はいつ？",
+      "es": "Mi cumpleaños es en mayo."
+    },
+    "etymology": {
+      "ja": "cumplir（満たす）＋años（年）の合成。イタリア語 compleanno も同じ作りで同語源。西は常に -s 付きの形。",
+      "es": "Día en que una persona cumple años."
+    },
+    "minimal": [
+      {
+        "word": "cumpleaños",
+        "ja": "誕生日",
+        "es": "誕生日"
+      },
+      {
+        "word": "año",
+        "ja": "年",
+        "es": "年"
+      }
+    ],
+    "synonyms": [
+      "aniversario"
+    ],
+    "equivalents": {
+      "en": [
+        "birthday"
+      ],
+      "de": [
+        "Geburtstag"
+      ],
+      "fr": [
+        "anniversaire"
+      ],
+      "it": [
+        "compleanno"
+      ],
+      "pt": [
+        "aniversário"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "feliz cumpleaños",
+        "ja": "誕生日おめでとう"
+      },
+      {
+        "es": "fiesta de cumpleaños",
+        "ja": "誕生日パーティー"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi cumpleaños es en mayo.",
+        "ja": "私の誕生日は5月です。"
+      },
+      {
+        "es": "¡Feliz cumpleaños!",
+        "ja": "誕生日おめでとう！"
+      }
+    ]
+  },
+  {
+    "id": "vacaciones",
+    "sid": "2026-00357",
+    "word": "vacaciones",
+    "ipa": "/bakaˈθjones/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "vacaciones"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "休暇、バカンス"
+      ],
+      "es": [
+        "Tiempo de descanso sin trabajo ni clases."
+      ]
+    },
+    "nuance": {
+      "ja": "通常複数形で使う。estar de vacaciones＝休暇中、vacaciones de verano＝夏休み。",
+      "es": "En agosto estoy de vacaciones."
+    },
+    "etymology": {
+      "ja": "ラテン語 vacatio（空き、免除）から。イタリア語 vacanze と同語源で、複数形で使う点も同じ。",
+      "es": "Tiempo de descanso sin trabajo ni clases."
+    },
+    "minimal": [
+      {
+        "word": "vacaciones",
+        "ja": "休暇",
+        "es": "休暇"
+      },
+      {
+        "word": "trabajo",
+        "ja": "仕事",
+        "es": "仕事"
+      }
+    ],
+    "synonyms": [
+      "descanso"
+    ],
+    "equivalents": {
+      "en": [
+        "holidays/vacation"
+      ],
+      "de": [
+        "Urlaub/Ferien"
+      ],
+      "fr": [
+        "vacances"
+      ],
+      "it": [
+        "vacanze"
+      ],
+      "pt": [
+        "férias"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar de vacaciones",
+        "ja": "休暇中である"
+      },
+      {
+        "es": "vacaciones de verano",
+        "ja": "夏休み"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En agosto estoy de vacaciones.",
+        "ja": "8月は休暇中です。"
+      },
+      {
+        "es": "Las vacaciones de verano son largas.",
+        "ja": "夏休みは長いです。"
+      }
+    ]
+  },
+  {
+    "id": "medianoche",
+    "sid": "2026-00358",
+    "word": "medianoche",
+    "ipa": "/meðjaˈnotʃe/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "medianoches"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "真夜中、午前0時"
+      ],
+      "es": [
+        "Las doce de la noche."
+      ]
+    },
+    "nuance": {
+      "ja": "a medianoche＝真夜中に。時刻では las doce de la noche とも言う。反対は mediodía。",
+      "es": "Llegamos a medianoche."
+    },
+    "etymology": {
+      "ja": "media（半分の）＋noche（夜）の合成。イタリア語 mezzanotte も同じ作りで同語源。",
+      "es": "Las doce de la noche."
+    },
+    "minimal": [
+      {
+        "word": "medianoche",
+        "ja": "真夜中",
+        "es": "真夜中"
+      },
+      {
+        "word": "mediodía",
+        "ja": "正午",
+        "es": "正午"
+      }
+    ],
+    "synonyms": [
+      "las doce de la noche"
+    ],
+    "equivalents": {
+      "en": [
+        "midnight"
+      ],
+      "de": [
+        "Mitternacht"
+      ],
+      "fr": [
+        "minuit"
+      ],
+      "it": [
+        "mezzanotte"
+      ],
+      "pt": [
+        "meia-noite"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "a medianoche",
+        "ja": "真夜中に"
+      },
+      {
+        "es": "después de medianoche",
+        "ja": "真夜中過ぎに"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Llegamos a medianoche.",
+        "ja": "真夜中に着きました。"
+      },
+      {
+        "es": "El tren sale a las doce de la medianoche.",
+        "ja": "電車は午前0時に出ます。"
+      }
+    ]
+  },
+  {
+    "id": "mediodía",
+    "sid": "2026-00359",
+    "word": "mediodía",
+    "ipa": "/meðjoˈðia/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "mediodías"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "正午、昼"
+      ],
+      "es": [
+        "Las doce del día."
+      ]
+    },
+    "nuance": {
+      "ja": "a mediodía＝正午に。男性名詞（el mediodía）。反対は medianoche。昼食の時刻の目安にもなる。",
+      "es": "Comemos a mediodía."
+    },
+    "etymology": {
+      "ja": "medio（半分の）＋día（日）の合成。イタリア語 mezzogiorno も同じ作りで同語源。西は -día で男性名詞になる点に注意。",
+      "es": "Las doce del día."
+    },
+    "minimal": [
+      {
+        "word": "mediodía",
+        "ja": "正午",
+        "es": "正午"
+      },
+      {
+        "word": "medianoche",
+        "ja": "真夜中",
+        "es": "真夜中"
+      }
+    ],
+    "synonyms": [
+      "las doce del día"
+    ],
+    "equivalents": {
+      "en": [
+        "midday/noon"
+      ],
+      "de": [
+        "Mittag"
+      ],
+      "fr": [
+        "midi"
+      ],
+      "it": [
+        "mezzogiorno"
+      ],
+      "pt": [
+        "meio-dia"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "a mediodía",
+        "ja": "正午に"
+      },
+      {
+        "es": "antes del mediodía",
+        "ja": "正午前に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Comemos a mediodía.",
+        "ja": "正午に昼食を取ります。"
+      },
+      {
+        "es": "Es mediodía y hace mucho sol.",
+        "ja": "正午で、日差しが強いです。"
+      }
+    ]
+  },
+  {
+    "id": "momento",
+    "sid": "2026-00360",
+    "word": "momento",
+    "ipa": "/moˈmento/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "momentos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "瞬間、ひととき"
+      ],
+      "es": [
+        "Tiempo muy corto."
+      ]
+    },
+    "nuance": {
+      "ja": "un momento＝ちょっと（待って）。en este momento＝今この瞬間。ahora mismo の言い換えにもなる。",
+      "es": "Un momento, por favor."
+    },
+    "etymology": {
+      "ja": "ラテン語 momentum から。イタリア語 momento と同語源で使い方もほぼ同じ。",
+      "es": "Tiempo muy corto."
+    },
+    "minimal": [
+      {
+        "word": "momento",
+        "ja": "瞬間",
+        "es": "瞬間"
+      },
+      {
+        "word": "rato",
+        "ja": "しばらくの間",
+        "es": "しばらくの間"
+      }
+    ],
+    "synonyms": [
+      "instante"
+    ],
+    "equivalents": {
+      "en": [
+        "moment"
+      ],
+      "de": [
+        "Moment"
+      ],
+      "fr": [
+        "moment"
+      ],
+      "it": [
+        "momento"
+      ],
+      "pt": [
+        "momento"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un momento",
+        "ja": "ちょっと"
+      },
+      {
+        "es": "en este momento",
+        "ja": "今この瞬間"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Un momento, por favor.",
+        "ja": "少々お待ちください。"
+      },
+      {
+        "es": "En este momento no puedo hablar.",
+        "ja": "今は話せません。"
+      }
+    ]
+  }
+]

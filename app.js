@@ -4,7 +4,7 @@ const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const POS_FILTERS = ["all", "verb", "noun", "adjective", "adverb", "other"];
 const GRADE_FILTERS = ["all", "unrated", "again", "hard", "good", "known"];
 const GRADE_ORDER = { again: 0, hard: 1, good: 2, known: 3 };
-const DATA_FILES = ["./data/words.json", "./data/words2.json", "./data/words3.json", "./data/words4.json", "./data/words5.json", "./data/words6.json", "./data/words7.json", "./data/words8.json"];
+const DATA_FILES = ["./data/words.json", "./data/words2.json", "./data/words3.json", "./data/words4.json", "./data/words5.json", "./data/words6.json", "./data/words7.json", "./data/words8.json", "./data/words9.json"];
 
 const I18N = {
   ja: {
