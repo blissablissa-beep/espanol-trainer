@@ -8,7 +8,8 @@ const ASSETS = [
   "./manifest.webmanifest",
   "./icon.svg",
   "./data/words.json?v=1",
-  "./data/words2.json?v=1"
+  "./data/words2.json?v=1",
+  "./data/words3.json?v=1"
 ];
 
 self.addEventListener("install", (event) => {
