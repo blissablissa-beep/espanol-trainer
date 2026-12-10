@@ -72,6 +72,9 @@
       "fr": [
         "être"
       ],
+      "it": [
+        "essere"
+      ],
       "pt": [
         "ser"
       ]
@@ -221,6 +224,9 @@
       "fr": [
         "être (état)"
       ],
+      "it": [
+        "stare"
+      ],
       "pt": [
         "estar"
       ]
@@ -336,7 +342,7 @@
       "es": "Además de posesión, expresa edad y sensaciones: tener hambre, frío, años."
     },
     "etymology": {
-      "ja": "ラテン語 tenere（つかむ、保つ）に由来する。",
+      "ja": "ラテン語 tenere（つかむ、保つ）に由来する。 イタリア語の相当語は avere で、こちらはラテン語 habere（持つ）由来。スペイン語 tener の語源 tenere（つかむ・保つ）とは別語根で、イタリア語 tenere は「保つ・持ち続ける」の意味に残る。つまり「持っている」は西 tener／伊 avere と、動詞が入れ替わったような対応になる。",
       "es": "Del latín tenere, «sostener, guardar»."
     },
     "minimal": [
@@ -369,6 +375,9 @@
       ],
       "fr": [
         "avoir"
+      ],
+      "it": [
+        "avere"
       ],
       "pt": [
         "ter"
@@ -521,6 +530,10 @@
         "avoir",
         "il y a"
       ],
+      "it": [
+        "avere",
+        "esserci"
+      ],
       "pt": [
         "haver"
       ]
@@ -636,7 +649,7 @@
       "es": "Su pretérito coincide con el de ser: fui, fue. Ir a + infinitivo es futuro próximo."
     },
     "etymology": {
-      "ja": "ラテン語 ire（行く）に由来し、活用は複数の語根の混交。",
+      "ja": "ラテン語 ire（行く）に由来し、活用は複数の語根の混交。 イタリア語の相当語は andare で、語源は俗ラテン語 *ambitare（歩き回る）など諸説あるが、ラテン語 ire とは別系統。スペイン語 ir の活用に残る voy・fui のような混交はイタリア語では vado・andai と別の形で現れる。「行く」は西 ir／伊 andare と丸ごと違う語で覚える。",
       "es": "Del latín ire, con formas de varias raíces."
     },
     "minimal": [
@@ -670,6 +683,9 @@
       ],
       "fr": [
         "aller"
+      ],
+      "it": [
+        "andare"
       ],
       "pt": [
         "ir"
@@ -821,6 +837,9 @@
       "fr": [
         "pouvoir"
       ],
+      "it": [
+        "potere"
+      ],
       "pt": [
         "poder"
       ]
@@ -932,7 +951,7 @@
       "es": "Querer a una persona es amarla; no quise significa que se negó."
     },
     "etymology": {
-      "ja": "ラテン語 quaerere（求める）に由来する。",
+      "ja": "ラテン語 quaerere（求める）に由来する。 イタリア語の相当語は volere で、ラテン語 velle（望む）由来。スペイン語 querer は quaerere（求める）から「求める→欲しい→愛する」と広がった語で、語根が異なる。「欲しい」は西 querer／伊 volere、「愛する」も西 querer／伊 amare と対応がずれる。",
       "es": "Del latín quaerere, «buscar, pedir»."
     },
     "minimal": [
@@ -968,6 +987,10 @@
       "fr": [
         "vouloir",
         "aimer"
+      ],
+      "it": [
+        "volere",
+        "amare"
       ],
       "pt": [
         "querer"
@@ -1116,6 +1139,9 @@
       "fr": [
         "savoir"
       ],
+      "it": [
+        "sapere"
+      ],
       "pt": [
         "saber"
       ]
@@ -1262,6 +1288,9 @@
       "fr": [
         "connaître"
       ],
+      "it": [
+        "conoscere"
+      ],
       "pt": [
         "conhecer"
       ]
@@ -1373,7 +1402,7 @@
       "es": "Salir bien o mal expresa el resultado; salir con, tener una relación."
     },
     "etymology": {
-      "ja": "ラテン語 salire（跳ぶ）に由来する。",
+      "ja": "ラテン語 salire（跳ぶ）に由来する。 イタリア語の相当語は uscire で、ラテン語 exire（外へ行く）由来。スペイン語 salir は salire（跳ぶ）から「跳び出る→出る」となった語で、語根が異なる。なおイタリア語 salire は今も「上がる・登る」の意味で残るので、形が似ていても意味が違う点に注意。",
       "es": "Del latín salire, «saltar»."
     },
     "minimal": [
@@ -1408,6 +1437,9 @@
       ],
       "fr": [
         "sortir"
+      ],
+      "it": [
+        "uscire"
       ],
       "pt": [
         "sair"
@@ -1520,7 +1552,7 @@
       "es": "Ponerse + adjetivo indica cambio de estado; el participio es puesto."
     },
     "etymology": {
-      "ja": "ラテン語 ponere（置く）に由来する。",
+      "ja": "ラテン語 ponere（置く）に由来する。 イタリア語の日常的な相当語は mettere で、ラテン語 mittere（送る・置く）由来。スペイン語 poner の語源 ponere のイタリア語形 porre も存在するが、文語的で日常では mettere が担う。「置く・身につける」は西 poner／伊 mettere と覚える。",
       "es": "Del latín ponere, «colocar»."
     },
     "minimal": [
@@ -1555,6 +1587,9 @@
       ],
       "fr": [
         "mettre"
+      ],
+      "it": [
+        "mettere"
       ],
       "pt": [
         "pôr"
@@ -1703,6 +1738,9 @@
       "fr": [
         "faire"
       ],
+      "it": [
+        "fare"
+      ],
       "pt": [
         "fazer"
       ]
@@ -1847,6 +1885,9 @@
         "sagen"
       ],
       "fr": [
+        "dire"
+      ],
+      "it": [
         "dire"
       ],
       "pt": [
@@ -1994,6 +2035,9 @@
       "fr": [
         "venir"
       ],
+      "it": [
+        "venire"
+      ],
       "pt": [
         "vir"
       ]
@@ -2138,6 +2182,9 @@
       ],
       "fr": [
         "donner"
+      ],
+      "it": [
+        "dare"
       ],
       "pt": [
         "dar"
@@ -2287,6 +2334,9 @@
         "suivre",
         "continuer"
       ],
+      "it": [
+        "seguire"
+      ],
       "pt": [
         "seguir"
       ]
@@ -2429,6 +2479,9 @@
         "pour",
         "par"
       ],
+      "it": [
+        "per"
+      ],
       "pt": [
         "por"
       ]
@@ -2503,7 +2556,7 @@
       "es": "Finalidad, destino y plazo; para mí introduce una opinión."
     },
     "etymology": {
-      "ja": "古スペイン語 pora（por+a）に由来する。",
+      "ja": "古スペイン語 pora（por+a）に由来する。 イタリア語では por に対応する per 一語が目的・用途も担い、para に当たる別語はない。para はスペイン語内部で por+a から生まれた新造語で、イタリア語 per（ラテン語 per 由来）とは形成が異なる。西 por／para の二分法はイタリア語にはない、と押さえると混同しにくい。",
       "es": "Del antiguo pora, de por + a."
     },
     "minimal": [
@@ -2533,6 +2586,9 @@
       ],
       "fr": [
         "pour"
+      ],
+      "it": [
+        "per"
       ],
       "pt": [
         "para"
@@ -2645,6 +2701,9 @@
       "fr": [
         "temps"
       ],
+      "it": [
+        "tempo"
+      ],
       "pt": [
         "tempo"
       ]
@@ -2720,7 +2779,7 @@
       "es": "Muy frecuente en una vez, otra vez, a veces, en vez de."
     },
     "etymology": {
-      "ja": "ラテン語 vicis（交替、順番）に由来する。",
+      "ja": "ラテン語 vicis（交替、順番）に由来する。 イタリア語の相当語は volta で、ラテン語 volvere（回す・転じる）から「一巡り→回数」となった語。スペイン語 vez は vicis（交替・順番）由来で語根が異なる。「一度」は西 una vez／伊 una volta と、丸ごと違う言い方になる。",
       "es": "Del latín vicis, «turno, vez»."
     },
     "minimal": [
@@ -2753,6 +2812,9 @@
       ],
       "fr": [
         "fois"
+      ],
+      "it": [
+        "volta"
       ],
       "pt": [
         "vez"
@@ -2863,6 +2925,9 @@
       "fr": [
         "examen"
       ],
+      "it": [
+        "esame"
+      ],
       "pt": [
         "exame"
       ]
@@ -2934,7 +2999,7 @@
       "es": "Hacer una pregunta; el verbo es preguntar."
     },
     "etymology": {
-      "ja": "ラテン語 percontari（尋ねる）に由来する preguntar から。",
+      "ja": "ラテン語 percontari（尋ねる）に由来する preguntar から。 イタリア語の相当語は domanda で、ラテン語 demandare（委ねる→尋ねる）由来。スペイン語 pregunta は percontari（問い詰める）系の preguntar からで、語根が異なる。動詞も西 preguntar／伊 domandare（chiedere）と対応がずれる。",
       "es": "De preguntar, del latín percontari."
     },
     "minimal": [
@@ -2967,6 +3032,9 @@
       ],
       "fr": [
         "question"
+      ],
+      "it": [
+        "domanda"
       ],
       "pt": [
         "pergunta"
@@ -3073,6 +3141,9 @@
       "fr": [
         "réponse"
       ],
+      "it": [
+        "risposta"
+      ],
       "pt": [
         "resposta"
       ]
@@ -3144,7 +3215,7 @@
       "es": "El empleo y también el esfuerzo: costar trabajo."
     },
     "etymology": {
-      "ja": "俗ラテン語 tripalium（拷問具）に由来する trabajar から。",
+      "ja": "俗ラテン語 tripalium（拷問具）に由来する trabajar から。 イタリア語の相当語は lavoro で、ラテン語 labor（労苦・労働）由来。スペイン語 trabajo は拷問具 tripalium から「苦役→仕事」となった語で、語根がまったく異なる。西 trabajo／伊 lavoro は、どちらも「苦しみ」から仕事を名づけた点だけが共通する。",
       "es": "De trabajar, del latín vulgar tripalium."
     },
     "minimal": [
@@ -3178,6 +3249,9 @@
       ],
       "fr": [
         "travail"
+      ],
+      "it": [
+        "lavoro"
       ],
       "pt": [
         "trabalho"
@@ -3285,6 +3359,9 @@
       "fr": [
         "voyage"
       ],
+      "it": [
+        "viaggio"
+      ],
       "pt": [
         "viagem"
       ]
@@ -3391,6 +3468,9 @@
       "fr": [
         "santé"
       ],
+      "it": [
+        "salute"
+      ],
       "pt": [
         "saúde"
       ]
@@ -3462,7 +3542,7 @@
       "es": "Tener en cuenta y darse cuenta son expresiones esenciales."
     },
     "etymology": {
-      "ja": "ラテン語 computare（数える）に由来する contar から。",
+      "ja": "ラテン語 computare（数える）に由来する contar から。 イタリア語 conto もラテン語 computus（計算）由来で、cuenta と同語源。「勘定・口座」の意味の広がりも両言語でよく似ている。",
       "es": "De contar, del latín computare."
     },
     "minimal": [
@@ -3498,6 +3578,9 @@
       "fr": [
         "compte",
         "addition"
+      ],
+      "it": [
+        "conto"
       ],
       "pt": [
         "conta"
@@ -3570,7 +3653,7 @@
       "es": "Casi siempre en plural: tener ganas de + infinitivo."
     },
     "etymology": {
-      "ja": "ゲルマン語系の語に由来するとされる。",
+      "ja": "ゲルマン語系の語に由来するとされる。 イタリア語の相当語は voglia で、volere（望む）系の俗ラテン語 *volea 由来。スペイン語 ganas はゲルマン語系とされ、語根が異なる。「〜したい」は西 tener ganas de／伊 avere voglia di と、tener／avere の対応ごとセットで覚えるとよい。",
       "es": "De origen germánico."
     },
     "minimal": [
@@ -3604,6 +3687,9 @@
       ],
       "fr": [
         "envie"
+      ],
+      "it": [
+        "voglia"
       ],
       "pt": [
         "vontade"
@@ -3708,6 +3794,9 @@
       "fr": [
         "capable"
       ],
+      "it": [
+        "capace"
+      ],
       "pt": [
         "capaz"
       ]
@@ -3773,7 +3862,7 @@
       "es": "Estar listo es estar preparado; ser listo, ser inteligente."
     },
     "etymology": {
-      "ja": "ゲルマン語系 list（機敏な）に由来するとされる。",
+      "ja": "ゲルマン語系 list（機敏な）に由来するとされる。 イタリア語の相当語は「準備できた」が pronto（ラテン語 promptus＝手元にある）、「頭が切れる」が sveglio（目覚めている）で、どちらもゲルマン語系とされる listo とは別語根。estar listo／ser listo の意味の切り替えはイタリア語では語そのものが替わる。",
       "es": "Probablemente de origen germánico."
     },
     "minimal": [
@@ -3809,6 +3898,10 @@
       "fr": [
         "prêt",
         "malin"
+      ],
+      "it": [
+        "pronto",
+        "sveglio"
       ],
       "pt": [
         "pronto",
@@ -3910,6 +4003,9 @@
       ],
       "fr": [
         "sûr"
+      ],
+      "it": [
+        "sicuro"
       ],
       "pt": [
         "seguro"
@@ -4016,6 +4112,9 @@
       "fr": [
         "certain"
       ],
+      "it": [
+        "certo"
+      ],
       "pt": [
         "certo"
       ]
@@ -4120,6 +4219,9 @@
       "fr": [
         "propre"
       ],
+      "it": [
+        "proprio"
+      ],
       "pt": [
         "próprio"
       ]
@@ -4189,7 +4291,7 @@
       "es": "El mismo día, yo mismo, ahora mismo son usos frecuentes."
     },
     "etymology": {
-      "ja": "ラテン語 metipsimus（まさにそのもの）に由来する。",
+      "ja": "ラテン語 metipsimus（まさにそのもの）に由来する。 イタリア語の相当語は stesso で、ラテン語 istum ipsum（まさにそれ自体）の圧縮形由来。スペイン語 mismo は metipsimus（まさにそのもの）由来で、どちらも ipsum を含む複合語だが形成が異なる。形が似ていないので、西 mismo／伊 stesso は対で覚える。",
       "es": "Del latín metipsimus."
     },
     "minimal": [
@@ -4224,6 +4326,9 @@
       ],
       "fr": [
         "même"
+      ],
+      "it": [
+        "stesso"
       ],
       "pt": [
         "mesmo"
@@ -4330,6 +4435,9 @@
         "libre",
         "gratuit"
       ],
+      "it": [
+        "libero"
+      ],
       "pt": [
         "livre"
       ]
@@ -4432,6 +4540,9 @@
       ],
       "fr": [
         "plein"
+      ],
+      "it": [
+        "pieno"
       ],
       "pt": [
         "cheio"
@@ -4538,6 +4649,9 @@
       "fr": [
         "déjà"
       ],
+      "it": [
+        "già"
+      ],
       "pt": [
         "já"
       ]
@@ -4607,7 +4721,7 @@
       "es": "Todavía no es «aún no»; es más coloquial que aún."
     },
     "etymology": {
-      "ja": "toda vía（全ての道）に由来する。",
+      "ja": "toda vía（全ての道）に由来する。 イタリア語の相当語は ancora で、ラテン語 hanc horam（この時刻まで）の圧縮形由来。スペイン語 todavía は toda vía（全ての道）から「ずっと→まだ」となった語で、語根も発想も異なる。「まだ」は西 todavía／伊 ancora と丸ごと違う語になる。",
       "es": "De toda vía, «todo el camino»."
     },
     "minimal": [
@@ -4641,6 +4755,9 @@
       ],
       "fr": [
         "encore"
+      ],
+      "it": [
+        "ancora"
       ],
       "pt": [
         "ainda"
@@ -4711,7 +4828,7 @@
       "es": "Apenas puedo es «casi no puedo»; apenas llegué, «en cuanto llegué»."
     },
     "etymology": {
-      "ja": "a penas（苦労して）に由来する。",
+      "ja": "a penas（苦労して）に由来する。 イタリア語 appena も a pena（苦労して）の複合で、apenas と同語源。形も意味もほぼ重なるので、そのまま対応づけて覚えられる。",
       "es": "De a penas, «con dificultad»."
     },
     "minimal": [
@@ -4746,6 +4863,9 @@
       ],
       "fr": [
         "à peine"
+      ],
+      "it": [
+        "appena"
       ],
       "pt": [
         "apenas"
@@ -4813,7 +4933,7 @@
       "es": "Con indicativo para hechos conocidos; con subjuntivo, hipótesis."
     },
     "etymology": {
-      "ja": "aun（なお）+ que に由来する。",
+      "ja": "aun（なお）+ que に由来する。 イタリア語の相当語は sebbene で、se（もし）+bene（よく）の複合語。スペイン語 aunque は aun（なお・さらに）+que の複合で、作りが異なる。どちらも「たとえ〜でも」と譲歩を表すが、部品が違うので対で覚える。",
       "es": "De aun + que."
     },
     "minimal": [
@@ -4848,6 +4968,10 @@
       ],
       "fr": [
         "bien que"
+      ],
+      "it": [
+        "sebbene",
+        "anche se"
       ],
       "pt": [
         "embora"
