@@ -1,0 +1,3913 @@
+[
+  {
+    "id": "medico",
+    "sid": "2026-00281",
+    "word": "médico",
+    "ipa": "/ˈmeðiko/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "médicos",
+      "pattern": "f. médica"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "医者、医師"
+      ],
+      "es": [
+        "Persona que cura a los enfermos."
+      ]
+    },
+    "nuance": {
+      "ja": "職業は ser＋無冠詞：Soy médico. 女性形は médica。",
+      "es": "Mi hermana es médica."
+    },
+    "etymology": {
+      "ja": "ラテン語 medicus から。イタリア語 medico と同語源でほぼ同形、アクセント位置だけ注意（西 MÉ-di-co／伊 ME-di-co と同じ前寄り）。",
+      "es": "Persona que cura a los enfermos."
+    },
+    "minimal": [
+      {
+        "word": "médico",
+        "ja": "医者",
+        "es": "医者"
+      },
+      {
+        "word": "enfermero",
+        "ja": "看護師",
+        "es": "看護師"
+      }
+    ],
+    "synonyms": [
+      "doctor"
+    ],
+    "equivalents": {
+      "en": [
+        "doctor"
+      ],
+      "de": [
+        "Arzt"
+      ],
+      "fr": [
+        "médecin"
+      ],
+      "it": [
+        "medico"
+      ],
+      "pt": [
+        "médico"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ir al médico",
+        "ja": "医者に行く"
+      },
+      {
+        "es": "médico de familia",
+        "ja": "かかりつけ医"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi hermana es médica.",
+        "ja": "姉は医者です。"
+      },
+      {
+        "es": "Tengo que ir al médico mañana.",
+        "ja": "明日医者に行かなければなりません。"
+      }
+    ]
+  },
+  {
+    "id": "enfermero",
+    "sid": "2026-00282",
+    "word": "enfermero",
+    "ipa": "/enfeɾˈmeɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "enfermeros",
+      "pattern": "f. enfermera"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "看護師"
+      ],
+      "es": [
+        "Persona que cuida a los enfermos en un hospital."
+      ]
+    },
+    "nuance": {
+      "ja": "女性形 enfermera の方が耳にする機会が多い。ser＋職業で無冠詞。",
+      "es": "Ella es enfermera en un hospital grande."
+    },
+    "etymology": {
+      "ja": "enfermo（病気の）＋-ero。イタリア語 infermiere も infirmus（弱い）系で同語源だが語形はかなり離れている。",
+      "es": "Persona que cuida a los enfermos en un hospital."
+    },
+    "minimal": [
+      {
+        "word": "enfermero",
+        "ja": "看護師",
+        "es": "看護師"
+      },
+      {
+        "word": "médico",
+        "ja": "医者",
+        "es": "医者"
+      }
+    ],
+    "synonyms": [
+      "enfermera"
+    ],
+    "equivalents": {
+      "en": [
+        "nurse"
+      ],
+      "de": [
+        "Krankenpfleger"
+      ],
+      "fr": [
+        "infirmier"
+      ],
+      "it": [
+        "infermiere"
+      ],
+      "pt": [
+        "enfermeiro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "enfermera del hospital",
+        "ja": "病院の看護師"
+      },
+      {
+        "es": "trabajar de enfermero",
+        "ja": "看護師として働く"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella es enfermera en un hospital grande.",
+        "ja": "彼女は大きな病院の看護師です。"
+      },
+      {
+        "es": "El enfermero es muy amable.",
+        "ja": "その看護師はとても親切です。"
+      }
+    ]
+  },
+  {
+    "id": "profesor",
+    "sid": "2026-00283",
+    "word": "profesor",
+    "ipa": "/pɾofeˈsoɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "profesores",
+      "pattern": "f. profesora"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "教師、教授"
+      ],
+      "es": [
+        "Persona que enseña en una escuela o universidad."
+      ]
+    },
+    "nuance": {
+      "ja": "学校の先生全般に使う。maestro は小学校教員や師匠。",
+      "es": "Soy profesor de español."
+    },
+    "etymology": {
+      "ja": "ラテン語 professor から。イタリア語 professore と同語源。西は語尾 -or、伊は -ore と対応する典型例。",
+      "es": "Persona que enseña en una escuela o universidad."
+    },
+    "minimal": [
+      {
+        "word": "profesor",
+        "ja": "教師",
+        "es": "教師"
+      },
+      {
+        "word": "estudiante",
+        "ja": "学生",
+        "es": "学生"
+      }
+    ],
+    "synonyms": [
+      "maestro",
+      "docente"
+    ],
+    "equivalents": {
+      "en": [
+        "teacher"
+      ],
+      "de": [
+        "Lehrer"
+      ],
+      "fr": [
+        "professeur"
+      ],
+      "it": [
+        "professore"
+      ],
+      "pt": [
+        "professor"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "profesor de español",
+        "ja": "スペイン語の先生"
+      },
+      {
+        "es": "profesora de historia",
+        "ja": "歴史の先生"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Soy profesor de español.",
+        "ja": "私はスペイン語の教師です。"
+      },
+      {
+        "es": "La profesora es de México.",
+        "ja": "その先生はメキシコ出身です。"
+      }
+    ]
+  },
+  {
+    "id": "estudiante",
+    "sid": "2026-00284",
+    "word": "estudiante",
+    "ipa": "/estuˈðjante/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "estudiantes",
+      "pattern": "男女同形 la estudiante"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "学生"
+      ],
+      "es": [
+        "Persona que estudia en una escuela o universidad."
+      ]
+    },
+    "nuance": {
+      "ja": "男女同形で冠詞で区別：el/la estudiante。ser estudiante は無冠詞。",
+      "es": "Soy estudiante de medicina."
+    },
+    "etymology": {
+      "ja": "estudiar の現在分詞形から。イタリア語 studente と同語源（studere）。西は語頭に e- が付く（escuela/stación と同じ e- 挿入）。",
+      "es": "Persona que estudia en una escuela o universidad."
+    },
+    "minimal": [
+      {
+        "word": "estudiante",
+        "ja": "学生",
+        "es": "学生"
+      },
+      {
+        "word": "profesor",
+        "ja": "教師",
+        "es": "教師"
+      }
+    ],
+    "synonyms": [
+      "alumno"
+    ],
+    "equivalents": {
+      "en": [
+        "student"
+      ],
+      "de": [
+        "Student"
+      ],
+      "fr": [
+        "étudiant"
+      ],
+      "it": [
+        "studente"
+      ],
+      "pt": [
+        "estudante"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estudiante universitario",
+        "ja": "大学生"
+      },
+      {
+        "es": "carnet de estudiante",
+        "ja": "学生証"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Soy estudiante de medicina.",
+        "ja": "私は医学部の学生です。"
+      },
+      {
+        "es": "Los estudiantes están en la biblioteca.",
+        "ja": "学生たちは図書館にいます。"
+      }
+    ]
+  },
+  {
+    "id": "abogado",
+    "sid": "2026-00285",
+    "word": "abogado",
+    "ipa": "/aβoˈɣaðo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "abogados",
+      "pattern": "f. abogada"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "弁護士"
+      ],
+      "es": [
+        "Persona que defiende a otros en juicios."
+      ]
+    },
+    "nuance": {
+      "ja": "職業は ser＋無冠詞。法律事務所は despacho de abogados。",
+      "es": "Mi padre es abogado."
+    },
+    "etymology": {
+      "ja": "ラテン語 advocatus（呼び寄せられた者）から。イタリア語 avvocato と同語源で、-d-／-t- の対応がスペイン語らしい有声化。",
+      "es": "Persona que defiende a otros en juicios."
+    },
+    "minimal": [
+      {
+        "word": "abogado",
+        "ja": "弁護士",
+        "es": "弁護士"
+      },
+      {
+        "word": "juez",
+        "ja": "裁判官",
+        "es": "裁判官"
+      }
+    ],
+    "synonyms": [
+      "letrado"
+    ],
+    "equivalents": {
+      "en": [
+        "lawyer"
+      ],
+      "de": [
+        "Anwalt"
+      ],
+      "fr": [
+        "avocat"
+      ],
+      "it": [
+        "avvocato"
+      ],
+      "pt": [
+        "advogado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "despacho de abogados",
+        "ja": "法律事務所"
+      },
+      {
+        "es": "consultar a un abogado",
+        "ja": "弁護士に相談する"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi padre es abogado.",
+        "ja": "父は弁護士です。"
+      },
+      {
+        "es": "Necesito un abogado.",
+        "ja": "弁護士が必要です。"
+      }
+    ]
+  },
+  {
+    "id": "ingeniero",
+    "sid": "2026-00286",
+    "word": "ingeniero",
+    "ipa": "/inxeˈnjeɾo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "ingenieros",
+      "pattern": "f. ingeniera"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "エンジニア、技師"
+      ],
+      "es": [
+        "Persona que diseña máquinas, puentes o sistemas."
+      ]
+    },
+    "nuance": {
+      "ja": "女性形 ingeniera。ingeniero informático はITエンジニア。",
+      "es": "Ella es ingeniera."
+    },
+    "etymology": {
+      "ja": "ingenio（才能・機械）から。イタリア語 ingegnere と同語源。西 -iero／伊 -iere の対応。",
+      "es": "Persona que diseña máquinas, puentes o sistemas."
+    },
+    "minimal": [
+      {
+        "word": "ingeniero",
+        "ja": "エンジニア",
+        "es": "エンジニア"
+      },
+      {
+        "word": "arquitecto",
+        "ja": "建築家",
+        "es": "建築家"
+      }
+    ],
+    "synonyms": [
+      "técnico"
+    ],
+    "equivalents": {
+      "en": [
+        "engineer"
+      ],
+      "de": [
+        "Ingenieur"
+      ],
+      "fr": [
+        "ingénieur"
+      ],
+      "it": [
+        "ingegnere"
+      ],
+      "pt": [
+        "engenheiro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ingeniero informático",
+        "ja": "ITエンジニア"
+      },
+      {
+        "es": "ingeniera civil",
+        "ja": "土木技師"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella es ingeniera.",
+        "ja": "彼女はエンジニアです。"
+      },
+      {
+        "es": "Los ingenieros construyen un puente.",
+        "ja": "技師たちが橋を建設しています。"
+      }
+    ]
+  },
+  {
+    "id": "policia",
+    "sid": "2026-00287",
+    "word": "policía",
+    "ipa": "/poliˈθia/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "policías",
+      "pattern": "警官は el/la policía"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "警察、警官"
+      ],
+      "es": [
+        "Cuerpo que mantiene el orden; también cada agente."
+      ]
+    },
+    "nuance": {
+      "ja": "la policía＝警察組織、el policía＝男性警官、la policía＝女性警官。文脈で判断。",
+      "es": "La policía está en la esquina."
+    },
+    "etymology": {
+      "ja": "ギリシャ語 politeía（市民の営み）から。イタリア語 polizia と同語源。西 -cía／伊 -zia の対応。",
+      "es": "Cuerpo que mantiene el orden; también cada agente."
+    },
+    "minimal": [
+      {
+        "word": "policía",
+        "ja": "警察",
+        "es": "警察"
+      },
+      {
+        "word": "bombero",
+        "ja": "消防士",
+        "es": "消防士"
+      }
+    ],
+    "synonyms": [
+      "agente"
+    ],
+    "equivalents": {
+      "en": [
+        "police"
+      ],
+      "de": [
+        "Polizei"
+      ],
+      "fr": [
+        "police"
+      ],
+      "it": [
+        "polizia"
+      ],
+      "pt": [
+        "polícia"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "llamar a la policía",
+        "ja": "警察を呼ぶ"
+      },
+      {
+        "es": "comisaría de policía",
+        "ja": "警察署"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La policía está en la esquina.",
+        "ja": "警察官が角にいます。"
+      },
+      {
+        "es": "Llama a la policía, por favor.",
+        "ja": "警察を呼んでください。"
+      }
+    ]
+  },
+  {
+    "id": "bombero",
+    "sid": "2026-00288",
+    "word": "bombero",
+    "ipa": "/bomˈbeɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "bomberos",
+      "pattern": "f. bombera"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "消防士"
+      ],
+      "es": [
+        "Persona que apaga incendios."
+      ]
+    },
+    "nuance": {
+      "ja": "bomba（ポンプ）＋-ero が原義。消防署は parque de bomberos。",
+      "es": "Mi hermano es bombero."
+    },
+    "etymology": {
+      "ja": "bomba（ポンプ）由来。イタリア語は pompiere（pompa＝ポンプ）で、発想は同じ「ポンプの人」だが語形は別。仏 pompier と伊が同系。",
+      "es": "Persona que apaga incendios."
+    },
+    "minimal": [
+      {
+        "word": "bombero",
+        "ja": "消防士",
+        "es": "消防士"
+      },
+      {
+        "word": "policía",
+        "ja": "警官",
+        "es": "警官"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "firefighter"
+      ],
+      "de": [
+        "Feuerwehrmann"
+      ],
+      "fr": [
+        "pompier"
+      ],
+      "it": [
+        "pompiere"
+      ],
+      "pt": [
+        "bombeiro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "parque de bomberos",
+        "ja": "消防署"
+      },
+      {
+        "es": "llamar a los bomberos",
+        "ja": "消防を呼ぶ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi hermano es bombero.",
+        "ja": "兄は消防士です。"
+      },
+      {
+        "es": "Los bomberos llegan rápido.",
+        "ja": "消防士たちがすぐに到着します。"
+      }
+    ]
+  },
+  {
+    "id": "cocinero",
+    "sid": "2026-00289",
+    "word": "cocinero",
+    "ipa": "/koθiˈneɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "cocineros",
+      "pattern": "f. cocinera"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "料理人、コック"
+      ],
+      "es": [
+        "Persona que cocina en un restaurante."
+      ]
+    },
+    "nuance": {
+      "ja": "cocina（台所・料理）＋-ero。家庭で料理する人は cocinero とは限らない。",
+      "es": "El cocinero es italiano."
+    },
+    "etymology": {
+      "ja": "cocina から派生。イタリア語は cuoco（ラテン語 coquus）で全く別の語。西 cocina／伊 cucina は同語源なのに「料理人」はずれる好例。",
+      "es": "Persona que cocina en un restaurante."
+    },
+    "minimal": [
+      {
+        "word": "cocinero",
+        "ja": "料理人",
+        "es": "料理人"
+      },
+      {
+        "word": "camarero",
+        "ja": "ウェイター",
+        "es": "ウェイター"
+      }
+    ],
+    "synonyms": [
+      "chef"
+    ],
+    "equivalents": {
+      "en": [
+        "cook"
+      ],
+      "de": [
+        "Koch"
+      ],
+      "fr": [
+        "cuisinier"
+      ],
+      "it": [
+        "cuoco"
+      ],
+      "pt": [
+        "cozinheiro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "cocinero del restaurante",
+        "ja": "レストランの料理人"
+      },
+      {
+        "es": "buen cocinero",
+        "ja": "料理上手"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El cocinero es italiano.",
+        "ja": "その料理人はイタリア人です。"
+      },
+      {
+        "es": "Mi madre es muy buena cocinera.",
+        "ja": "母はとても料理上手です。"
+      }
+    ]
+  },
+  {
+    "id": "conductor",
+    "sid": "2026-00290",
+    "word": "conductor",
+    "ipa": "/kondukˈtoɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "conductores",
+      "pattern": "f. conductora"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "運転手、ドライバー"
+      ],
+      "es": [
+        "Persona que conduce un coche, autobús o tren."
+      ]
+    },
+    "nuance": {
+      "ja": "conducir（運転する）から。タクシー運転手は taxista。",
+      "es": "El conductor del autobús es amable."
+    },
+    "etymology": {
+      "ja": "ラテン語 conductor（導く者）から。イタリア語 conduttore は「車掌・司会者」寄りで、運転手は autista。西 conductor／伊 autista と覚える。",
+      "es": "Persona que conduce un coche, autobús o tren."
+    },
+    "minimal": [
+      {
+        "word": "conductor",
+        "ja": "運転手",
+        "es": "運転手"
+      },
+      {
+        "word": "taxista",
+        "ja": "タクシー運転手",
+        "es": "タクシー運転手"
+      }
+    ],
+    "synonyms": [
+      "chofer"
+    ],
+    "equivalents": {
+      "en": [
+        "driver"
+      ],
+      "de": [
+        "Fahrer"
+      ],
+      "fr": [
+        "conducteur"
+      ],
+      "it": [
+        "autista"
+      ],
+      "pt": [
+        "motorista"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "conductor de autobús",
+        "ja": "バスの運転手"
+      },
+      {
+        "es": "carnet de conducir",
+        "ja": "運転免許証"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El conductor del autobús es amable.",
+        "ja": "バスの運転手は親切です。"
+      },
+      {
+        "es": "Soy conductor de tren.",
+        "ja": "私は電車の運転士です。"
+      }
+    ]
+  },
+  {
+    "id": "periodista",
+    "sid": "2026-00291",
+    "word": "periodista",
+    "ipa": "/peɾjoˈðista/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "periodistas",
+      "pattern": "男女同形 la periodista"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ジャーナリスト、記者"
+      ],
+      "es": [
+        "Persona que escribe o presenta noticias."
+      ]
+    },
+    "nuance": {
+      "ja": "男女同形。periódico＝新聞。",
+      "es": "Ella es periodista."
+    },
+    "etymology": {
+      "ja": "periódico＋-ista。イタリア語は giornalista（giornale＝新聞）で、語根が違う。「新聞」の語自体が西 periódico／伊 giornale とずれる。",
+      "es": "Persona que escribe o presenta noticias."
+    },
+    "minimal": [
+      {
+        "word": "periodista",
+        "ja": "ジャーナリスト",
+        "es": "ジャーナリスト"
+      },
+      {
+        "word": "escritor",
+        "ja": "作家",
+        "es": "作家"
+      }
+    ],
+    "synonyms": [
+      "reportero"
+    ],
+    "equivalents": {
+      "en": [
+        "journalist"
+      ],
+      "de": [
+        "Journalist"
+      ],
+      "fr": [
+        "journaliste"
+      ],
+      "it": [
+        "giornalista"
+      ],
+      "pt": [
+        "jornalista"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "periodista deportivo",
+        "ja": "スポーツ記者"
+      },
+      {
+        "es": "trabajar de periodista",
+        "ja": "記者として働く"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella es periodista.",
+        "ja": "彼女はジャーナリストです。"
+      },
+      {
+        "es": "El periodista escribe para un periódico.",
+        "ja": "その記者は新聞に書いています。"
+      }
+    ]
+  },
+  {
+    "id": "artista",
+    "sid": "2026-00292",
+    "word": "artista",
+    "ipa": "/aɾˈtista/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "artistas",
+      "pattern": "男女同形 la artista"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "芸術家、アーティスト"
+      ],
+      "es": [
+        "Persona que crea obras de arte."
+      ]
+    },
+    "nuance": {
+      "ja": "男女同形。ser artista は無冠詞。",
+      "es": "Picasso es un artista español."
+    },
+    "etymology": {
+      "ja": "arte＋-ista。イタリア語 artista と同語源・同形。",
+      "es": "Persona que crea obras de arte."
+    },
+    "minimal": [
+      {
+        "word": "artista",
+        "ja": "芸術家",
+        "es": "芸術家"
+      },
+      {
+        "word": "músico",
+        "ja": "音楽家",
+        "es": "音楽家"
+      }
+    ],
+    "synonyms": [
+      "pintor"
+    ],
+    "equivalents": {
+      "en": [
+        "artist"
+      ],
+      "de": [
+        "Künstler"
+      ],
+      "fr": [
+        "artiste"
+      ],
+      "it": [
+        "artista"
+      ],
+      "pt": [
+        "artista"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "artista famoso",
+        "ja": "有名な芸術家"
+      },
+      {
+        "es": "ser artista",
+        "ja": "芸術家である"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Picasso es un artista español.",
+        "ja": "ピカソはスペインの芸術家です。"
+      },
+      {
+        "es": "Ella quiere ser artista.",
+        "ja": "彼女は芸術家になりたいです。"
+      }
+    ]
+  },
+  {
+    "id": "musico",
+    "sid": "2026-00293",
+    "word": "músico",
+    "ipa": "/ˈmusiko/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "músicos",
+      "pattern": "f. música（音楽と同形）"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "音楽家、ミュージシャン"
+      ],
+      "es": [
+        "Persona que toca un instrumento o compone música."
+      ]
+    },
+    "nuance": {
+      "ja": "女性形 música は「音楽」と同形なので文脈で区別。tocar el piano（ピアノを弾く）。",
+      "es": "Mi hijo es músico."
+    },
+    "etymology": {
+      "ja": "ギリシャ語 mousikós から。イタリア語 musicista／musico と同語源。西は形容詞形がそのまま名詞化。",
+      "es": "Persona que toca un instrumento o compone música."
+    },
+    "minimal": [
+      {
+        "word": "músico",
+        "ja": "音楽家",
+        "es": "音楽家"
+      },
+      {
+        "word": "cantante",
+        "ja": "歌手",
+        "es": "歌手"
+      }
+    ],
+    "synonyms": [
+      "compositor"
+    ],
+    "equivalents": {
+      "en": [
+        "musician"
+      ],
+      "de": [
+        "Musiker"
+      ],
+      "fr": [
+        "musicien"
+      ],
+      "it": [
+        "musicista"
+      ],
+      "pt": [
+        "músico"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "músico de jazz",
+        "ja": "ジャズミュージシャン"
+      },
+      {
+        "es": "tocar un instrumento",
+        "ja": "楽器を演奏する"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi hijo es músico.",
+        "ja": "息子は音楽家です。"
+      },
+      {
+        "es": "Los músicos tocan en la plaza.",
+        "ja": "音楽家たちが広場で演奏しています。"
+      }
+    ]
+  },
+  {
+    "id": "escritor",
+    "sid": "2026-00294",
+    "word": "escritor",
+    "ipa": "/eskɾiˈtoɾ/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "escritores",
+      "pattern": "f. escritora"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "作家"
+      ],
+      "es": [
+        "Persona que escribe libros."
+      ]
+    },
+    "nuance": {
+      "ja": "escribir から。女性形 escritora。",
+      "es": "Cervantes es un escritor español."
+    },
+    "etymology": {
+      "ja": "ラテン語 scriptor から。イタリア語 scrittore と同語源。西 es-／伊 s- の語頭対応（estudiante/studente と同じ）。",
+      "es": "Persona que escribe libros."
+    },
+    "minimal": [
+      {
+        "word": "escritor",
+        "ja": "作家",
+        "es": "作家"
+      },
+      {
+        "word": "periodista",
+        "ja": "記者",
+        "es": "記者"
+      }
+    ],
+    "synonyms": [
+      "autor",
+      "novelista"
+    ],
+    "equivalents": {
+      "en": [
+        "writer"
+      ],
+      "de": [
+        "Schriftsteller"
+      ],
+      "fr": [
+        "écrivain"
+      ],
+      "it": [
+        "scrittore"
+      ],
+      "pt": [
+        "escritor"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "escritora famosa",
+        "ja": "有名な女性作家"
+      },
+      {
+        "es": "escritor de novelas",
+        "ja": "小説家"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Cervantes es un escritor español.",
+        "ja": "セルバンテスはスペインの作家です。"
+      },
+      {
+        "es": "Ella es escritora.",
+        "ja": "彼女は作家です。"
+      }
+    ]
+  },
+  {
+    "id": "feliz",
+    "sid": "2026-00295",
+    "word": "feliz",
+    "ipa": "/feˈliθ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "男女同形 pl. felices"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "幸せな、うれしい"
+      ],
+      "es": [
+        "Que siente alegría y satisfacción."
+      ]
+    },
+    "nuance": {
+      "ja": "estar feliz（一時的な喜び）と ser feliz（人生が幸せ）の両方。¡Feliz cumpleaños!（誕生日おめでとう）。",
+      "es": "Estoy muy feliz hoy."
+    },
+    "etymology": {
+      "ja": "ラテン語 felix から。イタリア語 felice と同語源。西 -iz／伊 -ice の対応。",
+      "es": "Que siente alegría y satisfacción."
+    },
+    "minimal": [
+      {
+        "word": "feliz",
+        "ja": "幸せな",
+        "es": "幸せな"
+      },
+      {
+        "word": "triste",
+        "ja": "悲しい",
+        "es": "悲しい"
+      }
+    ],
+    "synonyms": [
+      "alegre",
+      "contento"
+    ],
+    "equivalents": {
+      "en": [
+        "happy"
+      ],
+      "de": [
+        "glücklich"
+      ],
+      "fr": [
+        "heureux"
+      ],
+      "it": [
+        "felice"
+      ],
+      "pt": [
+        "feliz"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar feliz",
+        "ja": "うれしい"
+      },
+      {
+        "es": "feliz cumpleaños",
+        "ja": "誕生日おめでとう"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estoy muy feliz hoy.",
+        "ja": "今日はとてもうれしいです。"
+      },
+      {
+        "es": "¡Feliz cumpleaños!",
+        "ja": "誕生日おめでとう！"
+      }
+    ]
+  },
+  {
+    "id": "triste",
+    "sid": "2026-00296",
+    "word": "triste",
+    "ipa": "/ˈtɾiste/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "男女同形 pl. tristes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "悲しい"
+      ],
+      "es": [
+        "Que siente pena o tristeza."
+      ]
+    },
+    "nuance": {
+      "ja": "estar triste が基本。película triste＝悲しい映画。",
+      "es": "Ella está triste hoy."
+    },
+    "etymology": {
+      "ja": "ラテン語 tristis から。イタリア語 triste と同語源・同形。",
+      "es": "Que siente pena o tristeza."
+    },
+    "minimal": [
+      {
+        "word": "triste",
+        "ja": "悲しい",
+        "es": "悲しい"
+      },
+      {
+        "word": "feliz",
+        "ja": "幸せな",
+        "es": "幸せな"
+      }
+    ],
+    "synonyms": [
+      "apenado"
+    ],
+    "equivalents": {
+      "en": [
+        "sad"
+      ],
+      "de": [
+        "traurig"
+      ],
+      "fr": [
+        "triste"
+      ],
+      "it": [
+        "triste"
+      ],
+      "pt": [
+        "triste"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar triste",
+        "ja": "悲しい"
+      },
+      {
+        "es": "una historia triste",
+        "ja": "悲しい話"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella está triste hoy.",
+        "ja": "彼女は今日悲しそうです。"
+      },
+      {
+        "es": "Es una película muy triste.",
+        "ja": "とても悲しい映画です。"
+      }
+    ]
+  },
+  {
+    "id": "contento",
+    "sid": "2026-00297",
+    "word": "contento",
+    "ipa": "/konˈtento/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. contenta pl. contentos, contentas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "満足して、うれしい"
+      ],
+      "es": [
+        "Satisfecho y alegre por algo."
+      ]
+    },
+    "nuance": {
+      "ja": "estar contento con〜（〜に満足）。feliz より日常的で軽い喜び。",
+      "es": "Estoy contento con mi trabajo."
+    },
+    "etymology": {
+      "ja": "ラテン語 contentus（満たされた）から。イタリア語 contento と同語源・同形。",
+      "es": "Satisfecho y alegre por algo."
+    },
+    "minimal": [
+      {
+        "word": "contento",
+        "ja": "満足して",
+        "es": "満足して"
+      },
+      {
+        "word": "enfadado",
+        "ja": "怒った",
+        "es": "怒った"
+      }
+    ],
+    "synonyms": [
+      "satisfecho",
+      "alegre"
+    ],
+    "equivalents": {
+      "en": [
+        "glad"
+      ],
+      "de": [
+        "zufrieden"
+      ],
+      "fr": [
+        "content"
+      ],
+      "it": [
+        "contento"
+      ],
+      "pt": [
+        "contente"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar contento",
+        "ja": "うれしい・満足だ"
+      },
+      {
+        "es": "contento con el trabajo",
+        "ja": "仕事に満足して"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estoy contento con mi trabajo.",
+        "ja": "仕事に満足しています。"
+      },
+      {
+        "es": "Los niños están contentos.",
+        "ja": "子どもたちはうれしそうです。"
+      }
+    ]
+  },
+  {
+    "id": "enfadado",
+    "sid": "2026-00298",
+    "word": "enfadado",
+    "ipa": "/enfaˈðaðo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. enfadada pl. enfadados, enfadadas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "怒った、腹を立てた"
+      ],
+      "es": [
+        "Que siente enfado."
+      ]
+    },
+    "nuance": {
+      "ja": "estar enfadado con〜（〜に怒っている）。enfadarse＝怒る。",
+      "es": "El profesor está enfadado."
+    },
+    "etymology": {
+      "ja": "enfado（怒り）から。イタリア語は arrabbiato（rabbia＝怒り）で全く別の語。西 enfadarse／伊 arrabbiarsi と対で覚える。",
+      "es": "Que siente enfado."
+    },
+    "minimal": [
+      {
+        "word": "enfadado",
+        "ja": "怒った",
+        "es": "怒った"
+      },
+      {
+        "word": "contento",
+        "ja": "満足した",
+        "es": "満足した"
+      }
+    ],
+    "synonyms": [
+      "molesto",
+      "furioso"
+    ],
+    "equivalents": {
+      "en": [
+        "angry"
+      ],
+      "de": [
+        "wütend"
+      ],
+      "fr": [
+        "fâché"
+      ],
+      "it": [
+        "arrabbiato"
+      ],
+      "pt": [
+        "zangado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar enfadado",
+        "ja": "怒っている"
+      },
+      {
+        "es": "enfadado conmigo",
+        "ja": "私に怒って"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El profesor está enfadado.",
+        "ja": "先生は怒っています。"
+      },
+      {
+        "es": "No estoy enfadada contigo.",
+        "ja": "あなたに怒っていません。"
+      }
+    ]
+  },
+  {
+    "id": "cansado",
+    "sid": "2026-00299",
+    "word": "cansado",
+    "ipa": "/kanˈsaðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. cansada pl. cansados, cansadas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "疲れた"
+      ],
+      "es": [
+        "Que necesita descansar."
+      ]
+    },
+    "nuance": {
+      "ja": "estar cansado＝疲れている。ser cansado は「疲れさせる（人・物）」になるので注意。",
+      "es": "Estoy cansado hoy."
+    },
+    "etymology": {
+      "ja": "cansar（疲れさせる）から。イタリア語は stanco で全く別の語。西 cansado／伊 stanco は基本語の置き換わり典型例。",
+      "es": "Que necesita descansar."
+    },
+    "minimal": [
+      {
+        "word": "cansado",
+        "ja": "疲れた",
+        "es": "疲れた"
+      },
+      {
+        "word": "descansado",
+        "ja": "休んだ",
+        "es": "休んだ"
+      }
+    ],
+    "synonyms": [
+      "agotado"
+    ],
+    "equivalents": {
+      "en": [
+        "tired"
+      ],
+      "de": [
+        "müde"
+      ],
+      "fr": [
+        "fatigué"
+      ],
+      "it": [
+        "stanco"
+      ],
+      "pt": [
+        "cansado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar cansado",
+        "ja": "疲れている"
+      },
+      {
+        "es": "muy cansado",
+        "ja": "とても疲れた"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estoy cansado hoy.",
+        "ja": "今日は疲れています。"
+      },
+      {
+        "es": "Ella está cansada después del trabajo.",
+        "ja": "彼女は仕事の後で疲れています。"
+      }
+    ]
+  },
+  {
+    "id": "enfermo",
+    "sid": "2026-00300",
+    "word": "enfermo",
+    "ipa": "/enˈfeɾmo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. enferma pl. enfermos, enfermas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "病気の、具合が悪い"
+      ],
+      "es": [
+        "Que no tiene buena salud."
+      ]
+    },
+    "nuance": {
+      "ja": "estar enfermo が基本。名詞化して「病人」にもなる。enfermero（看護師）と同根。",
+      "es": "Hoy estoy enfermo."
+    },
+    "etymology": {
+      "ja": "ラテン語 infirmus（弱い）から。イタリア語は malato（male＝悪く）で日常語は別。伊 infermo は文語的。",
+      "es": "Que no tiene buena salud."
+    },
+    "minimal": [
+      {
+        "word": "enfermo",
+        "ja": "病気の",
+        "es": "病気の"
+      },
+      {
+        "word": "sano",
+        "ja": "健康な",
+        "es": "健康な"
+      }
+    ],
+    "synonyms": [
+      "malo (estar malo)"
+    ],
+    "equivalents": {
+      "en": [
+        "sick"
+      ],
+      "de": [
+        "krank"
+      ],
+      "fr": [
+        "malade"
+      ],
+      "it": [
+        "malato"
+      ],
+      "pt": [
+        "doente"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar enfermo",
+        "ja": "病気だ"
+      },
+      {
+        "es": "ponerse enfermo",
+        "ja": "病気になる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hoy estoy enfermo.",
+        "ja": "今日は具合が悪いです。"
+      },
+      {
+        "es": "Mi hija está enferma.",
+        "ja": "娘は病気です。"
+      }
+    ]
+  },
+  {
+    "id": "preocupado",
+    "sid": "2026-00301",
+    "word": "preocupado",
+    "ipa": "/pɾeokuˈpaðo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. preocupada pl. preocupados, preocupadas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "心配した、不安な"
+      ],
+      "es": [
+        "Que tiene una preocupación."
+      ]
+    },
+    "nuance": {
+      "ja": "estar preocupado por〜（〜を心配して）。preocuparse＝心配する。",
+      "es": "Estoy preocupado por el examen."
+    },
+    "etymology": {
+      "ja": "preocupar から。イタリア語 preoccupato と同語源・ほぼ同形。",
+      "es": "Que tiene una preocupación."
+    },
+    "minimal": [
+      {
+        "word": "preocupado",
+        "ja": "心配した",
+        "es": "心配した"
+      },
+      {
+        "word": "tranquilo",
+        "ja": "落ち着いた",
+        "es": "落ち着いた"
+      }
+    ],
+    "synonyms": [
+      "inquieto"
+    ],
+    "equivalents": {
+      "en": [
+        "worried"
+      ],
+      "de": [
+        "besorgt"
+      ],
+      "fr": [
+        "inquiet"
+      ],
+      "it": [
+        "preoccupato"
+      ],
+      "pt": [
+        "preocupado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar preocupado",
+        "ja": "心配している"
+      },
+      {
+        "es": "preocupado por el examen",
+        "ja": "試験を心配して"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estoy preocupado por el examen.",
+        "ja": "試験のことが心配です。"
+      },
+      {
+        "es": "Ella está preocupada por su hijo.",
+        "ja": "彼女は息子のことを心配しています。"
+      }
+    ]
+  },
+  {
+    "id": "nervioso",
+    "sid": "2026-00302",
+    "word": "nervioso",
+    "ipa": "/neɾˈβjoso/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. nerviosa pl. nerviosos, nerviosas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "緊張した、神経質な"
+      ],
+      "es": [
+        "Que siente nervios o tensión."
+      ]
+    },
+    "nuance": {
+      "ja": "estar nervioso＝緊張している。ponerse nervioso＝緊張してくる。",
+      "es": "Estoy nervioso por el examen."
+    },
+    "etymology": {
+      "ja": "nervio（神経）から。イタリア語 nervoso と同語源。",
+      "es": "Que siente nervios o tensión."
+    },
+    "minimal": [
+      {
+        "word": "nervioso",
+        "ja": "緊張した",
+        "es": "緊張した"
+      },
+      {
+        "word": "tranquilo",
+        "ja": "落ち着いた",
+        "es": "落ち着いた"
+      }
+    ],
+    "synonyms": [
+      "tenso"
+    ],
+    "equivalents": {
+      "en": [
+        "nervous"
+      ],
+      "de": [
+        "nervös"
+      ],
+      "fr": [
+        "nerveux"
+      ],
+      "it": [
+        "nervoso"
+      ],
+      "pt": [
+        "nervoso"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar nervioso",
+        "ja": "緊張している"
+      },
+      {
+        "es": "ponerse nervioso",
+        "ja": "緊張してくる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estoy nervioso por el examen.",
+        "ja": "試験で緊張しています。"
+      },
+      {
+        "es": "No te pongas nervioso.",
+        "ja": "緊張しないで。"
+      }
+    ]
+  },
+  {
+    "id": "tranquilo",
+    "sid": "2026-00303",
+    "word": "tranquilo",
+    "ipa": "/tɾaŋˈkilo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. tranquila pl. tranquilos, tranquilas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "落ち着いた、静かな"
+      ],
+      "es": [
+        "Sin nervios; en calma."
+      ]
+    },
+    "nuance": {
+      "ja": "estar tranquilo（気持ちが落ち着く）と barrio tranquilo（静かな地区）の両方。",
+      "es": "Estoy tranquilo."
+    },
+    "etymology": {
+      "ja": "ラテン語 tranquillus から。イタリア語 tranquillo と同語源。西 -quilo／伊 -quillo。",
+      "es": "Sin nervios; en calma."
+    },
+    "minimal": [
+      {
+        "word": "tranquilo",
+        "ja": "落ち着いた",
+        "es": "落ち着いた"
+      },
+      {
+        "word": "nervioso",
+        "ja": "緊張した",
+        "es": "緊張した"
+      }
+    ],
+    "synonyms": [
+      "calmado"
+    ],
+    "equivalents": {
+      "en": [
+        "calm"
+      ],
+      "de": [
+        "ruhig"
+      ],
+      "fr": [
+        "tranquille"
+      ],
+      "it": [
+        "tranquillo"
+      ],
+      "pt": [
+        "tranquilo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar tranquilo",
+        "ja": "落ち着いている"
+      },
+      {
+        "es": "un barrio tranquilo",
+        "ja": "静かな地区"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estoy tranquilo.",
+        "ja": "落ち着いています。"
+      },
+      {
+        "es": "Es un pueblo muy tranquilo.",
+        "ja": "とても静かな村です。"
+      }
+    ]
+  },
+  {
+    "id": "miedo",
+    "sid": "2026-00304",
+    "word": "miedo",
+    "ipa": "/ˈmjeðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "miedos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "恐怖、怖さ"
+      ],
+      "es": [
+        "Sentimiento ante un peligro."
+      ]
+    },
+    "nuance": {
+      "ja": "tener miedo＝怖い。tener miedo de/a〜。形容詞でなく tener＋名詞で表すのが要点。",
+      "es": "Tengo miedo."
+    },
+    "etymology": {
+      "ja": "ラテン語 metus から。イタリア語は paura（pavor 系）で全く別の語。西 tener miedo／伊 avere paura と構文ごと対で覚える。",
+      "es": "Sentimiento ante un peligro."
+    },
+    "minimal": [
+      {
+        "word": "miedo",
+        "ja": "恐怖",
+        "es": "恐怖"
+      },
+      {
+        "word": "alegría",
+        "ja": "喜び",
+        "es": "喜び"
+      }
+    ],
+    "synonyms": [
+      "temor"
+    ],
+    "equivalents": {
+      "en": [
+        "fear"
+      ],
+      "de": [
+        "Angst"
+      ],
+      "fr": [
+        "peur"
+      ],
+      "it": [
+        "paura"
+      ],
+      "pt": [
+        "medo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tener miedo",
+        "ja": "怖い"
+      },
+      {
+        "es": "miedo a la oscuridad",
+        "ja": "暗闇への恐怖"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo miedo.",
+        "ja": "怖いです。"
+      },
+      {
+        "es": "El niño tiene miedo del perro.",
+        "ja": "その子は犬を怖がっています。"
+      }
+    ]
+  },
+  {
+    "id": "hambre",
+    "sid": "2026-00305",
+    "word": "hambre",
+    "ipa": "/ˈambɾe/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "—",
+      "pattern": "f. だが el hambre"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "空腹、お腹がすいた状態"
+      ],
+      "es": [
+        "Necesidad de comer."
+      ]
+    },
+    "nuance": {
+      "ja": "tener hambre＝お腹がすいた。女性名詞だが強勢 a- のため el hambre になる（agua と同じ）。",
+      "es": "Tengo hambre."
+    },
+    "etymology": {
+      "ja": "ラテン語 fames から。イタリア語 fame と同語源で、西は語頭 f-→h-（無音）＋-mb- 挿入。horno/forno と同じ f/h 対応。",
+      "es": "Necesidad de comer."
+    },
+    "minimal": [
+      {
+        "word": "hambre",
+        "ja": "空腹",
+        "es": "空腹"
+      },
+      {
+        "word": "sed",
+        "ja": "のどの渇き",
+        "es": "のどの渇き"
+      }
+    ],
+    "synonyms": [
+      "apetito"
+    ],
+    "equivalents": {
+      "en": [
+        "hunger"
+      ],
+      "de": [
+        "Hunger"
+      ],
+      "fr": [
+        "faim"
+      ],
+      "it": [
+        "fame"
+      ],
+      "pt": [
+        "fome"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tener hambre",
+        "ja": "お腹がすいた"
+      },
+      {
+        "es": "mucha hambre",
+        "ja": "とても空腹"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo hambre.",
+        "ja": "お腹がすきました。"
+      },
+      {
+        "es": "¿Tienes hambre?",
+        "ja": "お腹すいてる？"
+      }
+    ]
+  },
+  {
+    "id": "sed",
+    "sid": "2026-00306",
+    "word": "sed",
+    "ipa": "/seð/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "—"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "のどの渇き"
+      ],
+      "es": [
+        "Necesidad de beber."
+      ]
+    },
+    "nuance": {
+      "ja": "tener sed＝のどが渇いた。hambre と対で覚える。",
+      "es": "Tengo sed."
+    },
+    "etymology": {
+      "ja": "ラテン語 sitis から。イタリア語 sete と同語源。西は語末母音が落ちて sed。",
+      "es": "Necesidad de beber."
+    },
+    "minimal": [
+      {
+        "word": "sed",
+        "ja": "のどの渇き",
+        "es": "のどの渇き"
+      },
+      {
+        "word": "hambre",
+        "ja": "空腹",
+        "es": "空腹"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "thirst"
+      ],
+      "de": [
+        "Durst"
+      ],
+      "fr": [
+        "soif"
+      ],
+      "it": [
+        "sete"
+      ],
+      "pt": [
+        "sede"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tener sed",
+        "ja": "のどが渇いた"
+      },
+      {
+        "es": "mucha sed",
+        "ja": "とても喉が渇いた"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo sed.",
+        "ja": "のどが渇きました。"
+      },
+      {
+        "es": "¿Quieres agua? Tienes sed, ¿no?",
+        "ja": "水いる？のど渇いてるでしょ。"
+      }
+    ]
+  },
+  {
+    "id": "sueno",
+    "sid": "2026-00307",
+    "word": "sueño",
+    "ipa": "/ˈsweɲo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "sueños"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "眠気、夢"
+      ],
+      "es": [
+        "Necesidad de dormir; también lo que se sueña."
+      ]
+    },
+    "nuance": {
+      "ja": "tener sueño＝眠い。夢の意味もある：un sueño bonito。dormir（眠る）と区別。",
+      "es": "Tengo sueño."
+    },
+    "etymology": {
+      "ja": "ラテン語 somnium／somnus から。イタリア語 sonno（眠気・睡眠）と同語源。西 ue／伊 o の母音対応（puerta/porta と同じ）。",
+      "es": "Necesidad de dormir; también lo que se sueña."
+    },
+    "minimal": [
+      {
+        "word": "sueño",
+        "ja": "眠気",
+        "es": "眠気"
+      },
+      {
+        "word": "descanso",
+        "ja": "休息",
+        "es": "休息"
+      }
+    ],
+    "synonyms": [
+      "cansancio"
+    ],
+    "equivalents": {
+      "en": [
+        "sleepiness"
+      ],
+      "de": [
+        "Schläfrigkeit"
+      ],
+      "fr": [
+        "sommeil"
+      ],
+      "it": [
+        "sonno"
+      ],
+      "pt": [
+        "sono"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tener sueño",
+        "ja": "眠い"
+      },
+      {
+        "es": "un sueño bonito",
+        "ja": "素敵な夢"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo sueño.",
+        "ja": "眠いです。"
+      },
+      {
+        "es": "Anoche tuve un sueño raro.",
+        "ja": "昨夜変な夢を見ました。"
+      }
+    ]
+  },
+  {
+    "id": "prisa",
+    "sid": "2026-00308",
+    "word": "prisa",
+    "ipa": "/ˈpɾisa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "prisas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "急ぎ、慌ただしさ"
+      ],
+      "es": [
+        "Necesidad de hacer algo rápido."
+      ]
+    },
+    "nuance": {
+      "ja": "tener prisa＝急いでいる。¡Date prisa!（急いで）。deprisa＝急いで。",
+      "es": "Tengo prisa."
+    },
+    "etymology": {
+      "ja": "「押す」系の語根から。イタリア語は fretta で全く別の語。西 tener prisa／伊 avere fretta と構文ごと対で覚える。",
+      "es": "Necesidad de hacer algo rápido."
+    },
+    "minimal": [
+      {
+        "word": "prisa",
+        "ja": "急ぎ",
+        "es": "急ぎ"
+      },
+      {
+        "word": "calma",
+        "ja": "落ち着き",
+        "es": "落ち着き"
+      }
+    ],
+    "synonyms": [
+      "urgencia"
+    ],
+    "equivalents": {
+      "en": [
+        "hurry"
+      ],
+      "de": [
+        "Eile"
+      ],
+      "fr": [
+        "hâte"
+      ],
+      "it": [
+        "fretta"
+      ],
+      "pt": [
+        "pressa"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tener prisa",
+        "ja": "急いでいる"
+      },
+      {
+        "es": "date prisa",
+        "ja": "急いで"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo prisa.",
+        "ja": "急いでいます。"
+      },
+      {
+        "es": "¡Date prisa, por favor!",
+        "ja": "急いでください！"
+      }
+    ]
+  },
+  {
+    "id": "nieve",
+    "sid": "2026-00309",
+    "word": "nieve",
+    "ipa": "/ˈnjeβe/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "nieves"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "雪"
+      ],
+      "es": [
+        "Agua helada que cae en invierno."
+      ]
+    },
+    "nuance": {
+      "ja": "nevar＝雪が降る（nieva）。hace frío と組み合わせる。",
+      "es": "En invierno hay nieve en las montañas."
+    },
+    "etymology": {
+      "ja": "ラテン語 nix, nivis から。イタリア語 neve と同語源。西 ie／伊 e の母音対応。nevera（冷蔵庫）も同根。",
+      "es": "Agua helada que cae en invierno."
+    },
+    "minimal": [
+      {
+        "word": "nieve",
+        "ja": "雪",
+        "es": "雪"
+      },
+      {
+        "word": "lluvia",
+        "ja": "雨",
+        "es": "雨"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "snow"
+      ],
+      "de": [
+        "Schnee"
+      ],
+      "fr": [
+        "neige"
+      ],
+      "it": [
+        "neve"
+      ],
+      "pt": [
+        "neve"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "caer nieve",
+        "ja": "雪が降る"
+      },
+      {
+        "es": "muñeco de nieve",
+        "ja": "雪だるま"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En invierno hay nieve en las montañas.",
+        "ja": "冬は山に雪があります。"
+      },
+      {
+        "es": "Hoy nieva.",
+        "ja": "今日は雪が降っています。"
+      }
+    ]
+  },
+  {
+    "id": "viento",
+    "sid": "2026-00310",
+    "word": "viento",
+    "ipa": "/ˈbjento/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "vientos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "風"
+      ],
+      "es": [
+        "Aire en movimiento."
+      ]
+    },
+    "nuance": {
+      "ja": "hace viento＝風が吹いている。tiempo（天気）・sol・lluvia と天気表現の核。",
+      "es": "Hoy hace mucho viento."
+    },
+    "etymology": {
+      "ja": "ラテン語 ventus から。イタリア語 vento と同語源。西 ie／伊 e の対応（nieve/neve と同じ）。",
+      "es": "Aire en movimiento."
+    },
+    "minimal": [
+      {
+        "word": "viento",
+        "ja": "風",
+        "es": "風"
+      },
+      {
+        "word": "lluvia",
+        "ja": "雨",
+        "es": "雨"
+      }
+    ],
+    "synonyms": [
+      "aire"
+    ],
+    "equivalents": {
+      "en": [
+        "wind"
+      ],
+      "de": [
+        "Wind"
+      ],
+      "fr": [
+        "vent"
+      ],
+      "it": [
+        "vento"
+      ],
+      "pt": [
+        "vento"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hace viento",
+        "ja": "風が吹いている"
+      },
+      {
+        "es": "viento fuerte",
+        "ja": "強い風"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hoy hace mucho viento.",
+        "ja": "今日は風が強いです。"
+      },
+      {
+        "es": "El viento es frío.",
+        "ja": "風が冷たいです。"
+      }
+    ]
+  },
+  {
+    "id": "nube",
+    "sid": "2026-00311",
+    "word": "nube",
+    "ipa": "/ˈnuβe/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "nubes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "雲"
+      ],
+      "es": [
+        "Masa blanca en el cielo."
+      ]
+    },
+    "nuance": {
+      "ja": "nublado＝曇った。estar nublado／hay nubes。",
+      "es": "Hoy hay muchas nubes."
+    },
+    "etymology": {
+      "ja": "ラテン語 nubes から。イタリア語は nuvola（nubila 系）で同根だが語形が違う。西 nube／伊 nuvola。",
+      "es": "Masa blanca en el cielo."
+    },
+    "minimal": [
+      {
+        "word": "nube",
+        "ja": "雲",
+        "es": "雲"
+      },
+      {
+        "word": "cielo",
+        "ja": "空",
+        "es": "空"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "cloud"
+      ],
+      "de": [
+        "Wolke"
+      ],
+      "fr": [
+        "nuage"
+      ],
+      "it": [
+        "nuvola"
+      ],
+      "pt": [
+        "nuvem"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hay nubes",
+        "ja": "雲がある"
+      },
+      {
+        "es": "una nube blanca",
+        "ja": "白い雲"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hoy hay muchas nubes.",
+        "ja": "今日は雲が多いです。"
+      },
+      {
+        "es": "Las nubes son grises.",
+        "ja": "雲は灰色です。"
+      }
+    ]
+  },
+  {
+    "id": "nublado",
+    "sid": "2026-00312",
+    "word": "nublado",
+    "ipa": "/nuˈβlaðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. nublada pl. nublados, nubladas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "曇った"
+      ],
+      "es": [
+        "Con muchas nubes."
+      ]
+    },
+    "nuance": {
+      "ja": "Está nublado.（曇っている）。天気は estar／hacer で表す。soleado と対。",
+      "es": "Hoy está nublado."
+    },
+    "etymology": {
+      "ja": "nube から派生。イタリア語は nuvoloso（nuvola から）で、発想は同じだが語形は別。",
+      "es": "Con muchas nubes."
+    },
+    "minimal": [
+      {
+        "word": "nublado",
+        "ja": "曇った",
+        "es": "曇った"
+      },
+      {
+        "word": "soleado",
+        "ja": "晴れた",
+        "es": "晴れた"
+      }
+    ],
+    "synonyms": [
+      "cubierto"
+    ],
+    "equivalents": {
+      "en": [
+        "cloudy"
+      ],
+      "de": [
+        "bewölkt"
+      ],
+      "fr": [
+        "nuageux"
+      ],
+      "it": [
+        "nuvoloso"
+      ],
+      "pt": [
+        "nublado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "está nublado",
+        "ja": "曇っている"
+      },
+      {
+        "es": "cielo nublado",
+        "ja": "曇り空"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hoy está nublado.",
+        "ja": "今日は曇っています。"
+      },
+      {
+        "es": "El cielo está nublado.",
+        "ja": "空は曇っています。"
+      }
+    ]
+  },
+  {
+    "id": "soleado",
+    "sid": "2026-00313",
+    "word": "soleado",
+    "ipa": "/soleˈaðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "f. soleada pl. soleados, soleadas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "晴れた、日差しのある"
+      ],
+      "es": [
+        "Con mucho sol."
+      ]
+    },
+    "nuance": {
+      "ja": "Está soleado／Hace sol。nublado と対で覚える。",
+      "es": "Hoy está soleado."
+    },
+    "etymology": {
+      "ja": "sol から派生。イタリア語は soleggiato／sereno で語形は別。西 soleado は sol＋-eado と分かりやすい造り。",
+      "es": "Con mucho sol."
+    },
+    "minimal": [
+      {
+        "word": "soleado",
+        "ja": "晴れた",
+        "es": "晴れた"
+      },
+      {
+        "word": "nublado",
+        "ja": "曇った",
+        "es": "曇った"
+      }
+    ],
+    "synonyms": [
+      "despejado"
+    ],
+    "equivalents": {
+      "en": [
+        "sunny"
+      ],
+      "de": [
+        "sonnig"
+      ],
+      "fr": [
+        "ensoleillé"
+      ],
+      "it": [
+        "soleggiato"
+      ],
+      "pt": [
+        "ensolarado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "está soleado",
+        "ja": "晴れている"
+      },
+      {
+        "es": "un día soleado",
+        "ja": "晴れた日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hoy está soleado.",
+        "ja": "今日は晴れています。"
+      },
+      {
+        "es": "Es un día soleado y tranquilo.",
+        "ja": "晴れて穏やかな日です。"
+      }
+    ]
+  },
+  {
+    "id": "tormenta",
+    "sid": "2026-00314",
+    "word": "tormenta",
+    "ipa": "/toɾˈmenta/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "tormentas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "嵐、雷雨"
+      ],
+      "es": [
+        "Lluvia fuerte con viento y truenos."
+      ]
+    },
+    "nuance": {
+      "ja": "hay tormenta＝嵐だ。trueno＝雷、relámpago＝稲妻。",
+      "es": "Esta noche hay tormenta."
+    },
+    "etymology": {
+      "ja": "ラテン語 tormentum から。イタリア語は tempesta（tempus 系）で別の語。西 tormenta／伊 tempesta。",
+      "es": "Lluvia fuerte con viento y truenos."
+    },
+    "minimal": [
+      {
+        "word": "tormenta",
+        "ja": "嵐",
+        "es": "嵐"
+      },
+      {
+        "word": "lluvia",
+        "ja": "雨",
+        "es": "雨"
+      }
+    ],
+    "synonyms": [
+      "temporal"
+    ],
+    "equivalents": {
+      "en": [
+        "storm"
+      ],
+      "de": [
+        "Sturm"
+      ],
+      "fr": [
+        "tempête"
+      ],
+      "it": [
+        "tempesta"
+      ],
+      "pt": [
+        "tempestade"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hay tormenta",
+        "ja": "嵐だ"
+      },
+      {
+        "es": "tormenta de verano",
+        "ja": "夏の雷雨"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Esta noche hay tormenta.",
+        "ja": "今夜は嵐です。"
+      },
+      {
+        "es": "La tormenta es fuerte.",
+        "ja": "嵐が強いです。"
+      }
+    ]
+  },
+  {
+    "id": "primavera",
+    "sid": "2026-00315",
+    "word": "primavera",
+    "ipa": "/pɾimaˈβeɾa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "primaveras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "春"
+      ],
+      "es": [
+        "Estación después del invierno."
+      ]
+    },
+    "nuance": {
+      "ja": "en primavera＝春に。四季は en＋季節。primero（最初の）と同根。",
+      "es": "En primavera hay muchas flores."
+    },
+    "etymology": {
+      "ja": "ラテン語 prima vera（最初の春）から。イタリア語 primavera と同語源・同形。",
+      "es": "Estación después del invierno."
+    },
+    "minimal": [
+      {
+        "word": "primavera",
+        "ja": "春",
+        "es": "春"
+      },
+      {
+        "word": "verano",
+        "ja": "夏",
+        "es": "夏"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "spring"
+      ],
+      "de": [
+        "Frühling"
+      ],
+      "fr": [
+        "printemps"
+      ],
+      "it": [
+        "primavera"
+      ],
+      "pt": [
+        "primavera"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en primavera",
+        "ja": "春に"
+      },
+      {
+        "es": "flores de primavera",
+        "ja": "春の花"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En primavera hay muchas flores.",
+        "ja": "春には花が多いです。"
+      },
+      {
+        "es": "La primavera es mi estación favorita.",
+        "ja": "春が一番好きな季節です。"
+      }
+    ]
+  },
+  {
+    "id": "verano",
+    "sid": "2026-00316",
+    "word": "verano",
+    "ipa": "/beˈɾano/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "veranos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "夏"
+      ],
+      "es": [
+        "Estación de calor, después de la primavera."
+      ]
+    },
+    "nuance": {
+      "ja": "en verano hace calor。vacaciones de verano＝夏休み。",
+      "es": "En verano hace calor."
+    },
+    "etymology": {
+      "ja": "ラテン語 veranum（春の、が転じて夏）から。イタリア語は estate（aestas）で全く別の語。四季で唯一大きくずれるのが夏。",
+      "es": "Estación de calor, después de la primavera."
+    },
+    "minimal": [
+      {
+        "word": "verano",
+        "ja": "夏",
+        "es": "夏"
+      },
+      {
+        "word": "invierno",
+        "ja": "冬",
+        "es": "冬"
+      }
+    ],
+    "synonyms": [
+      "estío"
+    ],
+    "equivalents": {
+      "en": [
+        "summer"
+      ],
+      "de": [
+        "Sommer"
+      ],
+      "fr": [
+        "été"
+      ],
+      "it": [
+        "estate"
+      ],
+      "pt": [
+        "verão"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en verano",
+        "ja": "夏に"
+      },
+      {
+        "es": "vacaciones de verano",
+        "ja": "夏休み"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En verano hace calor.",
+        "ja": "夏は暑いです。"
+      },
+      {
+        "es": "Vamos a la playa en verano.",
+        "ja": "夏に海へ行きます。"
+      }
+    ]
+  },
+  {
+    "id": "otono",
+    "sid": "2026-00317",
+    "word": "otoño",
+    "ipa": "/oˈtoɲo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "otoños"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "秋"
+      ],
+      "es": [
+        "Estación después del verano."
+      ]
+    },
+    "nuance": {
+      "ja": "en otoño＝秋に。hojas＝葉。",
+      "es": "En otoño las hojas son amarillas."
+    },
+    "etymology": {
+      "ja": "ラテン語 autumnus から。イタリア語 autunno と同語源。西 o-／伊 au- の対応。",
+      "es": "Estación después del verano."
+    },
+    "minimal": [
+      {
+        "word": "otoño",
+        "ja": "秋",
+        "es": "秋"
+      },
+      {
+        "word": "primavera",
+        "ja": "春",
+        "es": "春"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "autumn"
+      ],
+      "de": [
+        "Herbst"
+      ],
+      "fr": [
+        "automne"
+      ],
+      "it": [
+        "autunno"
+      ],
+      "pt": [
+        "outono"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en otoño",
+        "ja": "秋に"
+      },
+      {
+        "es": "hojas de otoño",
+        "ja": "秋の葉"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En otoño las hojas son amarillas.",
+        "ja": "秋は葉が黄色くなります。"
+      },
+      {
+        "es": "El otoño es tranquilo.",
+        "ja": "秋は穏やかです。"
+      }
+    ]
+  },
+  {
+    "id": "invierno",
+    "sid": "2026-00318",
+    "word": "invierno",
+    "ipa": "/imˈbjeɾno/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "inviernos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "冬"
+      ],
+      "es": [
+        "Estación de frío, después del otoño."
+      ]
+    },
+    "nuance": {
+      "ja": "en invierno hace frío。nieve と組み合わせる。",
+      "es": "En invierno hace frío."
+    },
+    "etymology": {
+      "ja": "ラテン語 hibernum から。イタリア語 inverno と同語源。西 ie／伊 e の対応。",
+      "es": "Estación de frío, después del otoño."
+    },
+    "minimal": [
+      {
+        "word": "invierno",
+        "ja": "冬",
+        "es": "冬"
+      },
+      {
+        "word": "verano",
+        "ja": "夏",
+        "es": "夏"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "winter"
+      ],
+      "de": [
+        "Winter"
+      ],
+      "fr": [
+        "hiver"
+      ],
+      "it": [
+        "inverno"
+      ],
+      "pt": [
+        "inverno"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en invierno",
+        "ja": "冬に"
+      },
+      {
+        "es": "ropa de invierno",
+        "ja": "冬服"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En invierno hace frío.",
+        "ja": "冬は寒いです。"
+      },
+      {
+        "es": "El invierno es largo aquí.",
+        "ja": "ここでは冬が長いです。"
+      }
+    ]
+  },
+  {
+    "id": "temperatura",
+    "sid": "2026-00319",
+    "word": "temperatura",
+    "ipa": "/tempeɾaˈtuɾa/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "temperaturas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "気温、温度"
+      ],
+      "es": [
+        "Grado de calor o frío."
+      ]
+    },
+    "nuance": {
+      "ja": "¿Qué temperatura hace?（気温は何度ですか）。grado と対。",
+      "es": "¿Qué temperatura hace hoy?"
+    },
+    "etymology": {
+      "ja": "ラテン語 temperatura から。イタリア語 temperatura と同語源・同形。",
+      "es": "Grado de calor o frío."
+    },
+    "minimal": [
+      {
+        "word": "temperatura",
+        "ja": "気温",
+        "es": "気温"
+      },
+      {
+        "word": "grado",
+        "ja": "度",
+        "es": "度"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "temperature"
+      ],
+      "de": [
+        "Temperatur"
+      ],
+      "fr": [
+        "température"
+      ],
+      "it": [
+        "temperatura"
+      ],
+      "pt": [
+        "temperatura"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "temperatura alta",
+        "ja": "高い気温"
+      },
+      {
+        "es": "bajar la temperatura",
+        "ja": "気温が下がる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Qué temperatura hace hoy?",
+        "ja": "今日の気温は何度ですか。"
+      },
+      {
+        "es": "La temperatura es de veinte grados.",
+        "ja": "気温は20度です。"
+      }
+    ]
+  },
+  {
+    "id": "grado",
+    "sid": "2026-00320",
+    "word": "grado",
+    "ipa": "/ˈɡɾaðo/",
+    "level": "A2",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "grados"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "度（温度・角度）"
+      ],
+      "es": [
+        "Unidad de temperatura o de ángulo."
+      ]
+    },
+    "nuance": {
+      "ja": "veinte grados＝20度。hace calor/frío と組み合わせる。",
+      "es": "Hoy hace treinta grados."
+    },
+    "etymology": {
+      "ja": "ラテン語 gradus（段・歩み）から。イタリア語 grado と同語源・同形。",
+      "es": "Unidad de temperatura o de ángulo."
+    },
+    "minimal": [
+      {
+        "word": "grado",
+        "ja": "度（温度・角度）",
+        "es": "度（温度・角度）"
+      },
+      {
+        "word": "temperatura",
+        "ja": "気温",
+        "es": "気温"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "degree"
+      ],
+      "de": [
+        "Grad"
+      ],
+      "fr": [
+        "degré"
+      ],
+      "it": [
+        "grado"
+      ],
+      "pt": [
+        "grau"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "veinte grados",
+        "ja": "20度"
+      },
+      {
+        "es": "grados bajo cero",
+        "ja": "氷点下"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hoy hace treinta grados.",
+        "ja": "今日は30度あります。"
+      },
+      {
+        "es": "En invierno hace cero grados.",
+        "ja": "冬は0度になります。"
+      }
+    ]
+  }
+]
