@@ -2,7 +2,7 @@
 const PEOPLE = ["yo", "tú", "él / ella / usted", "nosotros / nosotras", "vosotros / vosotras", "ellos / ellas / ustedes"];
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const POS_FILTERS = ["all", "verb", "noun", "adjective", "adverb", "other"];
-const DATA_FILES = ["./data/words.json"];
+const DATA_FILES = ["./data/words.json", "./data/words2.json"];
 
 const I18N = {
   ja: {
