@@ -4,7 +4,7 @@ const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const POS_FILTERS = ["all", "verb", "noun", "adjective", "adverb", "other"];
 const GRADE_FILTERS = ["all", "unrated", "again", "hard", "good", "known"];
 const GRADE_ORDER = { again: 0, hard: 1, good: 2, known: 3 };
-const DATA_FILES = ["./data/words.json", "./data/words2.json", "./data/words3.json", "./data/words4.json", "./data/words5.json", "./data/words6.json", "./data/words7.json", "./data/words8.json", "./data/words9.json"];
+const DATA_FILES = ["./data/words.json", "./data/words2.json", "./data/words3.json", "./data/words4.json", "./data/words5.json", "./data/words6.json", "./data/words7.json", "./data/words8.json", "./data/words9.json", "./data/words10.json"];
 
 const I18N = {
   ja: {
@@ -184,7 +184,7 @@ function cardHtml(w) {
       <div class="word-row"><h2 class="word">${esc(w.word)}</h2>
         <span class="word-audio"><button class="speak-button" data-speak="${esc(w.word)}" aria-label="${esc(label)}" title="${esc(label)}" type="button"><span aria-hidden="true">🔊</span></button><span class="speech-status" role="status" aria-live="polite"></span></span>
         <span class="ipa">${esc(w.ipa)}</span></div>
-      <div class="grammar">${esc(w.grammar.label[state.lang] || w.grammar.label.ja)}${w.grammar.gender ? ` · ${w.grammar.gender === "masculine" ? "m. (el)" : "f. (la)"}` : ""}${w.grammar.plural ? ` · pl. ${esc(w.grammar.plural)}` : ""}${w.grammar.pattern ? ` · ${esc(w.grammar.pattern)}` : ""}</div>
+      <div class="grammar">${esc(w.grammar.label[state.lang] || w.grammar.label.ja)}${w.grammar.gender ? ` · ${w.grammar.gender === "masculine" ? "m." : "f."} (${w.grammar.article || (w.grammar.gender === "masculine" ? "el" : "la")})` : ""}${w.grammar.plural ? ` · pl. ${esc(w.grammar.plural)}` : ""}${w.grammar.pattern ? ` · ${esc(w.grammar.pattern)}` : ""}</div>
       <div class="badges"><span class="badge level">${esc(w.level)}</span><span class="badge">${esc(String(w.frequency || "").replaceAll("_", " "))}</span>${usage.map((u) => `<span class="badge usage">${esc(u)}</span>`).join("")}</div>
     </div>
     <button class="bookmark ${state.bookmarks.has(w.id) ? "on" : ""}" data-bookmark="${esc(w.id)}" aria-label="ブックマーク" type="button">★</button></header>

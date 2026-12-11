@@ -1,0 +1,3926 @@
+[
+  {
+    "id": "yo",
+    "sid": "2026-00361",
+    "word": "yo",
+    "ipa": "/ʝo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "代名詞",
+        "es": "pronombre"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "私は、私が"
+      ],
+      "es": [
+        "Yo soy la persona que habla."
+      ]
+    },
+    "nuance": {
+      "ja": "主語代名詞は動詞活用で分かるため通常省略し、強調・対比のときだけ出す。Yo soy japonés.（私は日本人です）。前置詞の後は mí（para mí）になる点に注意。",
+      "es": "Yo soy la persona que habla."
+    },
+    "etymology": {
+      "ja": "ラテン語 ego から。イタリア語 io と同語源で、ego→io／yo と並べると対応が見える。発音はイベリア式で /ʝo/。",
+      "es": "Yo soy la persona que habla."
+    },
+    "minimal": [
+      {
+        "word": "yo",
+        "ja": "私は",
+        "es": "私は"
+      },
+      {
+        "word": "tú",
+        "ja": "君は",
+        "es": "君は"
+      }
+    ],
+    "synonyms": [
+      "uno mismo"
+    ],
+    "equivalents": {
+      "en": [
+        "I"
+      ],
+      "de": [
+        "ich"
+      ],
+      "fr": [
+        "je"
+      ],
+      "it": [
+        "io"
+      ],
+      "pt": [
+        "eu"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "yo también",
+        "ja": "私も"
+      },
+      {
+        "es": "yo mismo",
+        "ja": "私自身"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Yo soy de Japón.",
+        "ja": "私は日本出身です。"
+      },
+      {
+        "es": "Yo estudio español y ella estudia italiano.",
+        "ja": "私はスペイン語を、彼女はイタリア語を勉強します。"
+      }
+    ]
+  },
+  {
+    "id": "tú",
+    "sid": "2026-00362",
+    "word": "tú",
+    "ipa": "/tu/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "代名詞",
+        "es": "pronombre"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "君は、あなたは（親しい間柄）"
+      ],
+      "es": [
+        "Tú es la persona a la que hablo con confianza."
+      ]
+    },
+    "nuance": {
+      "ja": "親しい相手への二人称単数。目上・初対面では usted を使う。アクセントなし tu は所有詞「君の」なので書き分けが検定頻出。",
+      "es": "Tú es la persona a la que hablo con confianza."
+    },
+    "etymology": {
+      "ja": "ラテン語 tu から。イタリア語 tu と同語源・同形。ただし西は所有詞 tu と区別するためアクセント記号が付く。",
+      "es": "Tú es la persona a la que hablo con confianza."
+    },
+    "minimal": [
+      {
+        "word": "tú",
+        "ja": "君は",
+        "es": "君は"
+      },
+      {
+        "word": "tu",
+        "ja": "君の",
+        "es": "君の"
+      }
+    ],
+    "synonyms": [
+      "vos (一部の地域)"
+    ],
+    "equivalents": {
+      "en": [
+        "you (informal)"
+      ],
+      "de": [
+        "du"
+      ],
+      "fr": [
+        "tu"
+      ],
+      "it": [
+        "tu"
+      ],
+      "pt": [
+        "tu"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "¿y tú?",
+        "ja": "君は？"
+      },
+      {
+        "es": "tú también",
+        "ja": "君も"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Tú eres estudiante?",
+        "ja": "君は学生ですか。"
+      },
+      {
+        "es": "Tú hablas muy bien español.",
+        "ja": "君はスペイン語がとても上手だね。"
+      }
+    ]
+  },
+  {
+    "id": "el",
+    "sid": "2026-00363",
+    "word": "él",
+    "ipa": "/el/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "代名詞",
+        "es": "pronombre"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "彼は"
+      ],
+      "es": [
+        "Él es la persona de la que hablo."
+      ]
+    },
+    "nuance": {
+      "ja": "三人称男性単数。アクセントなし el は定冠詞「その」なので書き分け注意。女性は ella。",
+      "es": "Él es la persona de la que hablo."
+    },
+    "etymology": {
+      "ja": "ラテン語 ille（あの）から。イタリア語の主語は lui で、こちらはラテン語 illui（あの人に）由来の斜格形。西 él／伊 lui は形が全く違うので対で覚える。伊 egli は文語的。",
+      "es": "Él es la persona de la que hablo."
+    },
+    "minimal": [
+      {
+        "word": "él",
+        "ja": "彼は",
+        "es": "彼は"
+      },
+      {
+        "word": "el",
+        "ja": "その（定冠詞）",
+        "es": "その（定冠詞）"
+      },
+      {
+        "word": "ella",
+        "ja": "彼女は",
+        "es": "彼女は"
+      }
+    ],
+    "synonyms": [
+      "ese hombre"
+    ],
+    "equivalents": {
+      "en": [
+        "he"
+      ],
+      "de": [
+        "er"
+      ],
+      "fr": [
+        "il"
+      ],
+      "it": [
+        "lui"
+      ],
+      "pt": [
+        "ele"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "él también",
+        "ja": "彼も"
+      },
+      {
+        "es": "con él",
+        "ja": "彼と一緒に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Él trabaja en una oficina.",
+        "ja": "彼はオフィスで働いています。"
+      },
+      {
+        "es": "Él es mi amigo.",
+        "ja": "彼は私の友人です。"
+      }
+    ]
+  },
+  {
+    "id": "ella",
+    "sid": "2026-00364",
+    "word": "ella",
+    "ipa": "/ˈeʝa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "代名詞",
+        "es": "pronombre"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "彼女は"
+      ],
+      "es": [
+        "Ella es la persona de la que hablo."
+      ]
+    },
+    "nuance": {
+      "ja": "三人称女性単数。男性は él。ll はイベリア式で /ʝ/ と読む。",
+      "es": "Ella es la persona de la que hablo."
+    },
+    "etymology": {
+      "ja": "ラテン語 illa（あの女性）から。イタリア語 lei は illi／illae 由来の斜格形で、ella は文語的。西 ella／伊 lei と対で覚える。",
+      "es": "Ella es la persona de la que hablo."
+    },
+    "minimal": [
+      {
+        "word": "ella",
+        "ja": "彼女は",
+        "es": "彼女は"
+      },
+      {
+        "word": "él",
+        "ja": "彼は",
+        "es": "彼は"
+      }
+    ],
+    "synonyms": [
+      "esa mujer"
+    ],
+    "equivalents": {
+      "en": [
+        "she"
+      ],
+      "de": [
+        "sie"
+      ],
+      "fr": [
+        "elle"
+      ],
+      "it": [
+        "lei"
+      ],
+      "pt": [
+        "ela"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ella también",
+        "ja": "彼女も"
+      },
+      {
+        "es": "con ella",
+        "ja": "彼女と一緒に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella vive en Madrid.",
+        "ja": "彼女はマドリードに住んでいます。"
+      },
+      {
+        "es": "Ella es profesora.",
+        "ja": "彼女は先生です。"
+      }
+    ]
+  },
+  {
+    "id": "nosotros",
+    "sid": "2026-00365",
+    "word": "nosotros",
+    "ipa": "/noˈsotɾos/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "代名詞",
+        "es": "pronombre"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "私たちは（男性・男女混合）"
+      ],
+      "es": [
+        "Nosotros somos las personas que hablamos."
+      ]
+    },
+    "nuance": {
+      "ja": "女性だけの集団は nosotras。動詞は -mos 形（hablamos）と組む。",
+      "es": "Nosotros somos las personas que hablamos."
+    },
+    "etymology": {
+      "ja": "ラテン語 nos（私たち）＋otros（他の者たち）の複合。イタリア語 noi は nos の単独形由来で、otros を足すのは西・葡の特徴。西 nosotros／伊 noi と対で覚える。",
+      "es": "Nosotros somos las personas que hablamos."
+    },
+    "minimal": [
+      {
+        "word": "nosotros",
+        "ja": "私たちは",
+        "es": "私たちは"
+      },
+      {
+        "word": "vosotros",
+        "ja": "君たちは",
+        "es": "君たちは"
+      }
+    ],
+    "synonyms": [
+      "nosotras (女性のみ)"
+    ],
+    "equivalents": {
+      "en": [
+        "we"
+      ],
+      "de": [
+        "wir"
+      ],
+      "fr": [
+        "nous"
+      ],
+      "it": [
+        "noi"
+      ],
+      "pt": [
+        "nós"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "nosotros dos",
+        "ja": "私たち二人"
+      },
+      {
+        "es": "entre nosotros",
+        "ja": "私たちの間で"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Nosotros estudiamos español.",
+        "ja": "私たちはスペイン語を勉強します。"
+      },
+      {
+        "es": "Nosotros vivimos cerca de aquí.",
+        "ja": "私たちはこの近くに住んでいます。"
+      }
+    ]
+  },
+  {
+    "id": "vosotros",
+    "sid": "2026-00366",
+    "word": "vosotros",
+    "ipa": "/boˈsotɾos/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "代名詞",
+        "es": "pronombre"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "君たちは（スペインのみ）"
+      ],
+      "es": [
+        "Vosotros sois las personas a las que hablo con confianza."
+      ]
+    },
+    "nuance": {
+      "ja": "スペイン本土だけで使う二人称複数（親しい間柄）。中南米では ustedes で代用する。女性のみは vosotras。動詞は -áis/-éis/-ís 形（habláis）。",
+      "es": "Vosotros sois las personas a las que hablo con confianza."
+    },
+    "etymology": {
+      "ja": "ラテン語 vos（君たち）＋otros の複合で、nosotros と対の作り。イタリア語 voi は vos の単独形由来。西 vosotros／伊 voi と対で覚える。",
+      "es": "Vosotros sois las personas a las que hablo con confianza."
+    },
+    "minimal": [
+      {
+        "word": "vosotros",
+        "ja": "君たちは",
+        "es": "君たちは"
+      },
+      {
+        "word": "nosotros",
+        "ja": "私たちは",
+        "es": "私たちは"
+      },
+      {
+        "word": "ustedes",
+        "ja": "あなた方は（丁寧）",
+        "es": "あなた方は（丁寧）"
+      }
+    ],
+    "synonyms": [
+      "vosotras (女性のみ)"
+    ],
+    "equivalents": {
+      "en": [
+        "you (plural, informal, Spain)"
+      ],
+      "de": [
+        "ihr"
+      ],
+      "fr": [
+        "vous"
+      ],
+      "it": [
+        "voi"
+      ],
+      "pt": [
+        "vós"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "vosotros también",
+        "ja": "君たちも"
+      },
+      {
+        "es": "¿y vosotros?",
+        "ja": "君たちは？"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Vosotros sois de España?",
+        "ja": "君たちはスペイン出身ですか。"
+      },
+      {
+        "es": "Vosotros tenéis clase mañana.",
+        "ja": "君たちは明日授業があります。"
+      }
+    ]
+  },
+  {
+    "id": "ellos",
+    "sid": "2026-00367",
+    "word": "ellos",
+    "ipa": "/ˈeʝos/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "代名詞",
+        "es": "pronombre"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "彼らは（男性・男女混合）"
+      ],
+      "es": [
+        "Ellos son las personas de las que hablo."
+      ]
+    },
+    "nuance": {
+      "ja": "女性だけの集団は ellas。動詞は三人称複数形（hablan）と組む。",
+      "es": "Ellos son las personas de las que hablo."
+    },
+    "etymology": {
+      "ja": "ラテン語 illos（あの者たちを）から。イタリア語 loro は illorum（あの者たちの）由来の属格形で、形が全く違う。西 ellos／伊 loro と対で覚える。",
+      "es": "Ellos son las personas de las que hablo."
+    },
+    "minimal": [
+      {
+        "word": "ellos",
+        "ja": "彼らは",
+        "es": "彼らは"
+      },
+      {
+        "word": "ellas",
+        "ja": "彼女らは",
+        "es": "彼女らは"
+      }
+    ],
+    "synonyms": [
+      "esas personas"
+    ],
+    "equivalents": {
+      "en": [
+        "they"
+      ],
+      "de": [
+        "sie"
+      ],
+      "fr": [
+        "ils"
+      ],
+      "it": [
+        "loro"
+      ],
+      "pt": [
+        "eles"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ellos también",
+        "ja": "彼らも"
+      },
+      {
+        "es": "con ellos",
+        "ja": "彼らと一緒に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ellos son estudiantes.",
+        "ja": "彼らは学生です。"
+      },
+      {
+        "es": "Ellos viven en Barcelona.",
+        "ja": "彼らはバルセロナに住んでいます。"
+      }
+    ]
+  },
+  {
+    "id": "usted",
+    "sid": "2026-00368",
+    "word": "usted",
+    "ipa": "/usˈteð/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "代名詞",
+        "es": "pronombre"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "あなたは（丁寧）"
+      ],
+      "es": [
+        "Usted es la forma de respeto para hablar con una persona."
+      ]
+    },
+    "nuance": {
+      "ja": "丁寧な二人称単数だが動詞は三人称単数形（usted habla）。複数は ustedes で動詞は三人称複数形。略記 Ud.／Uds.。",
+      "es": "Usted es la forma de respeto para hablar con una persona."
+    },
+    "etymology": {
+      "ja": "vuestra merced（あなたの恩寵）という敬称表現が縮まって usted になった。イタリア語 Lei も「彼女」を借りた敬称で、どちらも三人称扱い。成り立ちは違うが仕組みは似ている。",
+      "es": "Usted es la forma de respeto para hablar con una persona."
+    },
+    "minimal": [
+      {
+        "word": "usted",
+        "ja": "あなたは（丁寧）",
+        "es": "あなたは（丁寧）"
+      },
+      {
+        "word": "tú",
+        "ja": "君は（親しい）",
+        "es": "君は（親しい）"
+      }
+    ],
+    "synonyms": [
+      "ustedes (複数)"
+    ],
+    "equivalents": {
+      "en": [
+        "you (formal)"
+      ],
+      "de": [
+        "Sie"
+      ],
+      "fr": [
+        "vous"
+      ],
+      "it": [
+        "Lei"
+      ],
+      "pt": [
+        "o senhor / a senhora"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "¿y usted?",
+        "ja": "あなたは？"
+      },
+      {
+        "es": "usted también",
+        "ja": "あなたも"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Usted es el profesor?",
+        "ja": "あなたが先生ですか。"
+      },
+      {
+        "es": "¿Cómo se llama usted?",
+        "ja": "お名前は何とおっしゃいますか。"
+      }
+    ]
+  },
+  {
+    "id": "este",
+    "sid": "2026-00369",
+    "word": "este",
+    "ipa": "/ˈeste/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "指示代名詞・指示形容詞",
+        "es": "demostrativo"
+      },
+      "pattern": "este/esta/estos/estas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "この（話し手の近く）"
+      ],
+      "es": [
+        "Este indica algo cercano a la persona que habla."
+      ]
+    },
+    "nuance": {
+      "ja": "指示詞は三段階：este（私の近く）／ese（相手の近く）／aquel（両者から遠い）。女性 esta、複数 estos/estas。名詞の前に置く。",
+      "es": "Este indica algo cercano a la persona que habla."
+    },
+    "etymology": {
+      "ja": "ラテン語 iste（それ）から。イタリア語 questo は eccum istum（ほらこれ）の圧縮形由来で、iste を含むが形は全く違う。西 este／伊 questo と対で覚える。",
+      "es": "Este indica algo cercano a la persona que habla."
+    },
+    "minimal": [
+      {
+        "word": "este",
+        "ja": "この",
+        "es": "この"
+      },
+      {
+        "word": "ese",
+        "ja": "その",
+        "es": "その"
+      },
+      {
+        "word": "aquel",
+        "ja": "あの",
+        "es": "あの"
+      }
+    ],
+    "synonyms": [
+      "esta (女性形)"
+    ],
+    "equivalents": {
+      "en": [
+        "this"
+      ],
+      "de": [
+        "dieser"
+      ],
+      "fr": [
+        "ce"
+      ],
+      "it": [
+        "questo"
+      ],
+      "pt": [
+        "este"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "este libro",
+        "ja": "この本"
+      },
+      {
+        "es": "esta semana",
+        "ja": "今週"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Este libro es muy interesante.",
+        "ja": "この本はとても面白いです。"
+      },
+      {
+        "es": "¿Cuánto cuesta este reloj?",
+        "ja": "この時計はいくらですか。"
+      }
+    ]
+  },
+  {
+    "id": "ese",
+    "sid": "2026-00370",
+    "word": "ese",
+    "ipa": "/ˈese/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "指示代名詞・指示形容詞",
+        "es": "demostrativo"
+      },
+      "pattern": "ese/esa/esos/esas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "その（聞き手の近く）"
+      ],
+      "es": [
+        "Ese indica algo cercano a la persona que escucha."
+      ]
+    },
+    "nuance": {
+      "ja": "三段階の中間。相手の近くのものや、話題に出たものを指す。女性 esa、複数 esos/esas。",
+      "es": "Ese indica algo cercano a la persona que escucha."
+    },
+    "etymology": {
+      "ja": "ラテン語 ipse（そのもの）から。イタリア語 codesto は eccum tibi istum（ほら君のそれ）の圧縮形で、現代伊ではあまり使われず quello で代用されることが多い。西 ese は日常頻出なので注意。",
+      "es": "Ese indica algo cercano a la persona que escucha."
+    },
+    "minimal": [
+      {
+        "word": "ese",
+        "ja": "その",
+        "es": "その"
+      },
+      {
+        "word": "este",
+        "ja": "この",
+        "es": "この"
+      },
+      {
+        "word": "aquel",
+        "ja": "あの",
+        "es": "あの"
+      }
+    ],
+    "synonyms": [
+      "esa (女性形)"
+    ],
+    "equivalents": {
+      "en": [
+        "that (near you)"
+      ],
+      "de": [
+        "dieser / jener"
+      ],
+      "fr": [
+        "ce"
+      ],
+      "it": [
+        "codesto / quello"
+      ],
+      "pt": [
+        "esse"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ese día",
+        "ja": "その日"
+      },
+      {
+        "es": "esa casa",
+        "ja": "その家"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ese restaurante es muy bueno.",
+        "ja": "そのレストランはとても美味しいです。"
+      },
+      {
+        "es": "¿De quién es ese coche?",
+        "ja": "その車は誰のですか。"
+      }
+    ]
+  },
+  {
+    "id": "aquel",
+    "sid": "2026-00371",
+    "word": "aquel",
+    "ipa": "/aˈkel/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "指示代名詞・指示形容詞",
+        "es": "demostrativo"
+      },
+      "pattern": "aquel/aquella/aquellos/aquellas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "あの（両者から遠い）"
+      ],
+      "es": [
+        "Aquel indica algo lejano de las dos personas."
+      ]
+    },
+    "nuance": {
+      "ja": "三段階で最も遠いもの、また昔のことを指す。en aquel tiempo（あの頃）。女性 aquella。",
+      "es": "Aquel indica algo lejano de las dos personas."
+    },
+    "etymology": {
+      "ja": "ラテン語 eccum ille（ほらあれ）の圧縮形から。イタリア語 quello も eccum illum 由来で同系統だが、形はかなり違う。西 aquel／伊 quello と並べると eccum の名残が見える。",
+      "es": "Aquel indica algo lejano de las dos personas."
+    },
+    "minimal": [
+      {
+        "word": "aquel",
+        "ja": "あの",
+        "es": "あの"
+      },
+      {
+        "word": "ese",
+        "ja": "その",
+        "es": "その"
+      },
+      {
+        "word": "este",
+        "ja": "この",
+        "es": "この"
+      }
+    ],
+    "synonyms": [
+      "aquella (女性形)"
+    ],
+    "equivalents": {
+      "en": [
+        "that (over there)"
+      ],
+      "de": [
+        "jener"
+      ],
+      "fr": [
+        "ce ... là-bas"
+      ],
+      "it": [
+        "quello"
+      ],
+      "pt": [
+        "aquele"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "aquel día",
+        "ja": "あの日"
+      },
+      {
+        "es": "en aquel tiempo",
+        "ja": "あの頃"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Aquel edificio es un museo.",
+        "ja": "あの建物は博物館です。"
+      },
+      {
+        "es": "En aquel tiempo vivía en Italia.",
+        "ja": "あの頃はイタリアに住んでいました。"
+      }
+    ]
+  },
+  {
+    "id": "esto",
+    "sid": "2026-00372",
+    "word": "esto",
+    "ipa": "/ˈesto/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "指示代名詞・指示形容詞",
+        "es": "demostrativo"
+      },
+      "pattern": "中性・単数のみ"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "これは（物事・事柄）"
+      ],
+      "es": [
+        "Esto indica una cosa o una situación cercana."
+      ]
+    },
+    "nuance": {
+      "ja": "中性形で、名前の分からない物や事柄全体を指す。¿Qué es esto?（これは何ですか）は検定頻出。複数形はない。",
+      "es": "Esto indica una cosa o una situación cercana."
+    },
+    "etymology": {
+      "ja": "ラテン語 istud（それ）から。イタリア語 questo は男性形で、中性専用形はない。西 esto／eso／aquello の中性三点セットは伊にない仕組み。",
+      "es": "Esto indica una cosa o una situación cercana."
+    },
+    "minimal": [
+      {
+        "word": "esto",
+        "ja": "これは",
+        "es": "これは"
+      },
+      {
+        "word": "eso",
+        "ja": "それは",
+        "es": "それは"
+      }
+    ],
+    "synonyms": [
+      "esta cosa"
+    ],
+    "equivalents": {
+      "en": [
+        "this (thing)"
+      ],
+      "de": [
+        "dies"
+      ],
+      "fr": [
+        "ceci"
+      ],
+      "it": [
+        "questo"
+      ],
+      "pt": [
+        "isto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "¿qué es esto?",
+        "ja": "これは何ですか"
+      },
+      {
+        "es": "esto es importante",
+        "ja": "これは重要だ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Qué es esto?",
+        "ja": "これは何ですか。"
+      },
+      {
+        "es": "Esto no es fácil.",
+        "ja": "これは簡単ではありません。"
+      }
+    ]
+  },
+  {
+    "id": "eso",
+    "sid": "2026-00373",
+    "word": "eso",
+    "ipa": "/ˈeso/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "指示代名詞・指示形容詞",
+        "es": "demostrativo"
+      },
+      "pattern": "中性・単数のみ"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "それは（物事・事柄）"
+      ],
+      "es": [
+        "Eso indica una cosa o una situación no cercana."
+      ]
+    },
+    "nuance": {
+      "ja": "中性形。eso es（そのとおり）、por eso（だから）が頻出表現。遠い事柄は aquello。",
+      "es": "Eso indica una cosa o una situación no cercana."
+    },
+    "etymology": {
+      "ja": "ラテン語 ipsum（そのもの）から。イタリア語に中性専用形はなく quello で代用する。西 eso es／伊 è così と対で覚えるとよい。",
+      "es": "Eso indica una cosa o una situación no cercana."
+    },
+    "minimal": [
+      {
+        "word": "eso",
+        "ja": "それは",
+        "es": "それは"
+      },
+      {
+        "word": "esto",
+        "ja": "これは",
+        "es": "これは"
+      }
+    ],
+    "synonyms": [
+      "esa cosa"
+    ],
+    "equivalents": {
+      "en": [
+        "that (thing)"
+      ],
+      "de": [
+        "das"
+      ],
+      "fr": [
+        "cela"
+      ],
+      "it": [
+        "quello / ciò"
+      ],
+      "pt": [
+        "isso"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "eso es",
+        "ja": "そのとおり"
+      },
+      {
+        "es": "por eso",
+        "ja": "だから"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Eso es verdad.",
+        "ja": "それは本当です。"
+      },
+      {
+        "es": "Por eso estudio español.",
+        "ja": "だからスペイン語を勉強しています。"
+      }
+    ]
+  },
+  {
+    "id": "mi",
+    "sid": "2026-00374",
+    "word": "mi",
+    "ipa": "/mi/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "所有形容詞",
+        "es": "posesivo"
+      },
+      "pattern": "mi/mis（男女同形）"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "私の"
+      ],
+      "es": [
+        "Mi indica que algo es de mí."
+      ]
+    },
+    "nuance": {
+      "ja": "無強勢の所有詞で名詞の前に置く。複数名詞には mis（mis libros）。強勢形は mío（es mío＝私のもの）。アクセント付き mí は「私に・私を」。",
+      "es": "Mi indica que algo es de mí."
+    },
+    "etymology": {
+      "ja": "ラテン語 meus（私の）の弱形から。イタリア語 mio は meus の強形由来で、通常 il mio libro と冠詞を伴う。西 mi libro／伊 il mio libro と冠詞の有無が違う。",
+      "es": "Mi indica que algo es de mí."
+    },
+    "minimal": [
+      {
+        "word": "mi",
+        "ja": "私の",
+        "es": "私の"
+      },
+      {
+        "word": "tu",
+        "ja": "君の",
+        "es": "君の"
+      },
+      {
+        "word": "su",
+        "ja": "彼の・彼女の・あなたの",
+        "es": "彼の・彼女の・あなたの"
+      }
+    ],
+    "synonyms": [
+      "mío (強勢形)"
+    ],
+    "equivalents": {
+      "en": [
+        "my"
+      ],
+      "de": [
+        "mein"
+      ],
+      "fr": [
+        "mon"
+      ],
+      "it": [
+        "mio"
+      ],
+      "pt": [
+        "meu"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi casa",
+        "ja": "私の家"
+      },
+      {
+        "es": "mi familia",
+        "ja": "私の家族"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi casa está cerca de la estación.",
+        "ja": "私の家は駅の近くにあります。"
+      },
+      {
+        "es": "¿Dónde está mi libro?",
+        "ja": "私の本はどこですか。"
+      }
+    ]
+  },
+  {
+    "id": "tu",
+    "sid": "2026-00375",
+    "word": "tu",
+    "ipa": "/tu/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "所有形容詞",
+        "es": "posesivo"
+      },
+      "pattern": "tu/tus（男女同形）"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "君の"
+      ],
+      "es": [
+        "Tu indica que algo es de ti."
+      ]
+    },
+    "nuance": {
+      "ja": "無強勢の所有詞。複数名詞には tus。アクセント付き tú は「君は」なので書き分けが検定頻出。強勢形は tuyo。",
+      "es": "Tu indica que algo es de ti."
+    },
+    "etymology": {
+      "ja": "ラテン語 tuus（君の）の弱形から。イタリア語 tuo は tuus の強形由来で il tuo libro と冠詞を伴う。西 tu libro／伊 il tuo libro。",
+      "es": "Tu indica que algo es de ti."
+    },
+    "minimal": [
+      {
+        "word": "tu",
+        "ja": "君の",
+        "es": "君の"
+      },
+      {
+        "word": "tú",
+        "ja": "君は",
+        "es": "君は"
+      },
+      {
+        "word": "mi",
+        "ja": "私の",
+        "es": "私の"
+      }
+    ],
+    "synonyms": [
+      "tuyo (強勢形)"
+    ],
+    "equivalents": {
+      "en": [
+        "your (informal)"
+      ],
+      "de": [
+        "dein"
+      ],
+      "fr": [
+        "ton"
+      ],
+      "it": [
+        "tuo"
+      ],
+      "pt": [
+        "teu"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tu nombre",
+        "ja": "君の名前"
+      },
+      {
+        "es": "tu casa",
+        "ja": "君の家"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Cómo se llama tu hermano?",
+        "ja": "君のお兄さんは何という名前ですか。"
+      },
+      {
+        "es": "Tu español es muy bueno.",
+        "ja": "君のスペイン語はとても上手だね。"
+      }
+    ]
+  },
+  {
+    "id": "su",
+    "sid": "2026-00376",
+    "word": "su",
+    "ipa": "/su/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "所有形容詞",
+        "es": "posesivo"
+      },
+      "pattern": "su/sus（男女同形）"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "彼の、彼女の、あなたの（丁寧）、彼らの"
+      ],
+      "es": [
+        "Su indica que algo es de él, de ella, de usted o de ellos."
+      ]
+    },
+    "nuance": {
+      "ja": "三人称と usted の所有詞を一手に引き受けるため曖昧で、必要なら de él／de ella と言い換える。複数名詞には sus。",
+      "es": "Su indica que algo es de él, de ella, de usted o de ellos."
+    },
+    "etymology": {
+      "ja": "ラテン語 suus（自分の）の弱形から。イタリア語 suo は「彼の・彼女の」、Lei の所有は Suo と大文字で書き分ける。西 su は範囲が広いので文脈判断が要る。",
+      "es": "Su indica que algo es de él, de ella, de usted o de ellos."
+    },
+    "minimal": [
+      {
+        "word": "su",
+        "ja": "彼の・彼女の・あなたの",
+        "es": "彼の・彼女の・あなたの"
+      },
+      {
+        "word": "mi",
+        "ja": "私の",
+        "es": "私の"
+      }
+    ],
+    "synonyms": [
+      "suyo (強勢形)"
+    ],
+    "equivalents": {
+      "en": [
+        "his / her / your (formal) / their"
+      ],
+      "de": [
+        "sein / ihr / Ihr"
+      ],
+      "fr": [
+        "son"
+      ],
+      "it": [
+        "suo"
+      ],
+      "pt": [
+        "seu"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "su nombre",
+        "ja": "彼の／彼女の名前"
+      },
+      {
+        "es": "su casa",
+        "ja": "彼の／彼女の家"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Cuál es su nombre?",
+        "ja": "お名前は何ですか。"
+      },
+      {
+        "es": "María vive con su familia.",
+        "ja": "マリアは家族と住んでいます。"
+      }
+    ]
+  },
+  {
+    "id": "nuestro",
+    "sid": "2026-00377",
+    "word": "nuestro",
+    "ipa": "/ˈnwestɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "所有形容詞",
+        "es": "posesivo"
+      },
+      "pattern": "nuestro/nuestra/nuestros/nuestras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "私たちの"
+      ],
+      "es": [
+        "Nuestro indica que algo es de nosotros."
+      ]
+    },
+    "nuance": {
+      "ja": "性数変化する所有詞。nuestra casa（私たちの家）、nuestros amigos（私たちの友人たち）。",
+      "es": "Nuestro indica que algo es de nosotros."
+    },
+    "etymology": {
+      "ja": "ラテン語 noster（私たちの）から。イタリア語 nostro と同語源で形も近い。西 nuestro／伊 nostro は ue／o の対応で覚えやすい。",
+      "es": "Nuestro indica que algo es de nosotros."
+    },
+    "minimal": [
+      {
+        "word": "nuestro",
+        "ja": "私たちの",
+        "es": "私たちの"
+      },
+      {
+        "word": "vuestro",
+        "ja": "君たちの",
+        "es": "君たちの"
+      }
+    ],
+    "synonyms": [
+      "nuestra (女性形)"
+    ],
+    "equivalents": {
+      "en": [
+        "our"
+      ],
+      "de": [
+        "unser"
+      ],
+      "fr": [
+        "notre"
+      ],
+      "it": [
+        "nostro"
+      ],
+      "pt": [
+        "nosso"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "nuestra casa",
+        "ja": "私たちの家"
+      },
+      {
+        "es": "nuestro profesor",
+        "ja": "私たちの先生"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Nuestro profesor es de España.",
+        "ja": "私たちの先生はスペイン出身です。"
+      },
+      {
+        "es": "Esta es nuestra ciudad.",
+        "ja": "ここは私たちの街です。"
+      }
+    ]
+  },
+  {
+    "id": "vuestro",
+    "sid": "2026-00378",
+    "word": "vuestro",
+    "ipa": "/ˈbwestɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "所有形容詞",
+        "es": "posesivo"
+      },
+      "pattern": "vuestro/vuestra/vuestros/vuestras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "君たちの（スペインのみ）"
+      ],
+      "es": [
+        "Vuestro indica que algo es de vosotros."
+      ]
+    },
+    "nuance": {
+      "ja": "vosotros に対応する所有詞でスペイン本土のみ。中南米では su（de ustedes）で代用する。",
+      "es": "Vuestro indica que algo es de vosotros."
+    },
+    "etymology": {
+      "ja": "ラテン語 vester（君たちの）から。イタリア語 vostro と同語源。西 vuestro／伊 vostro は ue／o の対応。",
+      "es": "Vuestro indica que algo es de vosotros."
+    },
+    "minimal": [
+      {
+        "word": "vuestro",
+        "ja": "君たちの",
+        "es": "君たちの"
+      },
+      {
+        "word": "nuestro",
+        "ja": "私たちの",
+        "es": "私たちの"
+      }
+    ],
+    "synonyms": [
+      "vuestra (女性形)"
+    ],
+    "equivalents": {
+      "en": [
+        "your (plural, informal, Spain)"
+      ],
+      "de": [
+        "euer"
+      ],
+      "fr": [
+        "votre"
+      ],
+      "it": [
+        "vostro"
+      ],
+      "pt": [
+        "vosso"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "vuestra casa",
+        "ja": "君たちの家"
+      },
+      {
+        "es": "vuestro país",
+        "ja": "君たちの国"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Dónde está vuestra casa?",
+        "ja": "君たちの家はどこですか。"
+      },
+      {
+        "es": "Vuestro español es muy bueno.",
+        "ja": "君たちのスペイン語はとても上手だね。"
+      }
+    ]
+  },
+  {
+    "id": "quien",
+    "sid": "2026-00379",
+    "word": "quién",
+    "ipa": "/kjen/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "疑問詞",
+        "es": "interrogativo"
+      },
+      "pattern": "quién/quiénes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "誰が、誰を"
+      ],
+      "es": [
+        "Quién pregunta por una persona."
+      ]
+    },
+    "nuance": {
+      "ja": "人を尋ねる疑問詞。複数は quiénes。¿Quién es?（誰ですか）、¿Con quién?（誰と）。関係詞 quien はアクセントなし。",
+      "es": "Quién pregunta por una persona."
+    },
+    "etymology": {
+      "ja": "ラテン語 quem（誰を）から。イタリア語 chi は qui（誰が）由来で、格の出自が違う。西 quién／伊 chi は形が全く違うので対で覚える。",
+      "es": "Quién pregunta por una persona."
+    },
+    "minimal": [
+      {
+        "word": "quién",
+        "ja": "誰が",
+        "es": "誰が"
+      },
+      {
+        "word": "qué",
+        "ja": "何が",
+        "es": "何が"
+      }
+    ],
+    "synonyms": [
+      "quiénes (複数)"
+    ],
+    "equivalents": {
+      "en": [
+        "who"
+      ],
+      "de": [
+        "wer"
+      ],
+      "fr": [
+        "qui"
+      ],
+      "it": [
+        "chi"
+      ],
+      "pt": [
+        "quem"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "¿quién es?",
+        "ja": "誰ですか"
+      },
+      {
+        "es": "¿con quién?",
+        "ja": "誰と"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Quién es ese hombre?",
+        "ja": "あの男性は誰ですか。"
+      },
+      {
+        "es": "¿Con quién vas al cine?",
+        "ja": "誰と映画に行きますか。"
+      }
+    ]
+  },
+  {
+    "id": "cómo",
+    "sid": "2026-00380",
+    "word": "cómo",
+    "ipa": "/ˈkomo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "疑問詞",
+        "es": "interrogativo"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "どのように、どう"
+      ],
+      "es": [
+        "Cómo pregunta por la manera o el estado."
+      ]
+    },
+    "nuance": {
+      "ja": "様子・方法を尋ねる。¿Cómo estás?（元気ですか）、¿Cómo se llama?（何という名前ですか）が頻出。接続詞 como（〜のように）はアクセントなし。",
+      "es": "Cómo pregunta por la manera o el estado."
+    },
+    "etymology": {
+      "ja": "ラテン語 quomodo（どのような方法で）から。イタリア語 come と同語源で、quomodo→cómo／come と並べると対応が見える。",
+      "es": "Cómo pregunta por la manera o el estado."
+    },
+    "minimal": [
+      {
+        "word": "cómo",
+        "ja": "どのように",
+        "es": "どのように"
+      },
+      {
+        "word": "cuándo",
+        "ja": "いつ",
+        "es": "いつ"
+      }
+    ],
+    "synonyms": [
+      "de qué manera"
+    ],
+    "equivalents": {
+      "en": [
+        "how"
+      ],
+      "de": [
+        "wie"
+      ],
+      "fr": [
+        "comment"
+      ],
+      "it": [
+        "come"
+      ],
+      "pt": [
+        "como"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "¿cómo estás?",
+        "ja": "元気ですか"
+      },
+      {
+        "es": "¿cómo se dice?",
+        "ja": "どう言いますか"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Cómo estás hoy?",
+        "ja": "今日は元気ですか。"
+      },
+      {
+        "es": "¿Cómo se dice «gracias» en japonés?",
+        "ja": "「ありがとう」は日本語でどう言いますか。"
+      }
+    ]
+  },
+  {
+    "id": "cuál",
+    "sid": "2026-00381",
+    "word": "cuál",
+    "ipa": "/kwal/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "疑問詞",
+        "es": "interrogativo"
+      },
+      "pattern": "cuál/cuáles"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "どれ、どちら（選択）"
+      ],
+      "es": [
+        "Cuál pregunta para elegir entre varias opciones."
+      ]
+    },
+    "nuance": {
+      "ja": "選択肢から選ぶときに使う。¿Cuál es tu nombre?（名前は何ですか）のように ser の前では qué でなく cuál が原則。名詞を直接修飾するときは qué libro のように qué を使う。",
+      "es": "Cuál pregunta para elegir entre varias opciones."
+    },
+    "etymology": {
+      "ja": "ラテン語 qualis（どのような）から。イタリア語 quale と同語源。ただし伊は quale libro と名詞も修飾でき、西の使い分けとは異なる。",
+      "es": "Cuál pregunta para elegir entre varias opciones."
+    },
+    "minimal": [
+      {
+        "word": "cuál",
+        "ja": "どれ",
+        "es": "どれ"
+      },
+      {
+        "word": "qué",
+        "ja": "何・どんな",
+        "es": "何・どんな"
+      }
+    ],
+    "synonyms": [
+      "cuáles (複数)"
+    ],
+    "equivalents": {
+      "en": [
+        "which"
+      ],
+      "de": [
+        "welcher"
+      ],
+      "fr": [
+        "lequel"
+      ],
+      "it": [
+        "quale"
+      ],
+      "pt": [
+        "qual"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "¿cuál es tu nombre?",
+        "ja": "名前は何ですか"
+      },
+      {
+        "es": "¿cuál prefieres?",
+        "ja": "どちらが好きですか"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Cuál es tu comida favorita?",
+        "ja": "好きな食べ物は何ですか。"
+      },
+      {
+        "es": "¿Cuál de los dos es más barato?",
+        "ja": "二つのうちどちらが安いですか。"
+      }
+    ]
+  },
+  {
+    "id": "por-que",
+    "sid": "2026-00382",
+    "word": "por qué",
+    "ipa": "/poɾ ˈke/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "疑問詞",
+        "es": "interrogativo"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "なぜ"
+      ],
+      "es": [
+        "Por qué pregunta por la causa."
+      ]
+    },
+    "nuance": {
+      "ja": "理由を尋ねる疑問表現で二語・qué にアクセント。答えは porque（なぜなら）で一語・アクセントなし。この書き分けは検定頻出。",
+      "es": "Por qué pregunta por la causa."
+    },
+    "etymology": {
+      "ja": "por（〜のために）＋qué（何）の複合。イタリア語 perché は疑問も理由も一語で兼ねるため、西の por qué／porque の書き分けは伊学習者が落としやすい。",
+      "es": "Por qué pregunta por la causa."
+    },
+    "minimal": [
+      {
+        "word": "por qué",
+        "ja": "なぜ",
+        "es": "なぜ"
+      },
+      {
+        "word": "porque",
+        "ja": "なぜなら",
+        "es": "なぜなら"
+      }
+    ],
+    "synonyms": [
+      "¿por qué no?"
+    ],
+    "equivalents": {
+      "en": [
+        "why"
+      ],
+      "de": [
+        "warum"
+      ],
+      "fr": [
+        "pourquoi"
+      ],
+      "it": [
+        "perché"
+      ],
+      "pt": [
+        "por que"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "¿por qué no?",
+        "ja": "なぜだめなの／もちろん"
+      },
+      {
+        "es": "¿por qué estudias español?",
+        "ja": "なぜスペイン語を勉強するの"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Por qué estudias español?",
+        "ja": "なぜスペイン語を勉強していますか。"
+      },
+      {
+        "es": "¿Por qué no vienes mañana?",
+        "ja": "明日来ませんか。"
+      }
+    ]
+  },
+  {
+    "id": "a",
+    "sid": "2026-00383",
+    "word": "a",
+    "ipa": "/a/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "preposition",
+      "label": {
+        "ja": "前置詞",
+        "es": "preposición"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜へ、〜に、〜を（人の目的語）"
+      ],
+      "es": [
+        "A indica dirección, hora y el objeto personal."
+      ]
+    },
+    "nuance": {
+      "ja": "方向（voy a Madrid）、時刻（a las tres）、そして人の直接目的語に付く個人の a（conozco a María）が三本柱。a＋el は al に縮約する。",
+      "es": "A indica dirección, hora y el objeto personal."
+    },
+    "etymology": {
+      "ja": "ラテン語 ad（〜へ）から。イタリア語 a と同語源・同形だが、伊に個人の a はない。Conozco a María／伊 Conosco Maria と対で覚える。",
+      "es": "A indica dirección, hora y el objeto personal."
+    },
+    "minimal": [
+      {
+        "word": "a",
+        "ja": "〜へ・〜に",
+        "es": "〜へ・〜に"
+      },
+      {
+        "word": "de",
+        "ja": "〜から・〜の",
+        "es": "〜から・〜の"
+      },
+      {
+        "word": "en",
+        "ja": "〜に・〜で",
+        "es": "〜に・〜で"
+      }
+    ],
+    "synonyms": [
+      "hacia"
+    ],
+    "equivalents": {
+      "en": [
+        "to / at"
+      ],
+      "de": [
+        "zu / nach"
+      ],
+      "fr": [
+        "à"
+      ],
+      "it": [
+        "a"
+      ],
+      "pt": [
+        "a"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "voy a casa",
+        "ja": "家へ行く"
+      },
+      {
+        "es": "a las tres",
+        "ja": "3時に"
+      },
+      {
+        "es": "conozco a María",
+        "ja": "マリアを知っている"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mañana voy a Madrid.",
+        "ja": "明日マドリードへ行きます。"
+      },
+      {
+        "es": "Conozco a tu hermano.",
+        "ja": "君のお兄さんを知っています。"
+      }
+    ]
+  },
+  {
+    "id": "de",
+    "sid": "2026-00384",
+    "word": "de",
+    "ipa": "/de/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "preposition",
+      "label": {
+        "ja": "前置詞",
+        "es": "preposición"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜の、〜から、〜出身"
+      ],
+      "es": [
+        "De indica origen, posesión y materia."
+      ]
+    },
+    "nuance": {
+      "ja": "所有（el libro de María）、出身（soy de Japón）、素材・内容（un vaso de agua）。de＋el は del に縮約する。",
+      "es": "De indica origen, posesión y materia."
+    },
+    "etymology": {
+      "ja": "ラテン語 de（〜から）から。イタリア語 di と同語源だが形が違う。西 de／伊 di と対で覚える。伊 da（〜から）とも混同注意。",
+      "es": "De indica origen, posesión y materia."
+    },
+    "minimal": [
+      {
+        "word": "de",
+        "ja": "〜の・〜から",
+        "es": "〜の・〜から"
+      },
+      {
+        "word": "a",
+        "ja": "〜へ・〜に",
+        "es": "〜へ・〜に"
+      }
+    ],
+    "synonyms": [
+      "desde"
+    ],
+    "equivalents": {
+      "en": [
+        "of / from"
+      ],
+      "de": [
+        "von"
+      ],
+      "fr": [
+        "de"
+      ],
+      "it": [
+        "di"
+      ],
+      "pt": [
+        "de"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "soy de Japón",
+        "ja": "日本出身です"
+      },
+      {
+        "es": "un vaso de agua",
+        "ja": "コップ一杯の水"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Soy de Tokio.",
+        "ja": "東京出身です。"
+      },
+      {
+        "es": "Este es el libro de María.",
+        "ja": "これはマリアの本です。"
+      }
+    ]
+  },
+  {
+    "id": "en",
+    "sid": "2026-00385",
+    "word": "en",
+    "ipa": "/en/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "preposition",
+      "label": {
+        "ja": "前置詞",
+        "es": "preposición"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜に（場所）、〜で（手段）、〜の中に"
+      ],
+      "es": [
+        "En indica lugar, medio y tiempo."
+      ]
+    },
+    "nuance": {
+      "ja": "場所（en casa）、手段（en tren＝電車で）、月・年（en enero）。方向の a と対比する：estar en（いる）／ir a（行く）。",
+      "es": "En indica lugar, medio y tiempo."
+    },
+    "etymology": {
+      "ja": "ラテン語 in（〜の中に）から。イタリア語 in と同語源だが、西は en と形が変わった。西 en／伊 in と対で覚える。",
+      "es": "En indica lugar, medio y tiempo."
+    },
+    "minimal": [
+      {
+        "word": "en",
+        "ja": "〜に・〜で",
+        "es": "〜に・〜で"
+      },
+      {
+        "word": "a",
+        "ja": "〜へ",
+        "es": "〜へ"
+      }
+    ],
+    "synonyms": [
+      "dentro de"
+    ],
+    "equivalents": {
+      "en": [
+        "in / on / by"
+      ],
+      "de": [
+        "in / mit"
+      ],
+      "fr": [
+        "en / dans"
+      ],
+      "it": [
+        "in"
+      ],
+      "pt": [
+        "em"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en casa",
+        "ja": "家に"
+      },
+      {
+        "es": "en tren",
+        "ja": "電車で"
+      },
+      {
+        "es": "en enero",
+        "ja": "1月に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Vivo en Tokio.",
+        "ja": "東京に住んでいます。"
+      },
+      {
+        "es": "Voy a la escuela en autobús.",
+        "ja": "バスで学校へ行きます。"
+      }
+    ]
+  },
+  {
+    "id": "con",
+    "sid": "2026-00386",
+    "word": "con",
+    "ipa": "/kon/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "preposition",
+      "label": {
+        "ja": "前置詞",
+        "es": "preposición"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜と一緒に、〜で（道具）"
+      ],
+      "es": [
+        "Con indica compañía e instrumento."
+      ]
+    },
+    "nuance": {
+      "ja": "同伴（con mi amigo）と道具・手段（con un bolígrafo）。conmigo（私と）、contigo（君と）は特殊形で頻出。",
+      "es": "Con indica compañía e instrumento."
+    },
+    "etymology": {
+      "ja": "ラテン語 cum（〜と）から。イタリア語 con と同語源・同形。conmigo／伊 con me と特殊形の有無が違う。",
+      "es": "Con indica compañía e instrumento."
+    },
+    "minimal": [
+      {
+        "word": "con",
+        "ja": "〜と一緒に",
+        "es": "〜と一緒に"
+      },
+      {
+        "word": "sin",
+        "ja": "〜なしで",
+        "es": "〜なしで"
+      }
+    ],
+    "synonyms": [
+      "junto a"
+    ],
+    "equivalents": {
+      "en": [
+        "with"
+      ],
+      "de": [
+        "mit"
+      ],
+      "fr": [
+        "avec"
+      ],
+      "it": [
+        "con"
+      ],
+      "pt": [
+        "com"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "conmigo",
+        "ja": "私と一緒に"
+      },
+      {
+        "es": "con mi familia",
+        "ja": "家族と一緒に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Voy al cine con mi amigo.",
+        "ja": "友人と映画へ行きます。"
+      },
+      {
+        "es": "¿Quieres venir conmigo?",
+        "ja": "私と一緒に来ませんか。"
+      }
+    ]
+  },
+  {
+    "id": "y",
+    "sid": "2026-00387",
+    "word": "y",
+    "ipa": "/i/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "conjunction",
+      "label": {
+        "ja": "接続詞",
+        "es": "conjunción"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "そして、〜と"
+      ],
+      "es": [
+        "Y une palabras y frases."
+      ]
+    },
+    "nuance": {
+      "ja": "語と語、文と文をつなぐ。次が i-／hi- で始まるときは e になる（padre e hijo）。数字では treinta y uno（31）。",
+      "es": "Y une palabras y frases."
+    },
+    "etymology": {
+      "ja": "ラテン語 et（そして）から。イタリア語 e と同語源で、西は y と一文字に縮んだ。西 y／伊 e と対で覚える。",
+      "es": "Y une palabras y frases."
+    },
+    "minimal": [
+      {
+        "word": "y",
+        "ja": "そして",
+        "es": "そして"
+      },
+      {
+        "word": "o",
+        "ja": "または",
+        "es": "または"
+      }
+    ],
+    "synonyms": [
+      "e (i- の前)"
+    ],
+    "equivalents": {
+      "en": [
+        "and"
+      ],
+      "de": [
+        "und"
+      ],
+      "fr": [
+        "et"
+      ],
+      "it": [
+        "e"
+      ],
+      "pt": [
+        "e"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pan y agua",
+        "ja": "パンと水"
+      },
+      {
+        "es": "tú y yo",
+        "ja": "君と私"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estudio español y italiano.",
+        "ja": "スペイン語とイタリア語を勉強します。"
+      },
+      {
+        "es": "Mi padre y mi madre viven en Tokio.",
+        "ja": "父と母は東京に住んでいます。"
+      }
+    ]
+  },
+  {
+    "id": "pero",
+    "sid": "2026-00388",
+    "word": "pero",
+    "ipa": "/ˈpeɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "conjunction",
+      "label": {
+        "ja": "接続詞",
+        "es": "conjunción"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "しかし、でも"
+      ],
+      "es": [
+        "Pero introduce un contraste."
+      ]
+    },
+    "nuance": {
+      "ja": "逆接の基本。Me gusta, pero es caro.（好きだけど高い）。文頭でも文中でも使える。",
+      "es": "Pero introduce un contraste."
+    },
+    "etymology": {
+      "ja": "ラテン語 per hoc（このことによって）から。イタリア語 però と同語源だが、伊は末尾に強勢があり、西は pero と頭に強勢。強勢位置の違いに注意。",
+      "es": "Pero introduce un contraste."
+    },
+    "minimal": [
+      {
+        "word": "pero",
+        "ja": "しかし",
+        "es": "しかし"
+      },
+      {
+        "word": "porque",
+        "ja": "なぜなら",
+        "es": "なぜなら"
+      }
+    ],
+    "synonyms": [
+      "sin embargo"
+    ],
+    "equivalents": {
+      "en": [
+        "but"
+      ],
+      "de": [
+        "aber"
+      ],
+      "fr": [
+        "mais"
+      ],
+      "it": [
+        "però"
+      ],
+      "pt": [
+        "mas"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "sí, pero...",
+        "ja": "うん、でも…"
+      },
+      {
+        "es": "pequeño pero bonito",
+        "ja": "小さいけどきれい"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La casa es pequeña, pero bonita.",
+        "ja": "家は小さいですが、きれいです。"
+      },
+      {
+        "es": "Quiero ir, pero no tengo tiempo.",
+        "ja": "行きたいですが、時間がありません。"
+      }
+    ]
+  },
+  {
+    "id": "porque",
+    "sid": "2026-00389",
+    "word": "porque",
+    "ipa": "/poɾˈke/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "conjunction",
+      "label": {
+        "ja": "接続詞",
+        "es": "conjunción"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "なぜなら、〜だから"
+      ],
+      "es": [
+        "Porque introduce la causa."
+      ]
+    },
+    "nuance": {
+      "ja": "理由を述べる接続詞で一語・アクセントなし。疑問の por qué と対で覚えるのが検定の要。",
+      "es": "Porque introduce la causa."
+    },
+    "etymology": {
+      "ja": "por＋que の複合。イタリア語 perché は疑問「なぜ」と理由「なぜなら」を一語で兼ねるため、西の書き分けは伊学習者が落としやすい。",
+      "es": "Porque introduce la causa."
+    },
+    "minimal": [
+      {
+        "word": "porque",
+        "ja": "なぜなら",
+        "es": "なぜなら"
+      },
+      {
+        "word": "por qué",
+        "ja": "なぜ",
+        "es": "なぜ"
+      }
+    ],
+    "synonyms": [
+      "ya que"
+    ],
+    "equivalents": {
+      "en": [
+        "because"
+      ],
+      "de": [
+        "weil"
+      ],
+      "fr": [
+        "parce que"
+      ],
+      "it": [
+        "perché"
+      ],
+      "pt": [
+        "porque"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "porque sí",
+        "ja": "なんとなく"
+      },
+      {
+        "es": "porque es importante",
+        "ja": "重要だから"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estudio español porque me gusta.",
+        "ja": "好きだからスペイン語を勉強しています。"
+      },
+      {
+        "es": "No salgo porque llueve.",
+        "ja": "雨が降っているので外出ません。"
+      }
+    ]
+  },
+  {
+    "id": "muy",
+    "sid": "2026-00390",
+    "word": "muy",
+    "ipa": "/mui/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "とても、非常に"
+      ],
+      "es": [
+        "Muy intensifica adjetivos y adverbios."
+      ]
+    },
+    "nuance": {
+      "ja": "形容詞・副詞の前に置く（muy bueno、muy bien）。mucho は名詞・動詞を修飾するので使い分けが頻出：muy caro／cuesta mucho。",
+      "es": "Muy intensifica adjetivos y adverbios."
+    },
+    "etymology": {
+      "ja": "ラテン語 multum（多く）の弱形から。イタリア語 molto も multum 由来だが、伊は molto buono／costa molto と一語で両方を担う。西 muy／mucho の分担は伊にない。",
+      "es": "Muy intensifica adjetivos y adverbios."
+    },
+    "minimal": [
+      {
+        "word": "muy",
+        "ja": "とても",
+        "es": "とても"
+      },
+      {
+        "word": "mucho",
+        "ja": "たくさん",
+        "es": "たくさん"
+      },
+      {
+        "word": "poco",
+        "ja": "少し",
+        "es": "少し"
+      }
+    ],
+    "synonyms": [
+      "mucho"
+    ],
+    "equivalents": {
+      "en": [
+        "very"
+      ],
+      "de": [
+        "sehr"
+      ],
+      "fr": [
+        "très"
+      ],
+      "it": [
+        "molto"
+      ],
+      "pt": [
+        "muito"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "muy bien",
+        "ja": "とても上手に／とても良い"
+      },
+      {
+        "es": "muy bueno",
+        "ja": "とても良い"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Este libro es muy interesante.",
+        "ja": "この本はとても面白いです。"
+      },
+      {
+        "es": "Hablas muy bien español.",
+        "ja": "スペイン語がとても上手ですね。"
+      }
+    ]
+  },
+  {
+    "id": "más",
+    "sid": "2026-00391",
+    "word": "más",
+    "ipa": "/mas/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "もっと、より多く"
+      ],
+      "es": [
+        "Más indica mayor cantidad y forma el comparativo."
+      ]
+    },
+    "nuance": {
+      "ja": "比較級の要：más grande que（〜より大きい）、el más grande（最も大きい）。más o menos（だいたい）も頻出。",
+      "es": "Más indica mayor cantidad y forma el comparativo."
+    },
+    "etymology": {
+      "ja": "ラテン語 magis（より多く）から。イタリア語 più は plus（より多く）由来で全く別の語。西 más grande／伊 più grande と対で覚える。比較の que は伊 di とも違う。",
+      "es": "Más indica mayor cantidad y forma el comparativo."
+    },
+    "minimal": [
+      {
+        "word": "más",
+        "ja": "もっと",
+        "es": "もっと"
+      },
+      {
+        "word": "menos",
+        "ja": "より少なく",
+        "es": "より少なく"
+      }
+    ],
+    "synonyms": [
+      "en mayor cantidad"
+    ],
+    "equivalents": {
+      "en": [
+        "more"
+      ],
+      "de": [
+        "mehr"
+      ],
+      "fr": [
+        "plus"
+      ],
+      "it": [
+        "più"
+      ],
+      "pt": [
+        "mais"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "más grande que",
+        "ja": "〜より大きい"
+      },
+      {
+        "es": "más o menos",
+        "ja": "だいたい"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Este libro es más caro que ese.",
+        "ja": "この本はその本より高いです。"
+      },
+      {
+        "es": "Quiero estudiar más.",
+        "ja": "もっと勉強したいです。"
+      }
+    ]
+  },
+  {
+    "id": "menos",
+    "sid": "2026-00392",
+    "word": "menos",
+    "ipa": "/ˈmenos/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "より少なく、〜を除いて"
+      ],
+      "es": [
+        "Menos indica menor cantidad y forma el comparativo."
+      ]
+    },
+    "nuance": {
+      "ja": "比較：menos caro que（〜より安い）。時刻では las tres menos cuarto（3時15分前＝2時45分）と使う。",
+      "es": "Menos indica menor cantidad y forma el comparativo."
+    },
+    "etymology": {
+      "ja": "ラテン語 minus（より少なく）から。イタリア語 meno と同語源で形も近い。西 menos／伊 meno は対応が分かりやすい。",
+      "es": "Menos indica menor cantidad y forma el comparativo."
+    },
+    "minimal": [
+      {
+        "word": "menos",
+        "ja": "より少なく",
+        "es": "より少なく"
+      },
+      {
+        "word": "más",
+        "ja": "もっと",
+        "es": "もっと"
+      }
+    ],
+    "synonyms": [
+      "en menor cantidad"
+    ],
+    "equivalents": {
+      "en": [
+        "less / fewer"
+      ],
+      "de": [
+        "weniger"
+      ],
+      "fr": [
+        "moins"
+      ],
+      "it": [
+        "meno"
+      ],
+      "pt": [
+        "menos"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "menos caro que",
+        "ja": "〜より安い"
+      },
+      {
+        "es": "las tres menos cuarto",
+        "ja": "3時15分前"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Este hotel es menos caro que ese.",
+        "ja": "このホテルはそのホテルより安いです。"
+      },
+      {
+        "es": "Son las tres menos cuarto.",
+        "ja": "2時45分です。"
+      }
+    ]
+  },
+  {
+    "id": "tambien",
+    "sid": "2026-00393",
+    "word": "también",
+    "ipa": "/tamˈbjen/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜もまた"
+      ],
+      "es": [
+        "También añade algo a lo ya dicho."
+      ]
+    },
+    "nuance": {
+      "ja": "肯定文で「〜も」。Yo también.（私も）は相づちの基本。否定文の「〜も〜ない」は tampoco と対になる。",
+      "es": "También añade algo a lo ya dicho."
+    },
+    "etymology": {
+      "ja": "tan（それほど）＋bien（よく）の複合から。イタリア語 anche はラテン語 hanc horam（この時刻に）由来で全く別の語。西 también／伊 anche と対で覚える。",
+      "es": "También añade algo a lo ya dicho."
+    },
+    "minimal": [
+      {
+        "word": "también",
+        "ja": "〜もまた",
+        "es": "〜もまた"
+      },
+      {
+        "word": "tampoco",
+        "ja": "〜も〜ない",
+        "es": "〜も〜ない"
+      }
+    ],
+    "synonyms": [
+      "igualmente"
+    ],
+    "equivalents": {
+      "en": [
+        "also / too"
+      ],
+      "de": [
+        "auch"
+      ],
+      "fr": [
+        "aussi"
+      ],
+      "it": [
+        "anche"
+      ],
+      "pt": [
+        "também"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "yo también",
+        "ja": "私も"
+      },
+      {
+        "es": "también quiero",
+        "ja": "私も欲しい"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Yo también estudio español.",
+        "ja": "私もスペイン語を勉強しています。"
+      },
+      {
+        "es": "María también viene mañana.",
+        "ja": "マリアも明日来ます。"
+      }
+    ]
+  },
+  {
+    "id": "tampoco",
+    "sid": "2026-00394",
+    "word": "tampoco",
+    "ipa": "/tamˈpoko/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "〜も〜ない"
+      ],
+      "es": [
+        "Tampoco añade una negación a otra."
+      ]
+    },
+    "nuance": {
+      "ja": "否定文で「〜も〜ない」。Yo tampoco.（私もそうではない）。también と対で覚えるのが検定の要。",
+      "es": "Tampoco añade una negación a otra."
+    },
+    "etymology": {
+      "ja": "tan＋poco（少し）の複合から。イタリア語 neanche は né anche の圧縮形で成り立ちが違う。西 tampoco／伊 neanche と対で覚える。",
+      "es": "Tampoco añade una negación a otra."
+    },
+    "minimal": [
+      {
+        "word": "tampoco",
+        "ja": "〜も〜ない",
+        "es": "〜も〜ない"
+      },
+      {
+        "word": "también",
+        "ja": "〜もまた",
+        "es": "〜もまた"
+      }
+    ],
+    "synonyms": [
+      "ni tampoco"
+    ],
+    "equivalents": {
+      "en": [
+        "neither / not either"
+      ],
+      "de": [
+        "auch nicht"
+      ],
+      "fr": [
+        "non plus"
+      ],
+      "it": [
+        "neanche"
+      ],
+      "pt": [
+        "também não"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "yo tampoco",
+        "ja": "私もそうではない"
+      },
+      {
+        "es": "tampoco quiero",
+        "ja": "私も欲しくない"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Yo tampoco sé.",
+        "ja": "私も知りません。"
+      },
+      {
+        "es": "No me gusta el café y tampoco el té.",
+        "ja": "コーヒーは好きではなく、紅茶も好きではありません。"
+      }
+    ]
+  },
+  {
+    "id": "otro",
+    "sid": "2026-00395",
+    "word": "otro",
+    "ipa": "/ˈotɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "otro/otra/otros/otras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "別の、もう一つの"
+      ],
+      "es": [
+        "Otro indica una cosa diferente o adicional."
+      ]
+    },
+    "nuance": {
+      "ja": "un otro とは言わず otro だけで「もう一つの」になる点が頻出（otro café＝もう一杯のコーヒー）。otra vez（もう一度）も基本表現。",
+      "es": "Otro indica una cosa diferente o adicional."
+    },
+    "etymology": {
+      "ja": "ラテン語 alter（もう一方の）から。イタリア語 altro と同語源で、alter→otro／altro と並べると対応が見える。",
+      "es": "Otro indica una cosa diferente o adicional."
+    },
+    "minimal": [
+      {
+        "word": "otro",
+        "ja": "別の",
+        "es": "別の"
+      },
+      {
+        "word": "mismo",
+        "ja": "同じ",
+        "es": "同じ"
+      }
+    ],
+    "synonyms": [
+      "distinto",
+      "diferente"
+    ],
+    "equivalents": {
+      "en": [
+        "other / another"
+      ],
+      "de": [
+        "anderer"
+      ],
+      "fr": [
+        "autre"
+      ],
+      "it": [
+        "altro"
+      ],
+      "pt": [
+        "outro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "otra vez",
+        "ja": "もう一度"
+      },
+      {
+        "es": "otro día",
+        "ja": "別の日"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quiero otro café, por favor.",
+        "ja": "コーヒーをもう一杯ください。"
+      },
+      {
+        "es": "¿Puedes repetirlo otra vez?",
+        "ja": "もう一度言ってもらえますか。"
+      }
+    ]
+  },
+  {
+    "id": "todo",
+    "sid": "2026-00396",
+    "word": "todo",
+    "ipa": "/ˈtoðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "todo/toda/todos/todas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "すべての、全部"
+      ],
+      "es": [
+        "Todo indica la totalidad."
+      ]
+    },
+    "nuance": {
+      "ja": "todos los días（毎日）、todo el día（一日中）の使い分けが頻出。todo el mundo は「みんな」。",
+      "es": "Todo indica la totalidad."
+    },
+    "etymology": {
+      "ja": "ラテン語 totus（全体の）から。イタリア語 tutto も totus 由来で同語源。西 todo／伊 tutto は対応が分かりやすい。",
+      "es": "Todo indica la totalidad."
+    },
+    "minimal": [
+      {
+        "word": "todo",
+        "ja": "すべての",
+        "es": "すべての"
+      },
+      {
+        "word": "nada",
+        "ja": "何も〜ない",
+        "es": "何も〜ない"
+      },
+      {
+        "word": "cada",
+        "ja": "各〜",
+        "es": "各〜"
+      }
+    ],
+    "synonyms": [
+      "entero",
+      "completo"
+    ],
+    "equivalents": {
+      "en": [
+        "all / every / whole"
+      ],
+      "de": [
+        "alle / ganz"
+      ],
+      "fr": [
+        "tout"
+      ],
+      "it": [
+        "tutto"
+      ],
+      "pt": [
+        "todo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "todos los días",
+        "ja": "毎日"
+      },
+      {
+        "es": "todo el mundo",
+        "ja": "みんな"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estudio español todos los días.",
+        "ja": "毎日スペイン語を勉強します。"
+      },
+      {
+        "es": "Todo el mundo está aquí.",
+        "ja": "みんなここにいます。"
+      }
+    ]
+  },
+  {
+    "id": "algo",
+    "sid": "2026-00397",
+    "word": "algo",
+    "ipa": "/ˈalɣo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "代名詞",
+        "es": "pronombre"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "何か"
+      ],
+      "es": [
+        "Algo indica una cosa indeterminada."
+      ]
+    },
+    "nuance": {
+      "ja": "肯定文の「何か」。¿Quieres algo?（何か欲しいですか）。否定文では nada に変わる対比が頻出。",
+      "es": "Algo indica una cosa indeterminada."
+    },
+    "etymology": {
+      "ja": "ラテン語 aliquod（何か）から。イタリア語 qualcosa は qualche cosa（何らかの物）の複合で成り立ちが違う。西 algo／伊 qualcosa と対で覚える。",
+      "es": "Algo indica una cosa indeterminada."
+    },
+    "minimal": [
+      {
+        "word": "algo",
+        "ja": "何か",
+        "es": "何か"
+      },
+      {
+        "word": "nada",
+        "ja": "何も〜ない",
+        "es": "何も〜ない"
+      }
+    ],
+    "synonyms": [
+      "alguna cosa"
+    ],
+    "equivalents": {
+      "en": [
+        "something"
+      ],
+      "de": [
+        "etwas"
+      ],
+      "fr": [
+        "quelque chose"
+      ],
+      "it": [
+        "qualcosa"
+      ],
+      "pt": [
+        "algo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "algo más",
+        "ja": "他に何か"
+      },
+      {
+        "es": "algo de comer",
+        "ja": "何か食べ物"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Quieres algo de beber?",
+        "ja": "何か飲み物はいかがですか。"
+      },
+      {
+        "es": "Tengo algo importante que decir.",
+        "ja": "大事な話があります。"
+      }
+    ]
+  },
+  {
+    "id": "nada",
+    "sid": "2026-00398",
+    "word": "nada",
+    "ipa": "/ˈnaða/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "代名詞",
+        "es": "pronombre"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "何も〜ない"
+      ],
+      "es": [
+        "Nada indica ninguna cosa."
+      ]
+    },
+    "nuance": {
+      "ja": "否定の要。No quiero nada.（何も欲しくない）のように no と重ねる二重否定が原則。de nada（どういたしまして）も頻出。",
+      "es": "Nada indica ninguna cosa."
+    },
+    "etymology": {
+      "ja": "ラテン語 res nata（生まれた物）から「物」の意味を経て否定に転じた。イタリア語 niente は ne entem（存在しない物）由来で成り立ちが違う。西 nada／伊 niente と対で覚える。",
+      "es": "Nada indica ninguna cosa."
+    },
+    "minimal": [
+      {
+        "word": "nada",
+        "ja": "何も〜ない",
+        "es": "何も〜ない"
+      },
+      {
+        "word": "algo",
+        "ja": "何か",
+        "es": "何か"
+      },
+      {
+        "word": "todo",
+        "ja": "すべて",
+        "es": "すべて"
+      }
+    ],
+    "synonyms": [
+      "ninguna cosa"
+    ],
+    "equivalents": {
+      "en": [
+        "nothing"
+      ],
+      "de": [
+        "nichts"
+      ],
+      "fr": [
+        "rien"
+      ],
+      "it": [
+        "niente"
+      ],
+      "pt": [
+        "nada"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "de nada",
+        "ja": "どういたしまして"
+      },
+      {
+        "es": "no pasa nada",
+        "ja": "大丈夫だよ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "No quiero nada, gracias.",
+        "ja": "何もいりません、ありがとう。"
+      },
+      {
+        "es": "No entiendo nada.",
+        "ja": "何も分かりません。"
+      }
+    ]
+  },
+  {
+    "id": "alguien",
+    "sid": "2026-00399",
+    "word": "alguien",
+    "ipa": "/ˈalɣjen/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "代名詞",
+        "es": "pronombre"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "誰か"
+      ],
+      "es": [
+        "Alguien indica una persona indeterminada."
+      ]
+    },
+    "nuance": {
+      "ja": "肯定文の「誰か」。¿Hay alguien?（誰かいますか）。否定文では nadie に変わる。",
+      "es": "Alguien indica una persona indeterminada."
+    },
+    "etymology": {
+      "ja": "ラテン語 aliquem（誰かを）から。イタリア語 qualcuno は qualche uno（何らかの一人）の複合で成り立ちが違う。西 alguien／伊 qualcuno と対で覚える。",
+      "es": "Alguien indica una persona indeterminada."
+    },
+    "minimal": [
+      {
+        "word": "alguien",
+        "ja": "誰か",
+        "es": "誰か"
+      },
+      {
+        "word": "nadie",
+        "ja": "誰も〜ない",
+        "es": "誰も〜ない"
+      }
+    ],
+    "synonyms": [
+      "alguna persona"
+    ],
+    "equivalents": {
+      "en": [
+        "someone"
+      ],
+      "de": [
+        "jemand"
+      ],
+      "fr": [
+        "quelqu'un"
+      ],
+      "it": [
+        "qualcuno"
+      ],
+      "pt": [
+        "alguém"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "alguien más",
+        "ja": "他の誰か"
+      },
+      {
+        "es": "¿hay alguien?",
+        "ja": "誰かいますか"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Hay alguien en casa?",
+        "ja": "家に誰かいますか。"
+      },
+      {
+        "es": "Alguien llama a la puerta.",
+        "ja": "誰かがドアを叩いています。"
+      }
+    ]
+  },
+  {
+    "id": "nadie",
+    "sid": "2026-00400",
+    "word": "nadie",
+    "ipa": "/ˈnaðje/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "pronoun",
+      "label": {
+        "ja": "代名詞",
+        "es": "pronombre"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "誰も〜ない"
+      ],
+      "es": [
+        "Nadie indica ninguna persona."
+      ]
+    },
+    "nuance": {
+      "ja": "否定の要。No hay nadie.（誰もいない）のように no と重ねる二重否定が原則。文頭に置く場合は Nadie viene. と no は付けない。",
+      "es": "Nadie indica ninguna persona."
+    },
+    "etymology": {
+      "ja": "ラテン語 nati（生まれた者たち）から「人々」を経て否定に転じた。イタリア語 nessuno は ne ipse unus（その一人すら〜ない）由来で成り立ちが違う。西 nadie／伊 nessuno と対で覚える。",
+      "es": "Nadie indica ninguna persona."
+    },
+    "minimal": [
+      {
+        "word": "nadie",
+        "ja": "誰も〜ない",
+        "es": "誰も〜ない"
+      },
+      {
+        "word": "alguien",
+        "ja": "誰か",
+        "es": "誰か"
+      },
+      {
+        "word": "todo el mundo",
+        "ja": "みんな",
+        "es": "みんな"
+      }
+    ],
+    "synonyms": [
+      "ninguna persona"
+    ],
+    "equivalents": {
+      "en": [
+        "nobody"
+      ],
+      "de": [
+        "niemand"
+      ],
+      "fr": [
+        "personne"
+      ],
+      "it": [
+        "nessuno"
+      ],
+      "pt": [
+        "ninguém"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "no hay nadie",
+        "ja": "誰もいない"
+      },
+      {
+        "es": "nadie sabe",
+        "ja": "誰も知らない"
+      }
+    ],
+    "examples": [
+      {
+        "es": "No hay nadie en la oficina.",
+        "ja": "オフィスには誰もいません。"
+      },
+      {
+        "es": "Nadie sabe la respuesta.",
+        "ja": "誰も答えを知りません。"
+      }
+    ]
+  }
+]

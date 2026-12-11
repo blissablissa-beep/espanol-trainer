@@ -2657,7 +2657,8 @@
         "es": "sustantivo"
       },
       "gender": "feminine",
-      "plural": "aguas"
+      "plural": "aguas",
+      "article": "el"
     },
     "usage": {
       "register": [
