@@ -1,0 +1,4097 @@
+[
+  {
+    "id": "pueblo",
+    "sid": "2026-00441",
+    "word": "pueblo",
+    "ipa": "/ˈpweβlo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "pueblos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "村、町、人々、民衆"
+      ],
+      "es": [
+        "Localidad pequeña; también el conjunto de habitantes de un lugar."
+      ]
+    },
+    "nuance": {
+      "ja": "「村」と「人々」の両義が要。un pueblo pequeño＝小さな村、el pueblo español＝スペインの人々。ciudad（都市）より小さい集落。",
+      "es": "Significa aldea y también gente: un pueblo pequeño; el pueblo español."
+    },
+    "etymology": {
+      "ja": "ラテン語 populus（民衆）から。イタリア語 popolo は「人々」専用で「村」は paese と語が分かれる。西 pueblo が村と民衆を一語で担う点がずれ。",
+      "es": "Del latín populus. El italiano popolo es solo «gente»; «aldea» es paese."
+    },
+    "minimal": [
+      {
+        "word": "pueblo",
+        "ja": "村・人々",
+        "es": "村・人々"
+      },
+      {
+        "word": "ciudad",
+        "ja": "都市",
+        "es": "都市"
+      },
+      {
+        "word": "gente",
+        "ja": "人々",
+        "es": "人々"
+      }
+    ],
+    "synonyms": [
+      "aldea",
+      "localidad"
+    ],
+    "equivalents": {
+      "en": [
+        "village",
+        "people"
+      ],
+      "de": [
+        "Dorf",
+        "Volk"
+      ],
+      "fr": [
+        "village",
+        "peuple"
+      ],
+      "it": [
+        "paese",
+        "popolo"
+      ],
+      "pt": [
+        "povo",
+        "aldeia"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un pueblo pequeño",
+        "ja": "小さな村"
+      },
+      {
+        "es": "la gente del pueblo",
+        "ja": "村の人々"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Cuando era niño, vivía en un pueblo pequeño.",
+        "ja": "子供の頃、小さな村に住んでいました。"
+      },
+      {
+        "es": "Todo el pueblo salió a la plaza.",
+        "ja": "村中の人が広場に出てきました。"
+      }
+    ]
+  },
+  {
+    "id": "viejo",
+    "sid": "2026-00442",
+    "word": "viejo",
+    "ipa": "/ˈbje.xo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "viejo/vieja, viejos/viejas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "古い、年老いた"
+      ],
+      "es": [
+        "De mucha edad o usado durante mucho tiempo."
+      ]
+    },
+    "nuance": {
+      "ja": "名詞の後 un coche viejo＝古い車、人の前 un viejo amigo＝旧友（長年の友）。人にはややぶっきらぼうで mayor が丁寧。antiguo との対比も重要。",
+      "es": "Tras el sustantivo, usado; antepuesto a persona, de mucho tiempo: un viejo amigo."
+    },
+    "etymology": {
+      "ja": "ラテン語 vetulus（少し古い）から音が大きく変わった形。イタリア語 vecchio と同語源だが形が離れ、初見では見抜きにくい。",
+      "es": "Del latín vetulus, como el italiano vecchio, aunque la forma se ha alejado mucho."
+    },
+    "minimal": [
+      {
+        "word": "viejo",
+        "ja": "古い・年老いた",
+        "es": "古い・年老いた"
+      },
+      {
+        "word": "nuevo",
+        "ja": "新しい",
+        "es": "新しい"
+      },
+      {
+        "word": "antiguo",
+        "ja": "昔の・旧〜",
+        "es": "昔の・旧〜"
+      }
+    ],
+    "synonyms": [
+      "anciano",
+      "usado"
+    ],
+    "equivalents": {
+      "en": [
+        "old"
+      ],
+      "de": [
+        "alt"
+      ],
+      "fr": [
+        "vieux"
+      ],
+      "it": [
+        "vecchio"
+      ],
+      "pt": [
+        "velho"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un coche viejo",
+        "ja": "古い車"
+      },
+      {
+        "es": "un viejo amigo",
+        "ja": "旧友"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Fui a la escuela vieja de mi pueblo.",
+        "ja": "村の古い学校へ行きました。"
+      },
+      {
+        "es": "Este libro es muy viejo.",
+        "ja": "この本はとても古いです。"
+      }
+    ]
+  },
+  {
+    "id": "reconocer",
+    "sid": "2026-00443",
+    "word": "reconocer",
+    "ipa": "/re.ko.noˈθeɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "reconocido",
+      "gerundPresent": "reconociendo",
+      "pattern": "reconocer + algo / a + persona"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "認める、見分ける、気づく"
+      ],
+      "es": [
+        "Admitir algo; identificar a una persona o cosa conocida."
+      ]
+    },
+    "nuance": {
+      "ja": "現在 yo だけ -zco：reconozco。conocer と同じ型。点過去は規則的 reconoció。reconocer que…＝〜だと認める。",
+      "es": "Presente irregular en yo: reconozco, como conocer."
+    },
+    "etymology": {
+      "ja": "re-＋conocer。conocer はラテン語 cognoscere からで、イタリア語 conoscere と同語源。西の -zco は conocer 型の現在語幹の名残。",
+      "es": "De re- y conocer, del latín cognoscere, como el italiano conoscere."
+    },
+    "minimal": [
+      {
+        "word": "reconocer",
+        "ja": "認める・見分ける",
+        "es": "認める・見分ける"
+      },
+      {
+        "word": "conocer",
+        "ja": "知っている・知り合う",
+        "es": "知っている・知り合う"
+      }
+    ],
+    "synonyms": [
+      "admitir",
+      "identificar"
+    ],
+    "equivalents": {
+      "en": [
+        "to recognize",
+        "to admit"
+      ],
+      "de": [
+        "anerkennen",
+        "erkennen"
+      ],
+      "fr": [
+        "reconnaître"
+      ],
+      "it": [
+        "riconoscere"
+      ],
+      "pt": [
+        "reconhecer"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "reconocer a una persona",
+        "ja": "人を見分ける"
+      },
+      {
+        "es": "reconocer un error",
+        "ja": "誤りを認める"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi antigua profesora me reconoció enseguida.",
+        "ja": "昔の先生はすぐに私だと分かりました。"
+      },
+      {
+        "es": "Reconozco que es difícil.",
+        "ja": "難しいと認めます。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "reconozco",
+          "reconoces",
+          "reconoce",
+          "reconocemos",
+          "reconocéis",
+          "reconocen"
+        ],
+        "Pretérito indefinido": [
+          "reconocí",
+          "reconociste",
+          "reconoció",
+          "reconocimos",
+          "reconocisteis",
+          "reconocieron"
+        ],
+        "Futuro simple": [
+          "reconoceré",
+          "reconocerás",
+          "reconocerá",
+          "reconoceremos",
+          "reconoceréis",
+          "reconocerán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "reconozca",
+          "reconozcas",
+          "reconozca",
+          "reconozcamos",
+          "reconozcáis",
+          "reconozcan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "crecer",
+    "sid": "2026-00444",
+    "word": "crecer",
+    "ipa": "/kɾeˈθeɾ/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "crecido",
+      "gerundPresent": "creciendo",
+      "pattern": "crecer (intransitivo)"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "育つ、成長する、増える"
+      ],
+      "es": [
+        "Aumentar de tamaño o de edad; hacerse mayor."
+      ]
+    },
+    "nuance": {
+      "ja": "現在 yo だけ -zco：crezco。¡Has crecido mucho!＝大きくなったね（今の姿につながるので現在完了）。criar（育てる・他動詞）と区別。",
+      "es": "Yo irregular: crezco. ¡Has crecido mucho! expresa un resultado presente."
+    },
+    "etymology": {
+      "ja": "ラテン語 crescere から。イタリア語 crescere と同語源で意味も同じ。西は現在一人称に -zc- が入る点だけが違う。",
+      "es": "Del latín crescere, como el italiano crescere."
+    },
+    "minimal": [
+      {
+        "word": "crecer",
+        "ja": "育つ",
+        "es": "育つ"
+      },
+      {
+        "word": "criar",
+        "ja": "育てる",
+        "es": "育てる"
+      }
+    ],
+    "synonyms": [
+      "aumentar",
+      "desarrollarse"
+    ],
+    "equivalents": {
+      "en": [
+        "to grow"
+      ],
+      "de": [
+        "wachsen"
+      ],
+      "fr": [
+        "grandir",
+        "croître"
+      ],
+      "it": [
+        "crescere"
+      ],
+      "pt": [
+        "crescer"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "crecer mucho",
+        "ja": "大きく育つ"
+      },
+      {
+        "es": "crecer en un pueblo",
+        "ja": "村で育つ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¡Has crecido mucho!",
+        "ja": "大きくなったね！"
+      },
+      {
+        "es": "Los niños crecen rápido.",
+        "ja": "子供は早く育ちます。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "crezco",
+          "creces",
+          "crece",
+          "crecemos",
+          "crecéis",
+          "crecen"
+        ],
+        "Pretérito indefinido": [
+          "crecí",
+          "creciste",
+          "creció",
+          "crecimos",
+          "crecisteis",
+          "crecieron"
+        ],
+        "Futuro simple": [
+          "creceré",
+          "crecerás",
+          "crecerá",
+          "creceremos",
+          "creceréis",
+          "crecerán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "crezca",
+          "crezcas",
+          "crezca",
+          "crezcamos",
+          "crezcáis",
+          "crezcan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "pasear",
+    "sid": "2026-00445",
+    "word": "pasear",
+    "ipa": "/pa.seˈaɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "paseado",
+      "gerundPresent": "paseando",
+      "pattern": "pasear por + lugar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "散歩する、散策する"
+      ],
+      "es": [
+        "Caminar por placer, sin prisa."
+      ]
+    },
+    "nuance": {
+      "ja": "pasear por las calles＝通りを散策する（por は経路）。dar un paseo とも言う。再帰 pasearse も同じ意味でよく使う。",
+      "es": "Pasear por expresa el recorrido: pasear por las calles."
+    },
+    "etymology": {
+      "ja": "paso（歩み）から派生。イタリア語 passeggiare と同系統（passo 由来）で、音の対応が分かりやすい。",
+      "es": "Derivado de paso, como el italiano passeggiare."
+    },
+    "minimal": [
+      {
+        "word": "pasear",
+        "ja": "散歩する",
+        "es": "散歩する"
+      },
+      {
+        "word": "caminar",
+        "ja": "歩く",
+        "es": "歩く"
+      }
+    ],
+    "synonyms": [
+      "dar un paseo",
+      "andar"
+    ],
+    "equivalents": {
+      "en": [
+        "to stroll",
+        "to walk"
+      ],
+      "de": [
+        "spazieren gehen"
+      ],
+      "fr": [
+        "se promener"
+      ],
+      "it": [
+        "passeggiare"
+      ],
+      "pt": [
+        "passear"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pasear por el parque",
+        "ja": "公園を散歩する"
+      },
+      {
+        "es": "dar un paseo",
+        "ja": "散歩する"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hoy he paseado por las calles del pueblo.",
+        "ja": "今日は村の通りを散策しました。"
+      },
+      {
+        "es": "Paseamos por el río los domingos.",
+        "ja": "日曜日に川沿いを散歩します。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "paseo",
+          "paseas",
+          "pasea",
+          "paseamos",
+          "paseáis",
+          "pasean"
+        ],
+        "Pretérito indefinido": [
+          "paseé",
+          "paseaste",
+          "paseó",
+          "paseamos",
+          "paseasteis",
+          "pasearon"
+        ],
+        "Futuro simple": [
+          "pasearé",
+          "pasearás",
+          "paseará",
+          "pasearemos",
+          "pasearéis",
+          "pasearán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "pasee",
+          "pasees",
+          "pasee",
+          "paseemos",
+          "paseéis",
+          "paseen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "antiguo",
+    "sid": "2026-00446",
+    "word": "antiguo",
+    "ipa": "/anˈti.ɣwo/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "antiguo/antigua, antiguos/antiguas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "昔の、旧〜、古代の"
+      ],
+      "es": [
+        "De hace mucho tiempo; anterior en un cargo o relación."
+      ]
+    },
+    "nuance": {
+      "ja": "名詞の前 mi antigua profesora＝昔の（元）先生、名詞の後 una casa antigua＝古い家。viejo（古びた・年老いた）との使い分けが要。",
+      "es": "Antepuesto: anterior (mi antigua profesora); pospuesto: de otra época."
+    },
+    "etymology": {
+      "ja": "ラテン語 antiquus から。イタリア語 antico と同語源。西は名詞前置で「元〜」の意味が強く出る。",
+      "es": "Del latín antiquus, como el italiano antico."
+    },
+    "minimal": [
+      {
+        "word": "antiguo",
+        "ja": "昔の・旧〜",
+        "es": "昔の・旧〜"
+      },
+      {
+        "word": "viejo",
+        "ja": "古い・年老いた",
+        "es": "古い・年老いた"
+      },
+      {
+        "word": "nuevo",
+        "ja": "新しい",
+        "es": "新しい"
+      }
+    ],
+    "synonyms": [
+      "viejo",
+      "anterior"
+    ],
+    "equivalents": {
+      "en": [
+        "former",
+        "ancient",
+        "old"
+      ],
+      "de": [
+        "ehemalig",
+        "antik"
+      ],
+      "fr": [
+        "ancien"
+      ],
+      "it": [
+        "antico",
+        "ex-"
+      ],
+      "pt": [
+        "antigo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi antigua profesora",
+        "ja": "昔の先生"
+      },
+      {
+        "es": "la Roma antigua",
+        "ja": "古代ローマ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Vi a mi antigua profesora ayer.",
+        "ja": "昨日、昔の先生に会いました。"
+      },
+      {
+        "es": "Es un edificio muy antiguo.",
+        "ja": "とても古い建物です。"
+      }
+    ]
+  },
+  {
+    "id": "enseguida",
+    "sid": "2026-00447",
+    "word": "enseguida",
+    "ipa": "/en.seˈɣi.ða/",
+    "level": "A2",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adverb",
+      "label": {
+        "ja": "副詞",
+        "es": "adverbio"
+      }
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "すぐに、直ちに"
+      ],
+      "es": [
+        "Inmediatamente, sin tardar."
+      ]
+    },
+    "nuance": {
+      "ja": "en seguida と2語でも書ける。pronto（まもなく）より即時性が強い。¡Enseguida vuelvo!＝すぐ戻る。",
+      "es": "También se escribe en seguida; más inmediato que pronto."
+    },
+    "etymology": {
+      "ja": "en seguida（続いて）の一語化。イタリア語 subito とは語が違い、語源からは推測しにくい副詞。",
+      "es": "De en seguida. No se corresponde en forma con el italiano subito."
+    },
+    "minimal": [
+      {
+        "word": "enseguida",
+        "ja": "すぐに",
+        "es": "すぐに"
+      },
+      {
+        "word": "pronto",
+        "ja": "まもなく",
+        "es": "まもなく"
+      },
+      {
+        "word": "ahora",
+        "ja": "今",
+        "es": "今"
+      }
+    ],
+    "synonyms": [
+      "inmediatamente",
+      "al momento"
+    ],
+    "equivalents": {
+      "en": [
+        "right away",
+        "at once"
+      ],
+      "de": [
+        "sofort",
+        "gleich"
+      ],
+      "fr": [
+        "tout de suite"
+      ],
+      "it": [
+        "subito"
+      ],
+      "pt": [
+        "logo",
+        "imediatamente"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "volver enseguida",
+        "ja": "すぐ戻る"
+      },
+      {
+        "es": "enseguida lo hago",
+        "ja": "すぐやります"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Me reconoció enseguida.",
+        "ja": "すぐに私だと分かりました。"
+      },
+      {
+        "es": "Enseguida te llamo.",
+        "ja": "すぐ電話するね。"
+      }
+    ]
+  },
+  {
+    "id": "malo",
+    "sid": "2026-00448",
+    "word": "malo",
+    "ipa": "/ˈmalo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "malo/mala, plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "悪い、下手な"
+      ],
+      "es": [
+        "De mala calidad; que hace daño."
+      ]
+    },
+    "nuance": {
+      "ja": "男性名詞の前で mal に縮む：un mal día。estar malo＝具合が悪い／腐っている。bueno の対。",
+      "es": "Ante sustantivo masculino se apocopa: un mal día. Estar malo es estar enfermo."
+    },
+    "etymology": {
+      "ja": "ラテン語 malus から。イタリア語 cattivo が日常語で、malo と同形の伊語はほぼ使われない点がずれ。",
+      "es": "Del latín malus; el italiano corriente es cattivo."
+    },
+    "minimal": [
+      {
+        "word": "malo",
+        "ja": "悪い",
+        "es": "悪い"
+      },
+      {
+        "word": "bueno",
+        "ja": "よい",
+        "es": "よい"
+      }
+    ],
+    "synonyms": [
+      "pésimo",
+      "enfermo"
+    ],
+    "equivalents": {
+      "en": [
+        "bad"
+      ],
+      "de": [
+        "schlecht",
+        "schlimm"
+      ],
+      "fr": [
+        "mauvais"
+      ],
+      "it": [
+        "cattivo"
+      ],
+      "pt": [
+        "mau"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un mal día",
+        "ja": "悪い日"
+      },
+      {
+        "es": "estar malo",
+        "ja": "具合が悪い"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hoy hace mal tiempo.",
+        "ja": "今日は天気が悪いです。"
+      },
+      {
+        "es": "No es un mal libro.",
+        "ja": "悪い本ではありません。"
+      }
+    ]
+  },
+  {
+    "id": "nuevo",
+    "sid": "2026-00449",
+    "word": "nuevo",
+    "ipa": "/ˈnweβo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "nuevo/nueva, plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "新しい"
+      ],
+      "es": [
+        "Recién hecho o comprado; que aparece por primera vez."
+      ]
+    },
+    "nuance": {
+      "ja": "名詞の前 un nuevo libro＝別の新しい本、後 un libro nuevo＝新品の本。de nuevo＝再び。",
+      "es": "Antepuesto puede ser «otro»; pospuesto, recién hecho. De nuevo: otra vez."
+    },
+    "etymology": {
+      "ja": "ラテン語 novus から。イタリア語 nuovo と同語源で、二重母音 ue/uo の対応が見える。",
+      "es": "Del latín novus, como el italiano nuovo."
+    },
+    "minimal": [
+      {
+        "word": "nuevo",
+        "ja": "新しい",
+        "es": "新しい"
+      },
+      {
+        "word": "viejo",
+        "ja": "古い",
+        "es": "古い"
+      }
+    ],
+    "synonyms": [
+      "reciente"
+    ],
+    "equivalents": {
+      "en": [
+        "new"
+      ],
+      "de": [
+        "neu"
+      ],
+      "fr": [
+        "nouveau"
+      ],
+      "it": [
+        "nuovo"
+      ],
+      "pt": [
+        "novo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un coche nuevo",
+        "ja": "新しい車"
+      },
+      {
+        "es": "de nuevo",
+        "ja": "再び"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo un teléfono nuevo.",
+        "ja": "新しい電話を持っています。"
+      },
+      {
+        "es": "¿Qué hay de nuevo?",
+        "ja": "何か新しいことは？"
+      }
+    ]
+  },
+  {
+    "id": "bonito",
+    "sid": "2026-00450",
+    "word": "bonito",
+    "ipa": "/boˈnito/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "bonito/bonita, plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "きれいな、かわいい、素敵な"
+      ],
+      "es": [
+        "Agradable a la vista; lindo."
+      ]
+    },
+    "nuance": {
+      "ja": "guapo（人の顔立ち）より広く物・景色・話にも使う。¡Qué bonito! は定番の感嘆。",
+      "es": "Más amplio que guapo; sirve para cosas y paisajes."
+    },
+    "etymology": {
+      "ja": "bueno の指小形 bon- から。イタリア語 bello とは語が違い、bonito は西・葡側の言い方。",
+      "es": "De bueno con sufijo diminutivo; el italiano dice bello."
+    },
+    "minimal": [
+      {
+        "word": "bonito",
+        "ja": "素敵な",
+        "es": "素敵な"
+      },
+      {
+        "word": "guapo",
+        "ja": "ハンサムな・美人な",
+        "es": "ハンサムな・美人な"
+      },
+      {
+        "word": "feo",
+        "ja": "醜い",
+        "es": "醜い"
+      }
+    ],
+    "synonyms": [
+      "lindo",
+      "hermoso"
+    ],
+    "equivalents": {
+      "en": [
+        "pretty",
+        "nice"
+      ],
+      "de": [
+        "hübsch",
+        "schön"
+      ],
+      "fr": [
+        "joli"
+      ],
+      "it": [
+        "bello",
+        "carino"
+      ],
+      "pt": [
+        "bonito"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un pueblo bonito",
+        "ja": "素敵な村"
+      },
+      {
+        "es": "¡qué bonito!",
+        "ja": "なんて素敵！"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Es un pueblo muy bonito.",
+        "ja": "とても素敵な村です。"
+      },
+      {
+        "es": "¡Qué bonito día!",
+        "ja": "なんて良い日でしょう！"
+      }
+    ]
+  },
+  {
+    "id": "mucho",
+    "sid": "2026-00451",
+    "word": "mucho",
+    "ipa": "/ˈmutʃo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "mucho/mucha, plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "多くの、たくさん（の）"
+      ],
+      "es": [
+        "Gran cantidad de algo."
+      ]
+    },
+    "nuance": {
+      "ja": "名詞の前では形容詞 muchos libros、動詞の後では副詞 trabajo mucho。muy（形容詞・副詞を修飾）との分担が最重要：muy grande / mucho dinero。",
+      "es": "Adjetivo ante sustantivo y adverbio tras el verbo; muy modifica adjetivos."
+    },
+    "etymology": {
+      "ja": "ラテン語 multus から。イタリア語 molto 一語が mucho と muy の両方を担うため、ここが最大のずれ。",
+      "es": "Del latín multus; el italiano molto cubre mucho y muy."
+    },
+    "minimal": [
+      {
+        "word": "mucho",
+        "ja": "たくさん",
+        "es": "たくさん"
+      },
+      {
+        "word": "muy",
+        "ja": "とても",
+        "es": "とても"
+      },
+      {
+        "word": "poco",
+        "ja": "少し",
+        "es": "少し"
+      }
+    ],
+    "synonyms": [
+      "bastante"
+    ],
+    "equivalents": {
+      "en": [
+        "much",
+        "many"
+      ],
+      "de": [
+        "viel",
+        "viele"
+      ],
+      "fr": [
+        "beaucoup"
+      ],
+      "it": [
+        "molto"
+      ],
+      "pt": [
+        "muito"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mucho dinero",
+        "ja": "たくさんのお金"
+      },
+      {
+        "es": "muchas gracias",
+        "ja": "どうもありがとう"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo muchos libros.",
+        "ja": "本をたくさん持っています。"
+      },
+      {
+        "es": "Trabajo mucho esta semana.",
+        "ja": "今週はたくさん働いています。"
+      }
+    ]
+  },
+  {
+    "id": "poco",
+    "sid": "2026-00452",
+    "word": "poco",
+    "ipa": "/ˈpoko/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "poco/poca, plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "少しの、ほとんど〜ない"
+      ],
+      "es": [
+        "Pequeña cantidad de algo."
+      ]
+    },
+    "nuance": {
+      "ja": "poco dinero＝少しのお金、un poco de agua＝少しの水。poco a poco＝少しずつ。mucho の対。",
+      "es": "Un poco de + sustantivo; poco a poco, gradualmente."
+    },
+    "etymology": {
+      "ja": "ラテン語 paucus から。イタリア語 poco と同語源で形も近い。",
+      "es": "Del latín paucus, como el italiano poco."
+    },
+    "minimal": [
+      {
+        "word": "poco",
+        "ja": "少し",
+        "es": "少し"
+      },
+      {
+        "word": "mucho",
+        "ja": "たくさん",
+        "es": "たくさん"
+      }
+    ],
+    "synonyms": [
+      "escaso"
+    ],
+    "equivalents": {
+      "en": [
+        "little",
+        "few"
+      ],
+      "de": [
+        "wenig"
+      ],
+      "fr": [
+        "peu"
+      ],
+      "it": [
+        "poco"
+      ],
+      "pt": [
+        "pouco"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un poco de agua",
+        "ja": "少しの水"
+      },
+      {
+        "es": "poco a poco",
+        "ja": "少しずつ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quiero un poco de queso.",
+        "ja": "チーズを少しください。"
+      },
+      {
+        "es": "Tengo poco tiempo hoy.",
+        "ja": "今日は時間が少ししかありません。"
+      }
+    ]
+  },
+  {
+    "id": "importante",
+    "sid": "2026-00453",
+    "word": "importante",
+    "ipa": "/im.poɾˈtan.te/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "sin variación de género; plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "重要な、大切な"
+      ],
+      "es": [
+        "Que tiene mucho valor o interés."
+      ]
+    },
+    "nuance": {
+      "ja": "es importante + 不定詞／que＋接続法。性変化なし、複数 importantes。",
+      "es": "Es importante + infinitivo; sin variación de género."
+    },
+    "etymology": {
+      "ja": "importar の現在分詞から。イタリア語 importante と同語源・同形に近い。",
+      "es": "De importar, como el italiano importante."
+    },
+    "minimal": [
+      {
+        "word": "importante",
+        "ja": "重要な",
+        "es": "重要な"
+      },
+      {
+        "word": "necesario",
+        "ja": "必要な",
+        "es": "必要な"
+      }
+    ],
+    "synonyms": [
+      "esencial"
+    ],
+    "equivalents": {
+      "en": [
+        "important"
+      ],
+      "de": [
+        "wichtig"
+      ],
+      "fr": [
+        "important"
+      ],
+      "it": [
+        "importante"
+      ],
+      "pt": [
+        "importante"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "una persona importante",
+        "ja": "重要な人物"
+      },
+      {
+        "es": "es importante estudiar",
+        "ja": "勉強することが大切だ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Es importante dormir bien.",
+        "ja": "よく眠ることが大切です。"
+      },
+      {
+        "es": "Es una ciudad importante.",
+        "ja": "重要な都市です。"
+      }
+    ]
+  },
+  {
+    "id": "diferente",
+    "sid": "2026-00454",
+    "word": "diferente",
+    "ipa": "/di.feˈɾen.te/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "sin variación de género; plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "違う、異なる"
+      ],
+      "es": [
+        "Que no es igual a otro."
+      ]
+    },
+    "nuance": {
+      "ja": "diferente de/a〜＝〜と違う。性変化なし。mismo（同じ）の対。",
+      "es": "Diferente de o a; contrario de mismo."
+    },
+    "etymology": {
+      "ja": "ラテン語 differens から。イタリア語 differente / diverso と同系統。",
+      "es": "Del latín differens, como el italiano differente."
+    },
+    "minimal": [
+      {
+        "word": "diferente",
+        "ja": "違う",
+        "es": "違う"
+      },
+      {
+        "word": "mismo",
+        "ja": "同じ",
+        "es": "同じ"
+      }
+    ],
+    "synonyms": [
+      "distinto",
+      "diverso"
+    ],
+    "equivalents": {
+      "en": [
+        "different"
+      ],
+      "de": [
+        "anders",
+        "verschieden"
+      ],
+      "fr": [
+        "différent"
+      ],
+      "it": [
+        "differente",
+        "diverso"
+      ],
+      "pt": [
+        "diferente"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "diferente de mí",
+        "ja": "私とは違う"
+      },
+      {
+        "es": "cosas diferentes",
+        "ja": "違うもの"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Este pueblo es diferente de la ciudad.",
+        "ja": "この村は都市とは違います。"
+      },
+      {
+        "es": "Tenemos gustos diferentes.",
+        "ja": "私たちは好みが違います。"
+      }
+    ]
+  },
+  {
+    "id": "posible",
+    "sid": "2026-00455",
+    "word": "posible",
+    "ipa": "/poˈsi.βle/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "sin variación de género; plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "可能な、ありうる"
+      ],
+      "es": [
+        "Que puede ocurrir o hacerse."
+      ]
+    },
+    "nuance": {
+      "ja": "es posible que＋接続法、lo antes posible＝できるだけ早く。性変化なし。",
+      "es": "Es posible que + subjuntivo; lo antes posible."
+    },
+    "etymology": {
+      "ja": "ラテン語 possibilis から。イタリア語 possibile と同語源。",
+      "es": "Del latín possibilis, como el italiano possibile."
+    },
+    "minimal": [
+      {
+        "word": "posible",
+        "ja": "可能な",
+        "es": "可能な"
+      },
+      {
+        "word": "imposible",
+        "ja": "不可能な",
+        "es": "不可能な"
+      }
+    ],
+    "synonyms": [
+      "probable"
+    ],
+    "equivalents": {
+      "en": [
+        "possible"
+      ],
+      "de": [
+        "möglich"
+      ],
+      "fr": [
+        "possible"
+      ],
+      "it": [
+        "possibile"
+      ],
+      "pt": [
+        "possível"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "es posible",
+        "ja": "可能だ"
+      },
+      {
+        "es": "lo antes posible",
+        "ja": "できるだけ早く"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Es posible pagar con tarjeta?",
+        "ja": "カードで払えますか。"
+      },
+      {
+        "es": "Ven lo antes posible.",
+        "ja": "できるだけ早く来てね。"
+      }
+    ]
+  },
+  {
+    "id": "necesario",
+    "sid": "2026-00456",
+    "word": "necesario",
+    "ipa": "/ne.θeˈsa.ɾjo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "necesario/necesaria, plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "必要な"
+      ],
+      "es": [
+        "Que hace falta; imprescindible."
+      ]
+    },
+    "nuance": {
+      "ja": "es necesario + 不定詞。necesitar（必要とする）とセットで覚える。",
+      "es": "Es necesario + infinitivo; de la familia de necesitar."
+    },
+    "etymology": {
+      "ja": "ラテン語 necessarius から。イタリア語 necessario と同語源。",
+      "es": "Del latín necessarius, como el italiano necessario."
+    },
+    "minimal": [
+      {
+        "word": "necesario",
+        "ja": "必要な",
+        "es": "必要な"
+      },
+      {
+        "word": "importante",
+        "ja": "重要な",
+        "es": "重要な"
+      }
+    ],
+    "synonyms": [
+      "imprescindible"
+    ],
+    "equivalents": {
+      "en": [
+        "necessary"
+      ],
+      "de": [
+        "nötig",
+        "notwendig"
+      ],
+      "fr": [
+        "nécessaire"
+      ],
+      "it": [
+        "necessario"
+      ],
+      "pt": [
+        "necessário"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "es necesario estudiar",
+        "ja": "勉強する必要がある"
+      },
+      {
+        "es": "lo necesario",
+        "ja": "必要なもの"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Es necesario comprar pan.",
+        "ja": "パンを買う必要があります。"
+      },
+      {
+        "es": "No es necesario venir hoy.",
+        "ja": "今日来る必要はありません。"
+      }
+    ]
+  },
+  {
+    "id": "limpio",
+    "sid": "2026-00457",
+    "word": "limpio",
+    "ipa": "/ˈlim.pjo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "limpio/limpia, plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "きれいな、清潔な"
+      ],
+      "es": [
+        "Sin suciedad."
+      ]
+    },
+    "nuance": {
+      "ja": "limpiar（掃除する）の形容詞。sucio の対。en limpio＝清書して、という慣用もある。",
+      "es": "De limpiar; contrario de sucio."
+    },
+    "etymology": {
+      "ja": "ラテン語 limpidus（澄んだ）から。イタリア語 pulito とは語が違い、limpido は「澄んだ」の意味に寄る。",
+      "es": "Del latín limpidus; el italiano corriente es pulito."
+    },
+    "minimal": [
+      {
+        "word": "limpio",
+        "ja": "清潔な",
+        "es": "清潔な"
+      },
+      {
+        "word": "sucio",
+        "ja": "汚い",
+        "es": "汚い"
+      }
+    ],
+    "synonyms": [
+      "aseado"
+    ],
+    "equivalents": {
+      "en": [
+        "clean"
+      ],
+      "de": [
+        "sauber"
+      ],
+      "fr": [
+        "propre"
+      ],
+      "it": [
+        "pulito"
+      ],
+      "pt": [
+        "limpo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "una casa limpia",
+        "ja": "きれいな家"
+      },
+      {
+        "es": "manos limpias",
+        "ja": "きれいな手"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La cocina está limpia.",
+        "ja": "台所はきれいです。"
+      },
+      {
+        "es": "Quiero una toalla limpia.",
+        "ja": "きれいなタオルがほしいです。"
+      }
+    ]
+  },
+  {
+    "id": "sucio",
+    "sid": "2026-00458",
+    "word": "sucio",
+    "ipa": "/ˈsu.θjo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "sucio/sucia, plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "汚い、汚れた"
+      ],
+      "es": [
+        "Con suciedad o manchas."
+      ]
+    },
+    "nuance": {
+      "ja": "limpio の対。ensuciar＝汚す。比喩で juego sucio＝不正なやり方。",
+      "es": "Contrario de limpio; juego sucio es trampa."
+    },
+    "etymology": {
+      "ja": "ラテン語 sucidus（汁気のある）から。イタリア語 sporco とは全く違う語で、推測しにくい。",
+      "es": "Del latín sucidus; el italiano dice sporco."
+    },
+    "minimal": [
+      {
+        "word": "sucio",
+        "ja": "汚い",
+        "es": "汚い"
+      },
+      {
+        "word": "limpio",
+        "ja": "清潔な",
+        "es": "清潔な"
+      }
+    ],
+    "synonyms": [
+      "manchado"
+    ],
+    "equivalents": {
+      "en": [
+        "dirty"
+      ],
+      "de": [
+        "schmutzig"
+      ],
+      "fr": [
+        "sale"
+      ],
+      "it": [
+        "sporco"
+      ],
+      "pt": [
+        "sujo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ropa sucia",
+        "ja": "汚れた服"
+      },
+      {
+        "es": "juego sucio",
+        "ja": "不正なやり方"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El coche está sucio.",
+        "ja": "車が汚れています。"
+      },
+      {
+        "es": "No toques eso, está sucio.",
+        "ja": "触らないで、汚いよ。"
+      }
+    ]
+  },
+  {
+    "id": "vacio",
+    "sid": "2026-00459",
+    "word": "vacío",
+    "ipa": "/baˈθi.o/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "vacío/vacía, plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "空の、空っぽの"
+      ],
+      "es": [
+        "Sin contenido; desocupado."
+      ]
+    },
+    "nuance": {
+      "ja": "lleno（いっぱい）の対。vaso vacío＝空のコップ。アクセント記号は i の母音分離を示す。",
+      "es": "Contrario de lleno; la tilde marca el hiato."
+    },
+    "etymology": {
+      "ja": "ラテン語 vacuus から。イタリア語 vuoto とは語形が離れ、同源と気づきにくい。",
+      "es": "Del latín vacuus; el italiano es vuoto."
+    },
+    "minimal": [
+      {
+        "word": "vacío",
+        "ja": "空の",
+        "es": "空の"
+      },
+      {
+        "word": "lleno",
+        "ja": "いっぱいの",
+        "es": "いっぱいの"
+      }
+    ],
+    "synonyms": [
+      "desocupado"
+    ],
+    "equivalents": {
+      "en": [
+        "empty"
+      ],
+      "de": [
+        "leer"
+      ],
+      "fr": [
+        "vide"
+      ],
+      "it": [
+        "vuoto"
+      ],
+      "pt": [
+        "vazio"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un vaso vacío",
+        "ja": "空のコップ"
+      },
+      {
+        "es": "una casa vacía",
+        "ja": "空き家"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El restaurante está vacío hoy.",
+        "ja": "今日レストランは空いています。"
+      },
+      {
+        "es": "La botella está vacía.",
+        "ja": "瓶は空です。"
+      }
+    ]
+  },
+  {
+    "id": "abierto",
+    "sid": "2026-00460",
+    "word": "abierto",
+    "ipa": "/aˈβjeɾ.to/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "abierto/abierta, plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "開いた、開いている"
+      ],
+      "es": [
+        "Que no está cerrado; en funcionamiento."
+      ]
+    },
+    "nuance": {
+      "ja": "abrir の過去分詞が形容詞化。estar abierto＝開いている（店など）。cerrado の対。",
+      "es": "Participio de abrir usado como adjetivo; estar abierto."
+    },
+    "etymology": {
+      "ja": "abrir（ラテン語 aperire）から。イタリア語 aperto と同語源で、開- の対応が見える。",
+      "es": "De abrir, del latín aperire, como el italiano aperto."
+    },
+    "minimal": [
+      {
+        "word": "abierto",
+        "ja": "開いた",
+        "es": "開いた"
+      },
+      {
+        "word": "cerrado",
+        "ja": "閉じた",
+        "es": "閉じた"
+      }
+    ],
+    "synonyms": [
+      "despejado"
+    ],
+    "equivalents": {
+      "en": [
+        "open"
+      ],
+      "de": [
+        "offen",
+        "geöffnet"
+      ],
+      "fr": [
+        "ouvert"
+      ],
+      "it": [
+        "aperto"
+      ],
+      "pt": [
+        "aberto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "la tienda está abierta",
+        "ja": "店が開いている"
+      },
+      {
+        "es": "puerta abierta",
+        "ja": "開いたドア"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El museo está abierto hoy.",
+        "ja": "今日博物館は開いています。"
+      },
+      {
+        "es": "La ventana está abierta.",
+        "ja": "窓が開いています。"
+      }
+    ]
+  },
+  {
+    "id": "cerrado",
+    "sid": "2026-00461",
+    "word": "cerrado",
+    "ipa": "/θeˈra.ðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "cerrado/cerrada, plural -s"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "閉じた、閉まっている"
+      ],
+      "es": [
+        "Que no está abierto."
+      ]
+    },
+    "nuance": {
+      "ja": "cerrar の過去分詞。estar cerrado＝閉まっている。abierto の対で店の営業表示に頻出。",
+      "es": "Participio de cerrar; estar cerrado."
+    },
+    "etymology": {
+      "ja": "cerrar（ラテン語 serare、錠をかける）から。イタリア語 chiuso とは違う語で、serratura（錠）に痕跡が残る。",
+      "es": "De cerrar, del latín serare; el italiano dice chiuso."
+    },
+    "minimal": [
+      {
+        "word": "cerrado",
+        "ja": "閉じた",
+        "es": "閉じた"
+      },
+      {
+        "word": "abierto",
+        "ja": "開いた",
+        "es": "開いた"
+      }
+    ],
+    "synonyms": [
+      "clausurado"
+    ],
+    "equivalents": {
+      "en": [
+        "closed"
+      ],
+      "de": [
+        "geschlossen"
+      ],
+      "fr": [
+        "fermé"
+      ],
+      "it": [
+        "chiuso"
+      ],
+      "pt": [
+        "fechado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "la tienda está cerrada",
+        "ja": "店が閉まっている"
+      },
+      {
+        "es": "ojos cerrados",
+        "ja": "閉じた目"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El banco está cerrado el domingo.",
+        "ja": "銀行は日曜日閉まっています。"
+      },
+      {
+        "es": "La puerta está cerrada.",
+        "ja": "ドアが閉まっています。"
+      }
+    ]
+  },
+  {
+    "id": "arroz",
+    "sid": "2026-00462",
+    "word": "arroz",
+    "ipa": "/aˈroθ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "arroces"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "米、ご飯、米料理"
+      ],
+      "es": [
+        "Grano blanco que se cocina; plato hecho con él."
+      ]
+    },
+    "nuance": {
+      "ja": "paella の主役。arroz con leche＝ライスプディング。数えられないので通常単数。",
+      "es": "Base de la paella; normalmente incontable."
+    },
+    "etymology": {
+      "ja": "アラビア語 ar-ruzz から。イタリア語 riso とは語源が違い、西はアラビア語経由の形。",
+      "es": "Del árabe ar-ruzz; el italiano riso viene de otra vía."
+    },
+    "minimal": [
+      {
+        "word": "arroz",
+        "ja": "米",
+        "es": "米"
+      },
+      {
+        "word": "pan",
+        "ja": "パン",
+        "es": "パン"
+      }
+    ],
+    "synonyms": [
+      "grano"
+    ],
+    "equivalents": {
+      "en": [
+        "rice"
+      ],
+      "de": [
+        "Reis"
+      ],
+      "fr": [
+        "riz"
+      ],
+      "it": [
+        "riso"
+      ],
+      "pt": [
+        "arroz"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "arroz con pollo",
+        "ja": "鶏肉ご飯"
+      },
+      {
+        "es": "arroz con leche",
+        "ja": "ライスプディング"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quiero arroz con pollo.",
+        "ja": "鶏肉ご飯がほしいです。"
+      },
+      {
+        "es": "El arroz está muy rico.",
+        "ja": "ご飯がとても美味しいです。"
+      }
+    ]
+  },
+  {
+    "id": "huevo",
+    "sid": "2026-00463",
+    "word": "huevo",
+    "ipa": "/ˈweβo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "huevos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "卵"
+      ],
+      "es": [
+        "Alimento de la gallina, blanco y amarillo por dentro."
+      ]
+    },
+    "nuance": {
+      "ja": "huevo frito＝目玉焼き、huevo cocido＝ゆで卵。tortilla は西ではジャガイモ入り卵焼き。",
+      "es": "Huevo frito, huevo cocido; la tortilla española lleva patata."
+    },
+    "etymology": {
+      "ja": "ラテン語 ovum から。イタリア語 uovo と同語源で、語頭 h- は無音、ue は二重母音化。",
+      "es": "Del latín ovum, como el italiano uovo."
+    },
+    "minimal": [
+      {
+        "word": "huevo",
+        "ja": "卵",
+        "es": "卵"
+      },
+      {
+        "word": "pollo",
+        "ja": "鶏",
+        "es": "鶏"
+      }
+    ],
+    "synonyms": [
+      "clara",
+      "yema"
+    ],
+    "equivalents": {
+      "en": [
+        "egg"
+      ],
+      "de": [
+        "Ei"
+      ],
+      "fr": [
+        "œuf"
+      ],
+      "it": [
+        "uovo"
+      ],
+      "pt": [
+        "ovo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "huevo frito",
+        "ja": "目玉焼き"
+      },
+      {
+        "es": "tortilla de patatas",
+        "ja": "スペイン風オムレツ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Desayuno un huevo y pan.",
+        "ja": "朝食に卵とパンを食べます。"
+      },
+      {
+        "es": "Compra huevos en el mercado.",
+        "ja": "市場で卵を買ってね。"
+      }
+    ]
+  },
+  {
+    "id": "queso",
+    "sid": "2026-00464",
+    "word": "queso",
+    "ipa": "/ˈkeso/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "quesos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "チーズ"
+      ],
+      "es": [
+        "Alimento hecho con leche cuajada."
+      ]
+    },
+    "nuance": {
+      "ja": "queso manchego が代表。pan con queso のように数えられない使い方も多い。",
+      "es": "El queso manchego es el más conocido; a menudo incontable."
+    },
+    "etymology": {
+      "ja": "ラテン語 caseus から。イタリア語 formaggio は forma（型）由来で語が全く違い、cacio に古い同源形が残る。",
+      "es": "Del latín caseus; el italiano formaggio viene de forma."
+    },
+    "minimal": [
+      {
+        "word": "queso",
+        "ja": "チーズ",
+        "es": "チーズ"
+      },
+      {
+        "word": "leche",
+        "ja": "牛乳",
+        "es": "牛乳"
+      }
+    ],
+    "synonyms": [
+      "manchego"
+    ],
+    "equivalents": {
+      "en": [
+        "cheese"
+      ],
+      "de": [
+        "Käse"
+      ],
+      "fr": [
+        "fromage"
+      ],
+      "it": [
+        "formaggio"
+      ],
+      "pt": [
+        "queijo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pan con queso",
+        "ja": "チーズパン"
+      },
+      {
+        "es": "queso manchego",
+        "ja": "マンチェゴチーズ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quiero un poco de queso.",
+        "ja": "チーズを少しください。"
+      },
+      {
+        "es": "Este queso es de España.",
+        "ja": "このチーズはスペイン産です。"
+      }
+    ]
+  },
+  {
+    "id": "verdura",
+    "sid": "2026-00465",
+    "word": "verdura",
+    "ipa": "/beɾˈðu.ɾa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "verduras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "野菜"
+      ],
+      "es": [
+        "Plantas comestibles verdes o de colores."
+      ]
+    },
+    "nuance": {
+      "ja": "通常複数 verduras で野菜全般。fruta（果物）と対で覚える。",
+      "es": "Normalmente en plural, verduras; frente a fruta."
+    },
+    "etymology": {
+      "ja": "verde（緑）から派生。イタリア語 verdura と同語源・同形で分かりやすい。",
+      "es": "De verde, como el italiano verdura."
+    },
+    "minimal": [
+      {
+        "word": "verdura",
+        "ja": "野菜",
+        "es": "野菜"
+      },
+      {
+        "word": "fruta",
+        "ja": "果物",
+        "es": "果物"
+      }
+    ],
+    "synonyms": [
+      "hortaliza"
+    ],
+    "equivalents": {
+      "en": [
+        "vegetable"
+      ],
+      "de": [
+        "Gemüse"
+      ],
+      "fr": [
+        "légume"
+      ],
+      "it": [
+        "verdura"
+      ],
+      "pt": [
+        "verdura",
+        "legume"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "verdura fresca",
+        "ja": "新鮮な野菜"
+      },
+      {
+        "es": "sopa de verduras",
+        "ja": "野菜スープ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Como mucha verdura.",
+        "ja": "野菜をたくさん食べます。"
+      },
+      {
+        "es": "La verdura del mercado es fresca.",
+        "ja": "市場の野菜は新鮮です。"
+      }
+    ]
+  },
+  {
+    "id": "te",
+    "sid": "2026-00466",
+    "word": "té",
+    "ipa": "/te/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "tés"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "お茶、紅茶"
+      ],
+      "es": [
+        "Bebida caliente hecha con hojas de té."
+      ]
+    },
+    "nuance": {
+      "ja": "té verde＝緑茶、té con leche＝ミルクティー。te（君を／に、アクセントなし）と区別。",
+      "es": "Té verde, té con leche; no confundir con te, pronombre."
+    },
+    "etymology": {
+      "ja": "中国語茶の南方音から海上交易で。イタリア語 tè と同語源で、アクセント記号の位置だけ違う。",
+      "es": "Del chino cha por vía marítima, como el italiano tè."
+    },
+    "minimal": [
+      {
+        "word": "té",
+        "ja": "お茶",
+        "es": "お茶"
+      },
+      {
+        "word": "café",
+        "ja": "コーヒー",
+        "es": "コーヒー"
+      }
+    ],
+    "synonyms": [
+      "infusión"
+    ],
+    "equivalents": {
+      "en": [
+        "tea"
+      ],
+      "de": [
+        "Tee"
+      ],
+      "fr": [
+        "thé"
+      ],
+      "it": [
+        "tè"
+      ],
+      "pt": [
+        "chá"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "té verde",
+        "ja": "緑茶"
+      },
+      {
+        "es": "una taza de té",
+        "ja": "お茶一杯"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quiero un té con leche.",
+        "ja": "ミルクティーがほしいです。"
+      },
+      {
+        "es": "El té está caliente.",
+        "ja": "お茶が熱いです。"
+      }
+    ]
+  },
+  {
+    "id": "vino",
+    "sid": "2026-00467",
+    "word": "vino",
+    "ipa": "/ˈbino/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "vinos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ワイン"
+      ],
+      "es": [
+        "Bebida alcohólica hecha con uvas."
+      ]
+    },
+    "nuance": {
+      "ja": "vino tinto＝赤、vino blanco＝白、vino rosado＝ロゼ。cerveza と対で注文に頻出。",
+      "es": "Vino tinto, blanco y rosado; pareja de cerveza al pedir."
+    },
+    "etymology": {
+      "ja": "ラテン語 vinum から。イタリア語 vino と同語源・同形。",
+      "es": "Del latín vinum, como el italiano vino."
+    },
+    "minimal": [
+      {
+        "word": "vino",
+        "ja": "ワイン",
+        "es": "ワイン"
+      },
+      {
+        "word": "cerveza",
+        "ja": "ビール",
+        "es": "ビール"
+      }
+    ],
+    "synonyms": [
+      "tinto",
+      "blanco"
+    ],
+    "equivalents": {
+      "en": [
+        "wine"
+      ],
+      "de": [
+        "Wein"
+      ],
+      "fr": [
+        "vin"
+      ],
+      "it": [
+        "vino"
+      ],
+      "pt": [
+        "vinho"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "vino tinto",
+        "ja": "赤ワイン"
+      },
+      {
+        "es": "una copa de vino",
+        "ja": "ワイン一杯"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Una copa de vino tinto, por favor.",
+        "ja": "赤ワインを一杯ください。"
+      },
+      {
+        "es": "Este vino es de La Rioja.",
+        "ja": "このワインはリオハ産です。"
+      }
+    ]
+  },
+  {
+    "id": "cerveza",
+    "sid": "2026-00468",
+    "word": "cerveza",
+    "ipa": "/θeɾˈβe.θa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "cervezas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ビール"
+      ],
+      "es": [
+        "Bebida alcohólica hecha con cebada."
+      ]
+    },
+    "nuance": {
+      "ja": "una cerveza＝ビール一杯と数えられる。caña は小グラスの生ビール。",
+      "es": "Una cerveza es un vaso; caña, vaso pequeño de barril."
+    },
+    "etymology": {
+      "ja": "ラテン語 cerevisia から。イタリア語 birra はゲルマン語経由で語が全く違う。",
+      "es": "Del latín cerevisia; el italiano birra es de origen germánico."
+    },
+    "minimal": [
+      {
+        "word": "cerveza",
+        "ja": "ビール",
+        "es": "ビール"
+      },
+      {
+        "word": "vino",
+        "ja": "ワイン",
+        "es": "ワイン"
+      }
+    ],
+    "synonyms": [
+      "caña"
+    ],
+    "equivalents": {
+      "en": [
+        "beer"
+      ],
+      "de": [
+        "Bier"
+      ],
+      "fr": [
+        "bière"
+      ],
+      "it": [
+        "birra"
+      ],
+      "pt": [
+        "cerveja"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "una cerveza fría",
+        "ja": "冷たいビール"
+      },
+      {
+        "es": "cerveza sin alcohol",
+        "ja": "ノンアルコールビール"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quiero una cerveza, por favor.",
+        "ja": "ビールを一杯ください。"
+      },
+      {
+        "es": "La cerveza está fría.",
+        "ja": "ビールが冷えています。"
+      }
+    ]
+  },
+  {
+    "id": "zumo",
+    "sid": "2026-00469",
+    "word": "zumo",
+    "ipa": "/ˈθumo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "zumos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ジュース（搾りたて）"
+      ],
+      "es": [
+        "Líquido que se saca de la fruta."
+      ]
+    },
+    "nuance": {
+      "ja": "スペインでは zumo de naranja、ラテンアメリカでは jugo が普通。",
+      "es": "En España zumo de naranja; en América, jugo."
+    },
+    "etymology": {
+      "ja": "ギリシャ語 zymos（発酵）系から。イタリア語 succo とは語が違い、推測しにくい。",
+      "es": "De raíz griega; el italiano dice succo."
+    },
+    "minimal": [
+      {
+        "word": "zumo",
+        "ja": "ジュース",
+        "es": "ジュース"
+      },
+      {
+        "word": "fruta",
+        "ja": "果物",
+        "es": "果物"
+      }
+    ],
+    "synonyms": [
+      "jugo"
+    ],
+    "equivalents": {
+      "en": [
+        "juice"
+      ],
+      "de": [
+        "Saft"
+      ],
+      "fr": [
+        "jus"
+      ],
+      "it": [
+        "succo"
+      ],
+      "pt": [
+        "suco"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "zumo de naranja",
+        "ja": "オレンジジュース"
+      },
+      {
+        "es": "zumo natural",
+        "ja": "生搾りジュース"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Desayuno zumo de naranja.",
+        "ja": "朝食にオレンジジュースを飲みます。"
+      },
+      {
+        "es": "¿Tienes zumo de manzana?",
+        "ja": "りんごジュースはありますか。"
+      }
+    ]
+  },
+  {
+    "id": "sopa",
+    "sid": "2026-00470",
+    "word": "sopa",
+    "ipa": "/ˈsopa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "sopas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "スープ"
+      ],
+      "es": [
+        "Comida líquida caliente con verduras o carne."
+      ]
+    },
+    "nuance": {
+      "ja": "sopa de verduras、sopa de pollo。caldo は澄んだスープ・出汁。",
+      "es": "Sopa de verduras, sopa de pollo; caldo es el líquido claro."
+    },
+    "etymology": {
+      "ja": "ゲルマン語系 suppa から。イタリア語 zuppa と同系統で、音の対応が見える。",
+      "es": "De origen germánico, como el italiano zuppa."
+    },
+    "minimal": [
+      {
+        "word": "sopa",
+        "ja": "スープ",
+        "es": "スープ"
+      },
+      {
+        "word": "caldo",
+        "ja": "出汁・澄んだスープ",
+        "es": "出汁・澄んだスープ"
+      }
+    ],
+    "synonyms": [
+      "caldo"
+    ],
+    "equivalents": {
+      "en": [
+        "soup"
+      ],
+      "de": [
+        "Suppe"
+      ],
+      "fr": [
+        "soupe"
+      ],
+      "it": [
+        "zuppa"
+      ],
+      "pt": [
+        "sopa"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "sopa de verduras",
+        "ja": "野菜スープ"
+      },
+      {
+        "es": "sopa caliente",
+        "ja": "熱いスープ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La sopa está caliente.",
+        "ja": "スープが熱いです。"
+      },
+      {
+        "es": "Quiero una sopa de pollo.",
+        "ja": "チキンスープがほしいです。"
+      }
+    ]
+  },
+  {
+    "id": "manzana",
+    "sid": "2026-00471",
+    "word": "manzana",
+    "ipa": "/manˈθana/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "manzanas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "りんご"
+      ],
+      "es": [
+        "Fruta redonda, roja o verde."
+      ]
+    },
+    "nuance": {
+      "ja": "zumo de manzana。manzana は街区の意味もある。",
+      "es": "También significa manzana de casas en una ciudad."
+    },
+    "etymology": {
+      "ja": "ラテン語 mala mattiana（マッティウスのりんご）から。イタリア語 mela とは語が違う。",
+      "es": "Del latín mala mattiana; el italiano dice mela."
+    },
+    "minimal": [
+      {
+        "word": "manzana",
+        "ja": "りんご",
+        "es": "りんご"
+      },
+      {
+        "word": "naranja",
+        "ja": "オレンジ",
+        "es": "オレンジ"
+      }
+    ],
+    "synonyms": [
+      "fruta"
+    ],
+    "equivalents": {
+      "en": [
+        "apple"
+      ],
+      "de": [
+        "Apfel"
+      ],
+      "fr": [
+        "pomme"
+      ],
+      "it": [
+        "mela"
+      ],
+      "pt": [
+        "maçã"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "zumo de manzana",
+        "ja": "りんごジュース"
+      },
+      {
+        "es": "una manzana roja",
+        "ja": "赤いりんご"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Como una manzana cada día.",
+        "ja": "毎日りんごを食べます。"
+      },
+      {
+        "es": "La manzana es dulce.",
+        "ja": "りんごが甘いです。"
+      }
+    ]
+  },
+  {
+    "id": "platano",
+    "sid": "2026-00472",
+    "word": "plátano",
+    "ipa": "/ˈpla.ta.no/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "plátanos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "バナナ"
+      ],
+      "es": [
+        "Fruta amarilla y alargada."
+      ]
+    },
+    "nuance": {
+      "ja": "スペインでは plátano、ラテンアメリカでは banana も。plátano はプラタナスの木の意味もある。",
+      "es": "En España plátano; en América también banana."
+    },
+    "etymology": {
+      "ja": "ラテン語 platanus（プラタナス）から転用。イタリア語 banana とは語が違う。",
+      "es": "Del latín platanus; el italiano dice banana."
+    },
+    "minimal": [
+      {
+        "word": "plátano",
+        "ja": "バナナ",
+        "es": "バナナ"
+      },
+      {
+        "word": "manzana",
+        "ja": "りんご",
+        "es": "りんご"
+      }
+    ],
+    "synonyms": [
+      "banana"
+    ],
+    "equivalents": {
+      "en": [
+        "banana"
+      ],
+      "de": [
+        "Banane"
+      ],
+      "fr": [
+        "banane"
+      ],
+      "it": [
+        "banana"
+      ],
+      "pt": [
+        "banana"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un plátano maduro",
+        "ja": "熟れたバナナ"
+      },
+      {
+        "es": "plátano de Canarias",
+        "ja": "カナリア産バナナ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El niño come un plátano.",
+        "ja": "子供がバナナを食べています。"
+      },
+      {
+        "es": "Los plátanos están maduros.",
+        "ja": "バナナが熟れています。"
+      }
+    ]
+  },
+  {
+    "id": "pollo",
+    "sid": "2026-00473",
+    "word": "pollo",
+    "ipa": "/ˈpo.ʝo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "pollos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "鶏肉、ひよこ・若鶏"
+      ],
+      "es": [
+        "Carne de pollo; ave joven."
+      ]
+    },
+    "nuance": {
+      "ja": "料理では鶏肉、生き物では若鶏。arroz con pollo、pollo asado＝ローストチキン。",
+      "es": "En la cocina, carne; vivo, ave joven. Pollo asado."
+    },
+    "etymology": {
+      "ja": "ラテン語 pullus（若い動物）から。イタリア語 pollo と同語源・同形。",
+      "es": "Del latín pullus, como el italiano pollo."
+    },
+    "minimal": [
+      {
+        "word": "pollo",
+        "ja": "鶏肉",
+        "es": "鶏肉"
+      },
+      {
+        "word": "huevo",
+        "ja": "卵",
+        "es": "卵"
+      }
+    ],
+    "synonyms": [
+      "ave"
+    ],
+    "equivalents": {
+      "en": [
+        "chicken"
+      ],
+      "de": [
+        "Hähnchen",
+        "Huhn"
+      ],
+      "fr": [
+        "poulet"
+      ],
+      "it": [
+        "pollo"
+      ],
+      "pt": [
+        "frango"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "arroz con pollo",
+        "ja": "鶏肉ご飯"
+      },
+      {
+        "es": "pollo asado",
+        "ja": "ローストチキン"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hoy comemos pollo asado.",
+        "ja": "今日はローストチキンを食べます。"
+      },
+      {
+        "es": "La sopa de pollo está rica.",
+        "ja": "チキンスープが美味しいです。"
+      }
+    ]
+  },
+  {
+    "id": "azucar",
+    "sid": "2026-00474",
+    "word": "azúcar",
+    "ipa": "/aˈθu.kaɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "azúcares"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "砂糖"
+      ],
+      "es": [
+        "Sustancia dulce blanca o morena."
+      ]
+    },
+    "nuance": {
+      "ja": "通常男性 el azúcar。sin azúcar＝砂糖なし。数えられない名詞。",
+      "es": "Normalmente masculino: el azúcar, sin azúcar."
+    },
+    "etymology": {
+      "ja": "アラビア語 as-sukkar から。イタリア語 zucchero も同じアラビア語起源で、頭の a- の有無が違う。",
+      "es": "Del árabe as-sukkar, como el italiano zucchero."
+    },
+    "minimal": [
+      {
+        "word": "azúcar",
+        "ja": "砂糖",
+        "es": "砂糖"
+      },
+      {
+        "word": "sal",
+        "ja": "塩",
+        "es": "塩"
+      }
+    ],
+    "synonyms": [
+      "dulce"
+    ],
+    "equivalents": {
+      "en": [
+        "sugar"
+      ],
+      "de": [
+        "Zucker"
+      ],
+      "fr": [
+        "sucre"
+      ],
+      "it": [
+        "zucchero"
+      ],
+      "pt": [
+        "açúcar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "sin azúcar",
+        "ja": "砂糖なし"
+      },
+      {
+        "es": "azúcar moreno",
+        "ja": "ブラウンシュガー"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El café sin azúcar, por favor.",
+        "ja": "コーヒーは砂糖なしでください。"
+      },
+      {
+        "es": "Este té tiene mucho azúcar.",
+        "ja": "このお茶は砂糖が多いです。"
+      }
+    ]
+  },
+  {
+    "id": "sal",
+    "sid": "2026-00475",
+    "word": "sal",
+    "ipa": "/sal/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "sales"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "塩"
+      ],
+      "es": [
+        "Sustancia blanca que da sabor salado."
+      ]
+    },
+    "nuance": {
+      "ja": "女性名詞 la sal。sin sal、echar sal＝塩を振る。salado＝塩辛い。",
+      "es": "Femenino: la sal. Salado es el sabor."
+    },
+    "etymology": {
+      "ja": "ラテン語 sal から。イタリア語 sale と同語源で、西は語尾が落ちた形。",
+      "es": "Del latín sal, como el italiano sale."
+    },
+    "minimal": [
+      {
+        "word": "sal",
+        "ja": "塩",
+        "es": "塩"
+      },
+      {
+        "word": "azúcar",
+        "ja": "砂糖",
+        "es": "砂糖"
+      }
+    ],
+    "synonyms": [
+      "salado"
+    ],
+    "equivalents": {
+      "en": [
+        "salt"
+      ],
+      "de": [
+        "Salz"
+      ],
+      "fr": [
+        "sel"
+      ],
+      "it": [
+        "sale"
+      ],
+      "pt": [
+        "sal"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "sin sal",
+        "ja": "塩なし"
+      },
+      {
+        "es": "echar sal",
+        "ja": "塩を振る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La sopa necesita sal.",
+        "ja": "スープに塩が必要です。"
+      },
+      {
+        "es": "Cocino sin sal.",
+        "ja": "塩なしで料理します。"
+      }
+    ]
+  },
+  {
+    "id": "aceite",
+    "sid": "2026-00476",
+    "word": "aceite",
+    "ipa": "/aˈθei.te/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "aceites"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "油、オリーブオイル"
+      ],
+      "es": [
+        "Líquido graso de oliva o semillas para cocinar."
+      ]
+    },
+    "nuance": {
+      "ja": "aceite de oliva が基本。スペイン料理の要で、注文・買い物に頻出。",
+      "es": "Aceite de oliva es la base de la cocina española."
+    },
+    "etymology": {
+      "ja": "アラビア語 az-zayt（オリーブ油）から。イタリア語 olio はラテン語 oleum 由来で語が違う。",
+      "es": "Del árabe az-zayt; el italiano olio viene del latín oleum."
+    },
+    "minimal": [
+      {
+        "word": "aceite",
+        "ja": "油",
+        "es": "油"
+      },
+      {
+        "word": "oliva",
+        "ja": "オリーブ",
+        "es": "オリーブ"
+      }
+    ],
+    "synonyms": [
+      "oliva"
+    ],
+    "equivalents": {
+      "en": [
+        "oil"
+      ],
+      "de": [
+        "Öl"
+      ],
+      "fr": [
+        "huile"
+      ],
+      "it": [
+        "olio"
+      ],
+      "pt": [
+        "azeite",
+        "óleo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "aceite de oliva",
+        "ja": "オリーブオイル"
+      },
+      {
+        "es": "freír en aceite",
+        "ja": "油で揚げる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Cocino con aceite de oliva.",
+        "ja": "オリーブオイルで料理します。"
+      },
+      {
+        "es": "Compra aceite en el supermercado.",
+        "ja": "スーパーで油を買ってね。"
+      }
+    ]
+  },
+  {
+    "id": "patata",
+    "sid": "2026-00477",
+    "word": "patata",
+    "ipa": "/paˈtata/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "patatas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "じゃがいも"
+      ],
+      "es": [
+        "Tubérculo redondo muy usado en la cocina."
+      ]
+    },
+    "nuance": {
+      "ja": "スペインでは patata、ラテンアメリカでは papa。tortilla de patatas、patatas fritas＝フライドポテト。",
+      "es": "En España patata; en América, papa. Patatas fritas."
+    },
+    "etymology": {
+      "ja": "先住民語 papa と batata（さつまいも）の混交から。イタリア語 patata と同形で分かりやすい。",
+      "es": "De papa y batata indígenas, como el italiano patata."
+    },
+    "minimal": [
+      {
+        "word": "patata",
+        "ja": "じゃがいも",
+        "es": "じゃがいも"
+      },
+      {
+        "word": "tomate",
+        "ja": "トマト",
+        "es": "トマト"
+      }
+    ],
+    "synonyms": [
+      "papa"
+    ],
+    "equivalents": {
+      "en": [
+        "potato"
+      ],
+      "de": [
+        "Kartoffel"
+      ],
+      "fr": [
+        "pomme de terre"
+      ],
+      "it": [
+        "patata"
+      ],
+      "pt": [
+        "batata"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tortilla de patatas",
+        "ja": "スペイン風オムレツ"
+      },
+      {
+        "es": "patatas fritas",
+        "ja": "フライドポテト"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La tortilla de patatas es española.",
+        "ja": "トルティージャはスペイン料理です。"
+      },
+      {
+        "es": "Compra patatas y huevos.",
+        "ja": "じゃがいもと卵を買ってね。"
+      }
+    ]
+  },
+  {
+    "id": "tomate",
+    "sid": "2026-00478",
+    "word": "tomate",
+    "ipa": "/toˈmate/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "tomates"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "トマト"
+      ],
+      "es": [
+        "Fruta roja que se usa como verdura."
+      ]
+    },
+    "nuance": {
+      "ja": "pan con tomate はカタルーニャの定番。salsa de tomate。",
+      "es": "Pan con tomate es típico de Cataluña."
+    },
+    "etymology": {
+      "ja": "ナワトル語 tomatl から。イタリア語 pomodoro（金のりんご）とは全く違う命名。",
+      "es": "Del náhuatl tomatl; el italiano pomodoro es «manzana de oro»."
+    },
+    "minimal": [
+      {
+        "word": "tomate",
+        "ja": "トマト",
+        "es": "トマト"
+      },
+      {
+        "word": "patata",
+        "ja": "じゃがいも",
+        "es": "じゃがいも"
+      }
+    ],
+    "synonyms": [
+      "salsa"
+    ],
+    "equivalents": {
+      "en": [
+        "tomato"
+      ],
+      "de": [
+        "Tomate"
+      ],
+      "fr": [
+        "tomate"
+      ],
+      "it": [
+        "pomodoro"
+      ],
+      "pt": [
+        "tomate"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pan con tomate",
+        "ja": "トマトパン"
+      },
+      {
+        "es": "salsa de tomate",
+        "ja": "トマトソース"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La ensalada lleva tomate.",
+        "ja": "サラダにトマトが入っています。"
+      },
+      {
+        "es": "Este tomate es muy rojo.",
+        "ja": "このトマトはとても赤いです。"
+      }
+    ]
+  },
+  {
+    "id": "jamon",
+    "sid": "2026-00479",
+    "word": "jamón",
+    "ipa": "/xaˈmon/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "jamones"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ハム、生ハム"
+      ],
+      "es": [
+        "Carne curada de cerdo; jamón serrano o ibérico."
+      ]
+    },
+    "nuance": {
+      "ja": "jamón ibérico／serrano が名物。bocadillo de jamón。",
+      "es": "Jamón ibérico y serrano son famosos; bocadillo de jamón."
+    },
+    "etymology": {
+      "ja": "フランス語 jambon から。イタリア語 prosciutto とは語が違い、cotto（加熱ハム）と区別する点も違う。",
+      "es": "Del francés jambon; el italiano dice prosciutto."
+    },
+    "minimal": [
+      {
+        "word": "jamón",
+        "ja": "生ハム",
+        "es": "生ハム"
+      },
+      {
+        "word": "queso",
+        "ja": "チーズ",
+        "es": "チーズ"
+      }
+    ],
+    "synonyms": [
+      "ibérico",
+      "serrano"
+    ],
+    "equivalents": {
+      "en": [
+        "ham"
+      ],
+      "de": [
+        "Schinken"
+      ],
+      "fr": [
+        "jambon"
+      ],
+      "it": [
+        "prosciutto"
+      ],
+      "pt": [
+        "presunto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "jamón ibérico",
+        "ja": "イベリコハム"
+      },
+      {
+        "es": "bocadillo de jamón",
+        "ja": "ハムのサンドイッチ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Quiero un bocadillo de jamón.",
+        "ja": "ハムのサンドイッチがほしいです。"
+      },
+      {
+        "es": "El jamón ibérico es caro.",
+        "ja": "イベリコハムは高いです。"
+      }
+    ]
+  },
+  {
+    "id": "mantequilla",
+    "sid": "2026-00480",
+    "word": "mantequilla",
+    "ipa": "/man.teˈki.ʝa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "mantequillas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "バター"
+      ],
+      "es": [
+        "Grasa amarilla hecha con leche."
+      ]
+    },
+    "nuance": {
+      "ja": "pan con mantequilla。manteca はラード・脂肪で別語。",
+      "es": "Pan con mantequilla; manteca es otra grasa."
+    },
+    "etymology": {
+      "ja": "manteca の指小形から。イタリア語 burro とは語が全く違う。",
+      "es": "Diminutivo de manteca; el italiano dice burro."
+    },
+    "minimal": [
+      {
+        "word": "mantequilla",
+        "ja": "バター",
+        "es": "バター"
+      },
+      {
+        "word": "queso",
+        "ja": "チーズ",
+        "es": "チーズ"
+      }
+    ],
+    "synonyms": [
+      "manteca"
+    ],
+    "equivalents": {
+      "en": [
+        "butter"
+      ],
+      "de": [
+        "Butter"
+      ],
+      "fr": [
+        "beurre"
+      ],
+      "it": [
+        "burro"
+      ],
+      "pt": [
+        "manteiga"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pan con mantequilla",
+        "ja": "バターパン"
+      },
+      {
+        "es": "mantequilla salada",
+        "ja": "有塩バター"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Desayuno pan con mantequilla.",
+        "ja": "朝食にバターパンを食べます。"
+      },
+      {
+        "es": "La mantequilla está en la nevera.",
+        "ja": "バターは冷蔵庫にあります。"
+      }
+    ]
+  }
+]
