@@ -1,0 +1,3864 @@
+[
+ {
+  "id": "alli",
+  "sid": "2026-00521",
+  "word": "allí",
+  "ipa": "/aˈʎi/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "あそこに"
+   ],
+   "es": [
+    "En aquel lugar, lejos de quien habla."
+   ]
+  },
+  "nuance": {
+   "ja": "話し手から遠い場所。aquí（ここ）→ahí（そこ、聞き手の近く）→allí（あそこ）の三段階。方向を言うときは hacia allí。イタリア語は qui/lì の二段階が基本で、ahí に当たる中間が薄い。",
+   "es": "En aquel lugar, lejos de quien habla."
+  },
+  "etymology": {
+   "ja": "ラテン語 illic（あそこに）から。イタリア語 lì も同系だが、スペイン語は aquí/ahí/allí と指示詞 este/ese/aquel に対応する三段階を保つ。",
+   "es": "En aquel lugar, lejos de quien habla."
+  },
+  "minimal": [
+   {
+    "word": "aquí",
+    "ja": "ここに",
+    "es": "ここに"
+   },
+   {
+    "word": "ahí",
+    "ja": "そこに",
+    "es": "そこに"
+   },
+   {
+    "word": "allí",
+    "ja": "あそこに",
+    "es": "あそこに"
+   }
+  ],
+  "synonyms": [
+   "allá"
+  ],
+  "equivalents": {
+   "en": [
+    "there"
+   ],
+   "de": [
+    "dort"
+   ],
+   "fr": [
+    "là"
+   ],
+   "it": [
+    "lì"
+   ],
+   "pt": [
+    "ali"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "allí está",
+    "ja": "あそこにある"
+   },
+   {
+    "es": "por allí",
+    "ja": "あちらの方を通って"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Mi casa está allí, cerca del parque.",
+    "ja": "私の家はあそこ、公園の近くにあります。"
+   },
+   {
+    "es": "¿Quién vive allí?",
+    "ja": "あそこには誰が住んでいますか。"
+   }
+  ]
+ },
+ {
+  "id": "aqui",
+  "sid": "2026-00522",
+  "word": "aquí",
+  "ipa": "/aˈki/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "ここに"
+   ],
+   "es": [
+    "En este lugar, cerca de quien habla."
+   ]
+  },
+  "nuance": {
+   "ja": "話し手の近く。estar aquí（ここにいる）。移動の到着点は venir aquí。ahí/allí と三段階で対比する。",
+   "es": "En este lugar, cerca de quien habla."
+  },
+  "etymology": {
+   "ja": "ラテン語 eccum hic（ほらここに）から。イタリア語 qui は eccum hic の hic 側、スペイン語 aquí は全体が融合した形で語源は近い。",
+   "es": "En este lugar, cerca de quien habla."
+  },
+  "minimal": [
+   {
+    "word": "aquí",
+    "ja": "ここに",
+    "es": "ここに"
+   },
+   {
+    "word": "ahí",
+    "ja": "そこに",
+    "es": "そこに"
+   },
+   {
+    "word": "allí",
+    "ja": "あそこに",
+    "es": "あそこに"
+   }
+  ],
+  "synonyms": [
+   "acá"
+  ],
+  "equivalents": {
+   "en": [
+    "here"
+   ],
+   "de": [
+    "hier"
+   ],
+   "fr": [
+    "ici"
+   ],
+   "it": [
+    "qui"
+   ],
+   "pt": [
+    "aqui"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "estoy aquí",
+    "ja": "私はここにいます"
+   },
+   {
+    "es": "ven aquí",
+    "ja": "こっちへ来て"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Estoy aquí, en la estación.",
+    "ja": "私はここ、駅にいます。"
+   },
+   {
+    "es": "El libro está aquí, en la mesa.",
+    "ja": "本はここ、机の上にあります。"
+   }
+  ]
+ },
+ {
+  "id": "ahi",
+  "sid": "2026-00523",
+  "word": "ahí",
+  "ipa": "/aˈi/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "そこに"
+   ],
+   "es": [
+    "En ese lugar, cerca de quien escucha."
+   ]
+  },
+  "nuance": {
+   "ja": "聞き手の近く・中距離。aquí と allí の中間。¡Ahí está!（そこだ／その通り）。イタリア語にぴったり対応する中間語はなく lì で済ませることが多い。",
+   "es": "En ese lugar, cerca de quien escucha."
+  },
+  "etymology": {
+   "ja": "ラテン語 ad + hic の融合とされる。指示詞 ese の領域に対応する中間段階で、イタリア語の qui/lì 二分法にはない区別。",
+   "es": "En ese lugar, cerca de quien escucha."
+  },
+  "minimal": [
+   {
+    "word": "aquí",
+    "ja": "ここに",
+    "es": "ここに"
+   },
+   {
+    "word": "ahí",
+    "ja": "そこに",
+    "es": "そこに"
+   },
+   {
+    "word": "allí",
+    "ja": "あそこに",
+    "es": "あそこに"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "there (near you)"
+   ],
+   "de": [
+    "da / dort"
+   ],
+   "fr": [
+    "là"
+   ],
+   "it": [
+    "lì"
+   ],
+   "pt": [
+    "aí"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "ahí está",
+    "ja": "そこにある"
+   },
+   {
+    "es": "por ahí",
+    "ja": "その辺りを"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Tu libro está ahí, en la silla.",
+    "ja": "君の本はそこ、椅子の上にあります。"
+   },
+   {
+    "es": "¿Qué hay ahí?",
+    "ja": "そこには何がありますか。"
+   }
+  ]
+ },
+ {
+  "id": "aca",
+  "sid": "2026-00524",
+  "word": "acá",
+  "ipa": "/aˈka/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "こちらへ、こっちに"
+   ],
+   "es": [
+    "Hacia este lugar."
+   ]
+  },
+  "nuance": {
+   "ja": "主に移動の方向「こちらへ」。ven acá（こっちへ来て）。中南米で日常的、スペインでは aquí が普通。allá と対。",
+   "es": "Hacia este lugar."
+  },
+  "etymology": {
+   "ja": "ラテン語 eccum hac（こちら側に）から。イタリア語 qua（こちらへ）と同系で、qui（ここに）/qua（こちらへ）の区別がスペイン語 aquí/acá に対応する。",
+   "es": "Hacia este lugar."
+  },
+  "minimal": [
+   {
+    "word": "acá",
+    "ja": "こちらへ",
+    "es": "こちらへ"
+   },
+   {
+    "word": "allá",
+    "ja": "あちらへ",
+    "es": "あちらへ"
+   }
+  ],
+  "synonyms": [
+   "aquí"
+  ],
+  "equivalents": {
+   "en": [
+    "over here"
+   ],
+   "de": [
+    "hierher"
+   ],
+   "fr": [
+    "par ici"
+   ],
+   "it": [
+    "qua"
+   ],
+   "pt": [
+    "cá"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "ven acá",
+    "ja": "こっちへ来て"
+   },
+   {
+    "es": "por acá",
+    "ja": "こちら側を通って"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Ven acá, por favor.",
+    "ja": "こちらへ来てください。"
+   },
+   {
+    "es": "Por acá hay una farmacia.",
+    "ja": "こちら側に薬局があります。"
+   }
+  ]
+ },
+ {
+  "id": "alla",
+  "sid": "2026-00525",
+  "word": "allá",
+  "ipa": "/aˈʎa/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "あちらへ、あっちに"
+   ],
+   "es": [
+    "Hacia aquel lugar lejano."
+   ]
+  },
+  "nuance": {
+   "ja": "遠い方向・漠然とした遠方。más allá（さらに向こう）。allí が一点、allá は広い範囲・方向の含み。",
+   "es": "Hacia aquel lugar lejano."
+  },
+  "etymology": {
+   "ja": "ラテン語 illac（あちら側に）から。イタリア語 là と同系。スペイン語は allí（点）と allá（方向・範囲）を使い分ける。",
+   "es": "Hacia aquel lugar lejano."
+  },
+  "minimal": [
+   {
+    "word": "allí",
+    "ja": "あそこに（点）",
+    "es": "あそこに（点）"
+   },
+   {
+    "word": "allá",
+    "ja": "あちらへ（方向）",
+    "es": "あちらへ（方向）"
+   }
+  ],
+  "synonyms": [
+   "allí"
+  ],
+  "equivalents": {
+   "en": [
+    "over there"
+   ],
+   "de": [
+    "dorthin"
+   ],
+   "fr": [
+    "là-bas"
+   ],
+   "it": [
+    "là"
+   ],
+   "pt": [
+    "lá"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "más allá",
+    "ja": "さらに向こうに"
+   },
+   {
+    "es": "ve allá",
+    "ja": "あっちへ行って"
+   }
+  ],
+  "examples": [
+   {
+    "es": "La playa está más allá del río.",
+    "ja": "浜辺は川のさらに向こうにあります。"
+   },
+   {
+    "es": "Allá, en mi pueblo, hace frío.",
+    "ja": "あちら、私の村では寒いです。"
+   }
+  ]
+ },
+ {
+  "id": "encima",
+  "sid": "2026-00526",
+  "word": "encima",
+  "ipa": "/enˈθima/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   },
+   "pattern": "encima de + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "上に"
+   ],
+   "es": [
+    "Sobre algo, en la parte superior."
+   ]
+  },
+  "nuance": {
+   "ja": "encima de la mesa（机の上に）。接触して上に載る感じ。por encima de は上空を越える感じ。debajo の反対。",
+   "es": "Sobre algo, en la parte superior."
+  },
+  "etymology": {
+   "ja": "en + cima（頂上）。cima はラテン語 cyma 由来。イタリア語 sopra はラテン語 supra 由来で語根が違う。西 encima de／伊 sopra の対。",
+   "es": "Sobre algo, en la parte superior."
+  },
+  "minimal": [
+   {
+    "word": "encima",
+    "ja": "上に",
+    "es": "上に"
+   },
+   {
+    "word": "debajo",
+    "ja": "下に",
+    "es": "下に"
+   }
+  ],
+  "synonyms": [
+   "sobre"
+  ],
+  "equivalents": {
+   "en": [
+    "on top"
+   ],
+   "de": [
+    "darauf / oben"
+   ],
+   "fr": [
+    "dessus"
+   ],
+   "it": [
+    "sopra"
+   ],
+   "pt": [
+    "em cima"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "encima de la mesa",
+    "ja": "机の上に"
+   },
+   {
+    "es": "por encima de",
+    "ja": "〜の上方を"
+   }
+  ],
+  "examples": [
+   {
+    "es": "El gato duerme encima de la cama.",
+    "ja": "猫はベッドの上で寝ています。"
+   },
+   {
+    "es": "Pon el libro encima de la mesa.",
+    "ja": "本を机の上に置いてください。"
+   }
+  ]
+ },
+ {
+  "id": "debajo",
+  "sid": "2026-00527",
+  "word": "debajo",
+  "ipa": "/deˈβaxo/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   },
+   "pattern": "debajo de + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "下に"
+   ],
+   "es": [
+    "Bajo algo, en la parte inferior."
+   ]
+  },
+  "nuance": {
+   "ja": "debajo de la mesa（机の下に）。encima の反対。bajo は前置詞として同義に使える。",
+   "es": "Bajo algo, en la parte inferior."
+  },
+  "etymology": {
+   "ja": "de + bajo（低い）。bajo はラテン語 bassus 由来。イタリア語 sotto はラテン語 subtus 由来で別語根。西 debajo de／伊 sotto の対。",
+   "es": "Bajo algo, en la parte inferior."
+  },
+  "minimal": [
+   {
+    "word": "encima",
+    "ja": "上に",
+    "es": "上に"
+   },
+   {
+    "word": "debajo",
+    "ja": "下に",
+    "es": "下に"
+   }
+  ],
+  "synonyms": [
+   "bajo"
+  ],
+  "equivalents": {
+   "en": [
+    "underneath"
+   ],
+   "de": [
+    "darunter / unten"
+   ],
+   "fr": [
+    "dessous"
+   ],
+   "it": [
+    "sotto"
+   ],
+   "pt": [
+    "debaixo"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "debajo de la mesa",
+    "ja": "机の下に"
+   },
+   {
+    "es": "por debajo de",
+    "ja": "〜の下方を"
+   }
+  ],
+  "examples": [
+   {
+    "es": "El perro está debajo de la mesa.",
+    "ja": "犬は机の下にいます。"
+   },
+   {
+    "es": "Busca las llaves debajo del sofá.",
+    "ja": "鍵をソファの下で探してください。"
+   }
+  ]
+ },
+ {
+  "id": "delante",
+  "sid": "2026-00528",
+  "word": "delante",
+  "ipa": "/deˈlante/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   },
+   "pattern": "delante de + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "前に"
+   ],
+   "es": [
+    "En la parte anterior, frente a algo."
+   ]
+  },
+  "nuance": {
+   "ja": "delante de la casa（家の前に）。時間の「前に」は antes de。detrás（後ろに）と対。",
+   "es": "En la parte anterior, frente a algo."
+  },
+  "etymology": {
+   "ja": "de + en + ante の融合。イタリア語 davanti は de + ab + ante で、同じ ante を含む親戚。西 delante de／伊 davanti a と前置詞が違う点に注意。",
+   "es": "En la parte anterior, frente a algo."
+  },
+  "minimal": [
+   {
+    "word": "delante",
+    "ja": "前に",
+    "es": "前に"
+   },
+   {
+    "word": "detrás",
+    "ja": "後ろに",
+    "es": "後ろに"
+   }
+  ],
+  "synonyms": [
+   "enfrente"
+  ],
+  "equivalents": {
+   "en": [
+    "in front"
+   ],
+   "de": [
+    "davor / vorne"
+   ],
+   "fr": [
+    "devant"
+   ],
+   "it": [
+    "davanti"
+   ],
+   "pt": [
+    "diante"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "delante de la puerta",
+    "ja": "ドアの前に"
+   },
+   {
+    "es": "justo delante",
+    "ja": "ちょうど前に"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Hay un coche delante de mi casa.",
+    "ja": "私の家の前に車があります。"
+   },
+   {
+    "es": "El banco está delante de la estación.",
+    "ja": "銀行は駅の前にあります。"
+   }
+  ]
+ },
+ {
+  "id": "dentro",
+  "sid": "2026-00529",
+  "word": "dentro",
+  "ipa": "/ˈdentɾo/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   },
+   "pattern": "dentro de + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "中に"
+   ],
+   "es": [
+    "En el interior de algo."
+   ]
+  },
+  "nuance": {
+   "ja": "dentro de la caja（箱の中に）。dentro de una hora は「1時間後に」。fuera の反対。en との違いは内部を強調する点。",
+   "es": "En el interior de algo."
+  },
+  "etymology": {
+   "ja": "ラテン語 de + intro（内へ）から。イタリア語 dentro は全く同語源で形もほぼ同じ。",
+   "es": "En el interior de algo."
+  },
+  "minimal": [
+   {
+    "word": "dentro",
+    "ja": "中に",
+    "es": "中に"
+   },
+   {
+    "word": "fuera",
+    "ja": "外に",
+    "es": "外に"
+   }
+  ],
+  "synonyms": [
+   "en el interior"
+  ],
+  "equivalents": {
+   "en": [
+    "inside"
+   ],
+   "de": [
+    "drinnen / in"
+   ],
+   "fr": [
+    "dedans"
+   ],
+   "it": [
+    "dentro"
+   ],
+   "pt": [
+    "dentro"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "dentro de la casa",
+    "ja": "家の中に"
+   },
+   {
+    "es": "dentro de poco",
+    "ja": "まもなく"
+   }
+  ],
+  "examples": [
+   {
+    "es": "El gato está dentro de la casa.",
+    "ja": "猫は家の中にいます。"
+   },
+   {
+    "es": "Dentro de la caja hay un regalo.",
+    "ja": "箱の中に贈り物があります。"
+   }
+  ]
+ },
+ {
+  "id": "fuera",
+  "sid": "2026-00530",
+  "word": "fuera",
+  "ipa": "/ˈfweɾa/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   },
+   "pattern": "fuera de + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "外に"
+   ],
+   "es": [
+    "En el exterior de algo."
+   ]
+  },
+  "nuance": {
+   "ja": "fuera de la casa（家の外に）。¡Fuera! は「出て行け」。estar fuera は外出中。dentro の反対。",
+   "es": "En el exterior de algo."
+  },
+  "etymology": {
+   "ja": "ラテン語 foras（外へ）から。イタリア語 fuori も同語源で、ue→uo の母音対応が見える。",
+   "es": "En el exterior de algo."
+  },
+  "minimal": [
+   {
+    "word": "dentro",
+    "ja": "中に",
+    "es": "中に"
+   },
+   {
+    "word": "fuera",
+    "ja": "外に",
+    "es": "外に"
+   }
+  ],
+  "synonyms": [
+   "en el exterior"
+  ],
+  "equivalents": {
+   "en": [
+    "outside"
+   ],
+   "de": [
+    "draußen / außerhalb"
+   ],
+   "fr": [
+    "dehors"
+   ],
+   "it": [
+    "fuori"
+   ],
+   "pt": [
+    "fora"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "fuera de casa",
+    "ja": "家の外で"
+   },
+   {
+    "es": "estar fuera",
+    "ja": "外出している"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Los niños juegan fuera de la casa.",
+    "ja": "子供たちは家の外で遊んでいます。"
+   },
+   {
+    "es": "Hoy como fuera, en un restaurante.",
+    "ja": "今日は外で、レストランで食べます。"
+   }
+  ]
+ },
+ {
+  "id": "entre",
+  "sid": "2026-00531",
+  "word": "entre",
+  "ipa": "/ˈentɾe/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "preposition",
+   "label": {
+    "ja": "前置詞",
+    "es": "preposición"
+   },
+   "pattern": "entre + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "〜の間に、〜の間で"
+   ],
+   "es": [
+    "En medio de dos cosas o personas."
+   ]
+  },
+  "nuance": {
+   "ja": "entre la mesa y la silla。時間にも entre las tres y las cuatro。entre tú y yo（君と私の間では）。",
+   "es": "En medio de dos cosas o personas."
+  },
+  "etymology": {
+   "ja": "ラテン語 inter から。イタリア語 tra/fra は intra 由来で、entre とは別語根。西 entre／伊 tra の対。",
+   "es": "En medio de dos cosas o personas."
+  },
+  "minimal": [
+   {
+    "word": "entre",
+    "ja": "間に",
+    "es": "間に"
+   },
+   {
+    "word": "en medio de",
+    "ja": "真ん中に",
+    "es": "真ん中に"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "between / among"
+   ],
+   "de": [
+    "zwischen"
+   ],
+   "fr": [
+    "entre"
+   ],
+   "it": [
+    "tra / fra"
+   ],
+   "pt": [
+    "entre"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "entre tú y yo",
+    "ja": "君と私の間では"
+   },
+   {
+    "es": "entre semana",
+    "ja": "平日に"
+   }
+  ],
+  "examples": [
+   {
+    "es": "El banco está entre la farmacia y el cine.",
+    "ja": "銀行は薬局と映画館の間にあります。"
+   },
+   {
+    "es": "Entre las tres y las cuatro estoy en casa.",
+    "ja": "3時から4時の間は家にいます。"
+   }
+  ]
+ },
+ {
+  "id": "ante",
+  "sid": "2026-00532",
+  "word": "ante",
+  "ipa": "/ˈante/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "preposition",
+   "label": {
+    "ja": "前置詞",
+    "es": "preposición"
+   },
+   "pattern": "ante + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "〜の前で、〜を前にして"
+   ],
+   "es": [
+    "Delante de algo o alguien."
+   ]
+  },
+  "nuance": {
+   "ja": "やや文語的。ante el juez（裁判官の前で）。日常の「前に」は delante de。ante todo は「何よりもまず」。",
+   "es": "Delante de algo o alguien."
+  },
+  "etymology": {
+   "ja": "ラテン語 ante から。イタリア語 ante- は接頭辞として残るが前置詞としては davanti を使う。",
+   "es": "Delante de algo o alguien."
+  },
+  "minimal": [
+   {
+    "word": "ante",
+    "ja": "〜の前で（文語）",
+    "es": "〜の前で（文語）"
+   },
+   {
+    "word": "delante de",
+    "ja": "〜の前に（日常）",
+    "es": "〜の前に（日常）"
+   }
+  ],
+  "synonyms": [
+   "delante de"
+  ],
+  "equivalents": {
+   "en": [
+    "before / in front of"
+   ],
+   "de": [
+    "vor"
+   ],
+   "fr": [
+    "devant"
+   ],
+   "it": [
+    "davanti a"
+   ],
+   "pt": [
+    "ante"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "ante todo",
+    "ja": "何よりもまず"
+   },
+   {
+    "es": "ante el público",
+    "ja": "観客の前で"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Ante todo, gracias por venir.",
+    "ja": "何よりもまず、来てくれてありがとう。"
+   },
+   {
+    "es": "Habla ante el público sin miedo.",
+    "ja": "観客の前で恐れずに話します。"
+   }
+  ]
+ },
+ {
+  "id": "tras",
+  "sid": "2026-00533",
+  "word": "tras",
+  "ipa": "/tɾas/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "preposition",
+   "label": {
+    "ja": "前置詞",
+    "es": "preposición"
+   },
+   "pattern": "tras + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "〜の後ろに、〜の後に"
+   ],
+   "es": [
+    "Detrás de algo, o después de algo."
+   ]
+  },
+  "nuance": {
+   "ja": "場所（tras la puerta）と時間（tras la cena）の両方。日常では detrás de / después de が普通で、tras はやや文語的。",
+   "es": "Detrás de algo, o después de algo."
+  },
+  "etymology": {
+   "ja": "ラテン語 trans（越えて）から。イタリア語 tra と同語源だが、スペイン語 tras は「後ろ・後」、イタリア語 tra は「間」と意味がずれた点が面白い。",
+   "es": "Detrás de algo, o después de algo."
+  },
+  "minimal": [
+   {
+    "word": "tras",
+    "ja": "後ろに・後に",
+    "es": "後ろに・後に"
+   },
+   {
+    "word": "detrás de",
+    "ja": "後ろに",
+    "es": "後ろに"
+   }
+  ],
+  "synonyms": [
+   "detrás de",
+   "después de"
+  ],
+  "equivalents": {
+   "en": [
+    "behind / after"
+   ],
+   "de": [
+    "hinter / nach"
+   ],
+   "fr": [
+    "derrière / après"
+   ],
+   "it": [
+    "dietro / dopo"
+   ],
+   "pt": [
+    "atrás de / após"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "tras la puerta",
+    "ja": "ドアの後ろに"
+   },
+   {
+    "es": "día tras día",
+    "ja": "来る日も来る日も"
+   }
+  ],
+  "examples": [
+   {
+    "es": "El gato se esconde tras la puerta.",
+    "ja": "猫はドアの後ろに隠れています。"
+   },
+   {
+    "es": "Tras la cena, salimos a pasear.",
+    "ja": "夕食の後、私たちは散歩に出ました。"
+   }
+  ]
+ },
+ {
+  "id": "contra",
+  "sid": "2026-00534",
+  "word": "contra",
+  "ipa": "/ˈkontɾa/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "preposition",
+   "label": {
+    "ja": "前置詞",
+    "es": "preposición"
+   },
+   "pattern": "contra + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "〜に反対して、〜にぶつかって"
+   ],
+   "es": [
+    "En oposición a algo, o chocando con algo."
+   ]
+  },
+  "nuance": {
+   "ja": "estar contra（反対である）、contra la pared（壁に寄りかかって／ぶつかって）。en contra de とも言う。",
+   "es": "En oposición a algo, o chocando con algo."
+  },
+  "etymology": {
+   "ja": "ラテン語 contra から。イタリア語 contro と同語源で形も近い。",
+   "es": "En oposición a algo, o chocando con algo."
+  },
+  "minimal": [
+   {
+    "word": "contra",
+    "ja": "反対して",
+    "es": "反対して"
+   },
+   {
+    "word": "a favor de",
+    "ja": "賛成して",
+    "es": "賛成して"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "against"
+   ],
+   "de": [
+    "gegen"
+   ],
+   "fr": [
+    "contre"
+   ],
+   "it": [
+    "contro"
+   ],
+   "pt": [
+    "contra"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "en contra de",
+    "ja": "〜に反対して"
+   },
+   {
+    "es": "contra la pared",
+    "ja": "壁に寄せて"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Estoy contra esa idea.",
+    "ja": "私はその考えに反対です。"
+   },
+   {
+    "es": "Pon la silla contra la pared.",
+    "ja": "椅子を壁に寄せて置いてください。"
+   }
+  ]
+ },
+ {
+  "id": "hacia",
+  "sid": "2026-00535",
+  "word": "hacia",
+  "ipa": "/ˈaθja/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "preposition",
+   "label": {
+    "ja": "前置詞",
+    "es": "preposición"
+   },
+   "pattern": "hacia + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "〜の方へ、〜に向かって"
+   ],
+   "es": [
+    "En dirección a un lugar."
+   ]
+  },
+  "nuance": {
+   "ja": "到着ではなく方向。voy hacia la estación（駅の方へ行く）。a が到着点、hacia が方向。時間では hacia las tres（3時頃）。para の「目的」とも区別する。",
+   "es": "En dirección a un lugar."
+  },
+  "etymology": {
+   "ja": "古スペイン語 faza（顔を向けて）から、faz（顔）が語源。イタリア語 verso はラテン語 versus 由来で別語根。西 hacia／伊 verso の対。",
+   "es": "En dirección a un lugar."
+  },
+  "minimal": [
+   {
+    "word": "a",
+    "ja": "〜へ（到着）",
+    "es": "〜へ（到着）"
+   },
+   {
+    "word": "hacia",
+    "ja": "〜の方へ（方向）",
+    "es": "〜の方へ（方向）"
+   }
+  ],
+  "synonyms": [
+   "en dirección a"
+  ],
+  "equivalents": {
+   "en": [
+    "towards"
+   ],
+   "de": [
+    "in Richtung / nach"
+   ],
+   "fr": [
+    "vers"
+   ],
+   "it": [
+    "verso"
+   ],
+   "pt": [
+    "para / em direção a"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "hacia el norte",
+    "ja": "北の方へ"
+   },
+   {
+    "es": "hacia las tres",
+    "ja": "3時頃に"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Camina hacia la estación.",
+    "ja": "駅の方へ歩いてください。"
+   },
+   {
+    "es": "Llegamos hacia las ocho.",
+    "ja": "私たちは8時頃に着きます。"
+   }
+  ]
+ },
+ {
+  "id": "desde",
+  "sid": "2026-00536",
+  "word": "desde",
+  "ipa": "/ˈdesðe/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "preposition",
+   "label": {
+    "ja": "前置詞",
+    "es": "preposición"
+   },
+   "pattern": "desde + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "〜から（起点）"
+   ],
+   "es": [
+    "Indica el punto de partida en el espacio o el tiempo."
+   ]
+  },
+  "nuance": {
+   "ja": "desde Tokio（東京から）、desde ayer（昨日から）、desde 2020。起点の desde と終点の hasta が対。de より起点を強調する。desde que は「〜して以来」。",
+   "es": "Indica el punto de partida en el espacio o el tiempo."
+  },
+  "etymology": {
+   "ja": "de + es + de の融合とされる。イタリア語 da が起点を一手に担い、desde に当たる別語はない。西 desde／伊 da の対。",
+   "es": "Indica el punto de partida en el espacio o el tiempo."
+  },
+  "minimal": [
+   {
+    "word": "desde",
+    "ja": "〜から（起点）",
+    "es": "〜から（起点）"
+   },
+   {
+    "word": "hasta",
+    "ja": "〜まで（終点）",
+    "es": "〜まで（終点）"
+   }
+  ],
+  "synonyms": [
+   "de"
+  ],
+  "equivalents": {
+   "en": [
+    "from / since"
+   ],
+   "de": [
+    "von / seit"
+   ],
+   "fr": [
+    "depuis / de"
+   ],
+   "it": [
+    "da"
+   ],
+   "pt": [
+    "desde"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "desde ayer",
+    "ja": "昨日から"
+   },
+   {
+    "es": "desde aquí",
+    "ja": "ここから"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Vengo desde la estación a pie.",
+    "ja": "私は駅から歩いて来ます。"
+   },
+   {
+    "es": "Estudio español desde abril.",
+    "ja": "私は4月からスペイン語を勉強しています。"
+   }
+  ]
+ },
+ {
+  "id": "hasta",
+  "sid": "2026-00537",
+  "word": "hasta",
+  "ipa": "/ˈasta/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "preposition",
+   "label": {
+    "ja": "前置詞",
+    "es": "preposición"
+   },
+   "pattern": "hasta + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "〜まで（終点）"
+   ],
+   "es": [
+    "Indica el límite o punto final."
+   ]
+  },
+  "nuance": {
+   "ja": "hasta mañana（明日まで／また明日）、hasta la estación。desde と対で desde...hasta...。¡Hasta luego! は挨拶。para の期限（para mañana＝明日までに）と区別する。",
+   "es": "Indica el límite o punto final."
+  },
+  "etymology": {
+   "ja": "アラビア語 ḥattā から。イタリア語 fino a はラテン語 finis（終わり）由来で別語根。西 hasta（アラビア語源）／伊 fino a の対。",
+   "es": "Indica el límite o punto final."
+  },
+  "minimal": [
+   {
+    "word": "desde",
+    "ja": "〜から",
+    "es": "〜から"
+   },
+   {
+    "word": "hasta",
+    "ja": "〜まで",
+    "es": "〜まで"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "until / as far as"
+   ],
+   "de": [
+    "bis"
+   ],
+   "fr": [
+    "jusqu'à"
+   ],
+   "it": [
+    "fino a"
+   ],
+   "pt": [
+    "até"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "hasta mañana",
+    "ja": "また明日"
+   },
+   {
+    "es": "hasta luego",
+    "ja": "また後で"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Trabajo hasta las seis.",
+    "ja": "私は6時まで働きます。"
+   },
+   {
+    "es": "Camina hasta la esquina.",
+    "ja": "角まで歩いてください。"
+   }
+  ]
+ },
+ {
+  "id": "segun",
+  "sid": "2026-00538",
+  "word": "según",
+  "ipa": "/seˈɣun/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "preposition",
+   "label": {
+    "ja": "前置詞",
+    "es": "preposición"
+   },
+   "pattern": "según + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "〜によれば、〜に従って"
+   ],
+   "es": [
+    "De acuerdo con alguien o algo."
+   ]
+  },
+  "nuance": {
+   "ja": "según el periódico（新聞によれば）、según tú（君によれば）。según mi opinión とも。por ではなく según で出典を示す。",
+   "es": "De acuerdo con alguien o algo."
+  },
+  "etymology": {
+   "ja": "ラテン語 secundum（沿って）から。イタリア語 secondo と同語源で、según/segondo の対応が見える。",
+   "es": "De acuerdo con alguien o algo."
+  },
+  "minimal": [
+   {
+    "word": "según",
+    "ja": "〜によれば",
+    "es": "〜によれば"
+   },
+   {
+    "word": "para mí",
+    "ja": "私にとっては",
+    "es": "私にとっては"
+   }
+  ],
+  "synonyms": [
+   "de acuerdo con"
+  ],
+  "equivalents": {
+   "en": [
+    "according to"
+   ],
+   "de": [
+    "nach / laut"
+   ],
+   "fr": [
+    "selon"
+   ],
+   "it": [
+    "secondo"
+   ],
+   "pt": [
+    "segundo"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "según el periódico",
+    "ja": "新聞によれば"
+   },
+   {
+    "es": "según yo",
+    "ja": "私によれば"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Según el periódico, mañana llueve.",
+    "ja": "新聞によれば、明日は雨です。"
+   },
+   {
+    "es": "Según mi madre, es muy tarde.",
+    "ja": "母によれば、もうとても遅いそうです。"
+   }
+  ]
+ },
+ {
+  "id": "norte",
+  "sid": "2026-00539",
+  "word": "norte",
+  "ipa": "/ˈnoɾte/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "nortes"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "北"
+   ],
+   "es": [
+    "Punto cardinal opuesto al sur."
+   ]
+  },
+  "nuance": {
+   "ja": "el norte de España（スペイン北部）。hacia el norte（北へ）。sur/este/oeste と四方位。",
+   "es": "Punto cardinal opuesto al sur."
+  },
+  "etymology": {
+   "ja": "古英語 north からフランス語経由。イタリア語 nord も同系のゲルマン語源で、ラテン語 septentrio は使われなくなった。",
+   "es": "Punto cardinal opuesto al sur."
+  },
+  "minimal": [
+   {
+    "word": "norte",
+    "ja": "北",
+    "es": "北"
+   },
+   {
+    "word": "sur",
+    "ja": "南",
+    "es": "南"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "north"
+   ],
+   "de": [
+    "Norden"
+   ],
+   "fr": [
+    "nord"
+   ],
+   "it": [
+    "nord"
+   ],
+   "pt": [
+    "norte"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "el norte del país",
+    "ja": "国の北部"
+   },
+   {
+    "es": "hacia el norte",
+    "ja": "北の方へ"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Vivo en el norte de Japón.",
+    "ja": "私は日本の北部に住んでいます。"
+   },
+   {
+    "es": "El viento viene del norte.",
+    "ja": "風は北から吹いてきます。"
+   }
+  ]
+ },
+ {
+  "id": "sur",
+  "sid": "2026-00540",
+  "word": "sur",
+  "ipa": "/suɾ/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "sures"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "南"
+   ],
+   "es": [
+    "Punto cardinal opuesto al norte."
+   ]
+  },
+  "nuance": {
+   "ja": "el sur de Italia（イタリア南部）。norte と対。",
+   "es": "Punto cardinal opuesto al norte."
+  },
+  "etymology": {
+   "ja": "古英語 sūþ からフランス語経由。イタリア語 sud も同系。方位語は両言語ともゲルマン語借用で揃っている。",
+   "es": "Punto cardinal opuesto al norte."
+  },
+  "minimal": [
+   {
+    "word": "norte",
+    "ja": "北",
+    "es": "北"
+   },
+   {
+    "word": "sur",
+    "ja": "南",
+    "es": "南"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "south"
+   ],
+   "de": [
+    "Süden"
+   ],
+   "fr": [
+    "sud"
+   ],
+   "it": [
+    "sud"
+   ],
+   "pt": [
+    "sul"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "el sur de la ciudad",
+    "ja": "市の南部"
+   },
+   {
+    "es": "hacia el sur",
+    "ja": "南の方へ"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Mi pueblo está en el sur.",
+    "ja": "私の村は南部にあります。"
+   },
+   {
+    "es": "En verano voy al sur.",
+    "ja": "夏に私は南へ行きます。"
+   }
+  ]
+ },
+ {
+  "id": "oeste",
+  "sid": "2026-00541",
+  "word": "oeste",
+  "ipa": "/oˈeste/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "oestes"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "西"
+   ],
+   "es": [
+    "Punto cardinal donde se pone el sol."
+   ]
+  },
+  "nuance": {
+   "ja": "el oeste del país。este（東）は指示詞 este と同形なので文脈で区別。日の沈む方。",
+   "es": "Punto cardinal donde se pone el sol."
+  },
+  "etymology": {
+   "ja": "古英語 west からフランス語 ouest 経由。イタリア語 ovest も同系。",
+   "es": "Punto cardinal donde se pone el sol."
+  },
+  "minimal": [
+   {
+    "word": "este",
+    "ja": "東",
+    "es": "東"
+   },
+   {
+    "word": "oeste",
+    "ja": "西",
+    "es": "西"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "west"
+   ],
+   "de": [
+    "Westen"
+   ],
+   "fr": [
+    "ouest"
+   ],
+   "it": [
+    "ovest"
+   ],
+   "pt": [
+    "oeste"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "el oeste del país",
+    "ja": "国の西部"
+   },
+   {
+    "es": "hacia el oeste",
+    "ja": "西の方へ"
+   }
+  ],
+  "examples": [
+   {
+    "es": "El sol se pone por el oeste.",
+    "ja": "太陽は西に沈みます。"
+   },
+   {
+    "es": "Vive en el oeste de la ciudad.",
+    "ja": "彼は市の西部に住んでいます。"
+   }
+  ]
+ },
+ {
+  "id": "centro",
+  "sid": "2026-00542",
+  "word": "centro",
+  "ipa": "/ˈθentɾo/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "centros"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "中心、市街地"
+   ],
+   "es": [
+    "Parte central de algo; zona central de una ciudad."
+   ]
+  },
+  "nuance": {
+   "ja": "en el centro（中心に）、el centro de la ciudad（市街地）。centro comercial はショッピングセンター。",
+   "es": "Parte central de algo; zona central de una ciudad."
+  },
+  "etymology": {
+   "ja": "ラテン語 centrum から。イタリア語 centro と全く同形・同語源。",
+   "es": "Parte central de algo; zona central de una ciudad."
+  },
+  "minimal": [
+   {
+    "word": "centro",
+    "ja": "中心",
+    "es": "中心"
+   },
+   {
+    "word": "alrededores",
+    "ja": "周辺",
+    "es": "周辺"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "centre / downtown"
+   ],
+   "de": [
+    "Zentrum / Mitte"
+   ],
+   "fr": [
+    "centre"
+   ],
+   "it": [
+    "centro"
+   ],
+   "pt": [
+    "centro"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "en el centro",
+    "ja": "中心に"
+   },
+   {
+    "es": "centro comercial",
+    "ja": "ショッピングセンター"
+   }
+  ],
+  "examples": [
+   {
+    "es": "La plaza está en el centro de la ciudad.",
+    "ja": "広場は市の中心にあります。"
+   },
+   {
+    "es": "Voy al centro a comprar.",
+    "ja": "買い物に市街地へ行きます。"
+   }
+  ]
+ },
+ {
+  "id": "frente",
+  "sid": "2026-00543",
+  "word": "frente",
+  "ipa": "/ˈfɾente/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "frentes"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "正面、前面"
+   ],
+   "es": [
+    "Parte delantera de algo."
+   ]
+  },
+  "nuance": {
+   "ja": "al frente（正面に）、frente a la estación（駅の向かいに）。女性名詞 la frente は「額」なので性で意味が変わる点に注意。enfrente de も同義。",
+   "es": "Parte delantera de algo."
+  },
+  "etymology": {
+   "ja": "ラテン語 frons（額・正面）から。イタリア語 fronte は額・正面の両方を一語で担い、スペイン語のような性の使い分けはない。",
+   "es": "Parte delantera de algo."
+  },
+  "minimal": [
+   {
+    "word": "el frente",
+    "ja": "正面",
+    "es": "正面"
+   },
+   {
+    "word": "la frente",
+    "ja": "額",
+    "es": "額"
+   }
+  ],
+  "synonyms": [
+   "enfrente"
+  ],
+  "equivalents": {
+   "en": [
+    "front"
+   ],
+   "de": [
+    "Vorderseite / Front"
+   ],
+   "fr": [
+    "devant / façade"
+   ],
+   "it": [
+    "fronte"
+   ],
+   "pt": [
+    "frente"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "frente a la estación",
+    "ja": "駅の向かいに"
+   },
+   {
+    "es": "al frente",
+    "ja": "正面に"
+   }
+  ],
+  "examples": [
+   {
+    "es": "El hotel está frente a la estación.",
+    "ja": "ホテルは駅の向かいにあります。"
+   },
+   {
+    "es": "Hay un parque frente a mi casa.",
+    "ja": "私の家の向かいに公園があります。"
+   }
+  ]
+ },
+ {
+  "id": "fondo",
+  "sid": "2026-00544",
+  "word": "fondo",
+  "ipa": "/ˈfondo/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "fondos"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "奥、底"
+   ],
+   "es": [
+    "Parte más profunda o lejana del interior."
+   ]
+  },
+  "nuance": {
+   "ja": "al fondo（奥に）、el fondo del mar（海の底）。a fondo は「徹底的に」。en el fondo は「実は」。",
+   "es": "Parte más profunda o lejana del interior."
+  },
+  "etymology": {
+   "ja": "ラテン語 fundus（底）から。イタリア語 fondo と同形・同語源。",
+   "es": "Parte más profunda o lejana del interior."
+  },
+  "minimal": [
+   {
+    "word": "fondo",
+    "ja": "奥・底",
+    "es": "奥・底"
+   },
+   {
+    "word": "frente",
+    "ja": "正面",
+    "es": "正面"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "back / bottom"
+   ],
+   "de": [
+    "Tiefe / Hintergrund"
+   ],
+   "fr": [
+    "fond"
+   ],
+   "it": [
+    "fondo"
+   ],
+   "pt": [
+    "fundo"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "al fondo",
+    "ja": "奥に"
+   },
+   {
+    "es": "a fondo",
+    "ja": "徹底的に"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Mi mesa está al fondo de la clase.",
+    "ja": "私の机は教室の奥にあります。"
+   },
+   {
+    "es": "El fondo del río es de piedras.",
+    "ja": "川の底は石です。"
+   }
+  ]
+ },
+ {
+  "id": "principio",
+  "sid": "2026-00545",
+  "word": "principio",
+  "ipa": "/pɾinˈθipjo/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "principios"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "初め、原則"
+   ],
+   "es": [
+    "Comienzo de algo; norma básica."
+   ]
+  },
+  "nuance": {
+   "ja": "al principio（初めに）、a principios de abril（4月初めに）。final と対。「原則」の意味もある。",
+   "es": "Comienzo de algo; norma básica."
+  },
+  "etymology": {
+   "ja": "ラテン語 principium から。イタリア語 principio と同語源で、意味の広がりもほぼ同じ。",
+   "es": "Comienzo de algo; norma básica."
+  },
+  "minimal": [
+   {
+    "word": "principio",
+    "ja": "初め",
+    "es": "初め"
+   },
+   {
+    "word": "final",
+    "ja": "終わり",
+    "es": "終わり"
+   }
+  ],
+  "synonyms": [
+   "comienzo"
+  ],
+  "equivalents": {
+   "en": [
+    "beginning / principle"
+   ],
+   "de": [
+    "Anfang / Prinzip"
+   ],
+   "fr": [
+    "début / principe"
+   ],
+   "it": [
+    "principio"
+   ],
+   "pt": [
+    "princípio"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "al principio",
+    "ja": "初めに"
+   },
+   {
+    "es": "a principios de",
+    "ja": "〜の初めに"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Al principio no entendía nada.",
+    "ja": "初めは全く分かりませんでした。"
+   },
+   {
+    "es": "A principios de mayo viajo a Italia.",
+    "ja": "5月初めにイタリアへ旅行します。"
+   }
+  ]
+ },
+ {
+  "id": "final",
+  "sid": "2026-00546",
+  "word": "final",
+  "ipa": "/fiˈnal/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "finales"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "終わり、決勝"
+   ],
+   "es": [
+    "Parte última de algo."
+   ]
+  },
+  "nuance": {
+   "ja": "al final（最後に）、a finales de año（年末に）。形容詞「最後の」としても使う。principio と対。",
+   "es": "Parte última de algo."
+  },
+  "etymology": {
+   "ja": "ラテン語 finalis から。イタリア語 finale と同語源。名詞では西 final／伊 finale の語尾差に注意。",
+   "es": "Parte última de algo."
+  },
+  "minimal": [
+   {
+    "word": "principio",
+    "ja": "初め",
+    "es": "初め"
+   },
+   {
+    "word": "final",
+    "ja": "終わり",
+    "es": "終わり"
+   }
+  ],
+  "synonyms": [
+   "fin"
+  ],
+  "equivalents": {
+   "en": [
+    "end / final"
+   ],
+   "de": [
+    "Ende / Finale"
+   ],
+   "fr": [
+    "fin / finale"
+   ],
+   "it": [
+    "fine / finale"
+   ],
+   "pt": [
+    "final"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "al final",
+    "ja": "最後に"
+   },
+   {
+    "es": "a finales de",
+    "ja": "〜の終わりに"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Al final, todo salió bien.",
+    "ja": "最後には全てうまくいきました。"
+   },
+   {
+    "es": "A finales de diciembre hace mucho frío.",
+    "ja": "12月末はとても寒いです。"
+   }
+  ]
+ },
+ {
+  "id": "alrededor",
+  "sid": "2026-00547",
+  "word": "alrededor",
+  "ipa": "/alreðeˈðoɾ/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   },
+   "pattern": "alrededor de + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "周りに、約"
+   ],
+   "es": [
+    "En torno a algo; aproximadamente."
+   ]
+  },
+  "nuance": {
+   "ja": "alrededor de la mesa（机の周りに）。数量では alrededor de cien（約100）。",
+   "es": "En torno a algo; aproximadamente."
+  },
+  "etymology": {
+   "ja": "al + rededor（周り、ラテン語 rotare 回る、から）。イタリア語 intorno は in + torno で、どちらも「回る」イメージだが構成が違う。",
+   "es": "En torno a algo; aproximadamente."
+  },
+  "minimal": [
+   {
+    "word": "alrededor de",
+    "ja": "周りに・約",
+    "es": "周りに・約"
+   },
+   {
+    "word": "cerca de",
+    "ja": "近くに",
+    "es": "近くに"
+   }
+  ],
+  "synonyms": [
+   "en torno a"
+  ],
+  "equivalents": {
+   "en": [
+    "around / about"
+   ],
+   "de": [
+    "um ... herum / ungefähr"
+   ],
+   "fr": [
+    "autour de / environ"
+   ],
+   "it": [
+    "intorno a / circa"
+   ],
+   "pt": [
+    "ao redor de / cerca de"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "alrededor de la casa",
+    "ja": "家の周りに"
+   },
+   {
+    "es": "alrededor de las tres",
+    "ja": "3時頃に"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Hay árboles alrededor de la casa.",
+    "ja": "家の周りに木があります。"
+   },
+   {
+    "es": "Cuesta alrededor de cien euros.",
+    "ja": "約100ユーロかかります。"
+   }
+  ]
+ },
+ {
+  "id": "junto",
+  "sid": "2026-00548",
+  "word": "junto",
+  "ipa": "/ˈxunto/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   },
+   "pattern": "junto a + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "〜のそばに、一緒に"
+   ],
+   "es": [
+    "Al lado de algo; unido."
+   ]
+  },
+  "nuance": {
+   "ja": "junto a la ventana（窓のそばに）。形容詞では juntos（一緒に）。al lado de とほぼ同義。",
+   "es": "Al lado de algo; unido."
+  },
+  "etymology": {
+   "ja": "ラテン語 iunctus（結ばれた）から。イタリア語 giunto は「着いた」で意味がずれ、「そばに」は vicino a を使う。西 junto a／伊 vicino a の対。",
+   "es": "Al lado de algo; unido."
+  },
+  "minimal": [
+   {
+    "word": "junto a",
+    "ja": "そばに",
+    "es": "そばに"
+   },
+   {
+    "word": "al lado de",
+    "ja": "隣に",
+    "es": "隣に"
+   }
+  ],
+  "synonyms": [
+   "al lado de"
+  ],
+  "equivalents": {
+   "en": [
+    "next to / together"
+   ],
+   "de": [
+    "neben / zusammen"
+   ],
+   "fr": [
+    "à côté de / ensemble"
+   ],
+   "it": [
+    "vicino a / insieme"
+   ],
+   "pt": [
+    "junto a"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "junto a la ventana",
+    "ja": "窓のそばに"
+   },
+   {
+    "es": "todos juntos",
+    "ja": "みんな一緒に"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Siéntate junto a mí.",
+    "ja": "私のそばに座ってください。"
+   },
+   {
+    "es": "La farmacia está junto al banco.",
+    "ja": "薬局は銀行のそばにあります。"
+   }
+  ]
+ },
+ {
+  "id": "adentro",
+  "sid": "2026-00549",
+  "word": "adentro",
+  "ipa": "/aˈðentɾo/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "中へ、中に"
+   ],
+   "es": [
+    "Hacia el interior."
+   ]
+  },
+  "nuance": {
+   "ja": "移動の方向。¡Adentro!（中へどうぞ）。中南米で日常的。dentro が位置、adentro が方向の含み。afuera と対。",
+   "es": "Hacia el interior."
+  },
+  "etymology": {
+   "ja": "a + dentro の複合。イタリア語に同型はなく dentro だけで位置も方向も担う。",
+   "es": "Hacia el interior."
+  },
+  "minimal": [
+   {
+    "word": "adentro",
+    "ja": "中へ",
+    "es": "中へ"
+   },
+   {
+    "word": "afuera",
+    "ja": "外へ",
+    "es": "外へ"
+   }
+  ],
+  "synonyms": [
+   "dentro"
+  ],
+  "equivalents": {
+   "en": [
+    "inside / inwards"
+   ],
+   "de": [
+    "hinein / drinnen"
+   ],
+   "fr": [
+    "dedans"
+   ],
+   "it": [
+    "dentro"
+   ],
+   "pt": [
+    "para dentro"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "pasar adentro",
+    "ja": "中へ入る"
+   },
+   {
+    "es": "hacia adentro",
+    "ja": "内側へ"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Pasa adentro, hace frío fuera.",
+    "ja": "中へ入って、外は寒いよ。"
+   },
+   {
+    "es": "El perro quiere entrar adentro.",
+    "ja": "犬は中に入りたがっています。"
+   }
+  ]
+ },
+ {
+  "id": "afuera",
+  "sid": "2026-00550",
+  "word": "afuera",
+  "ipa": "/aˈfweɾa/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "外へ、外に"
+   ],
+   "es": [
+    "Hacia el exterior."
+   ]
+  },
+  "nuance": {
+   "ja": "移動の方向。salir afuera（外へ出る）。adentro と対。fuera が位置、afuera が方向の含み。",
+   "es": "Hacia el exterior."
+  },
+  "etymology": {
+   "ja": "a + fuera の複合。イタリア語 fuori が位置・方向の両方を担う。",
+   "es": "Hacia el exterior."
+  },
+  "minimal": [
+   {
+    "word": "adentro",
+    "ja": "中へ",
+    "es": "中へ"
+   },
+   {
+    "word": "afuera",
+    "ja": "外へ",
+    "es": "外へ"
+   }
+  ],
+  "synonyms": [
+   "fuera"
+  ],
+  "equivalents": {
+   "en": [
+    "outside / outwards"
+   ],
+   "de": [
+    "hinaus / draußen"
+   ],
+   "fr": [
+    "dehors"
+   ],
+   "it": [
+    "fuori"
+   ],
+   "pt": [
+    "para fora"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "salir afuera",
+    "ja": "外へ出る"
+   },
+   {
+    "es": "hacia afuera",
+    "ja": "外側へ"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Los niños salen afuera a jugar.",
+    "ja": "子供たちは遊びに外へ出ます。"
+   },
+   {
+    "es": "Mira afuera, está nevando.",
+    "ja": "外を見て、雪が降っているよ。"
+   }
+  ]
+ },
+ {
+  "id": "o",
+  "sid": "2026-00551",
+  "word": "o",
+  "ipa": "/o/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "conjunction",
+   "label": {
+    "ja": "接続詞",
+    "es": "conjunción"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "または"
+   ],
+   "es": [
+    "Indica una alternativa."
+   ]
+  },
+  "nuance": {
+   "ja": "té o café（紅茶かコーヒー）。数字の前では u になる（siete u ocho）。o...o は「どちらか」。",
+   "es": "Indica una alternativa."
+  },
+  "etymology": {
+   "ja": "ラテン語 aut から。イタリア語 o も同語源で形も同じ。",
+   "es": "Indica una alternativa."
+  },
+  "minimal": [
+   {
+    "word": "o",
+    "ja": "または",
+    "es": "または"
+   },
+   {
+    "word": "y",
+    "ja": "そして",
+    "es": "そして"
+   }
+  ],
+  "synonyms": [
+   "u"
+  ],
+  "equivalents": {
+   "en": [
+    "or"
+   ],
+   "de": [
+    "oder"
+   ],
+   "fr": [
+    "ou"
+   ],
+   "it": [
+    "o"
+   ],
+   "pt": [
+    "ou"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "té o café",
+    "ja": "紅茶かコーヒー"
+   },
+   {
+    "es": "hoy o mañana",
+    "ja": "今日か明日"
+   }
+  ],
+  "examples": [
+   {
+    "es": "¿Quieres té o café?",
+    "ja": "紅茶とコーヒー、どちらがいいですか。"
+   },
+   {
+    "es": "Vengo hoy o mañana.",
+    "ja": "今日か明日来ます。"
+   }
+  ]
+ },
+ {
+  "id": "solo",
+  "sid": "2026-00552",
+  "word": "solo",
+  "ipa": "/ˈsolo/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "ただ〜だけ"
+   ],
+   "es": [
+    "Únicamente, solamente."
+   ]
+  },
+  "nuance": {
+   "ja": "solo quiero agua（水だけ欲しい）。形容詞 solo は「一人で」。solamente と同義。アクセントは付けないのが現在の正書法。",
+   "es": "Únicamente, solamente."
+  },
+  "etymology": {
+   "ja": "ラテン語 solus から。イタリア語 solo も同語源で、副詞・形容詞の両用も同じ。",
+   "es": "Únicamente, solamente."
+  },
+  "minimal": [
+   {
+    "word": "solo",
+    "ja": "だけ・一人で",
+    "es": "だけ・一人で"
+   },
+   {
+    "word": "solamente",
+    "ja": "ただ〜だけ",
+    "es": "ただ〜だけ"
+   }
+  ],
+  "synonyms": [
+   "solamente"
+  ],
+  "equivalents": {
+   "en": [
+    "only / alone"
+   ],
+   "de": [
+    "nur / allein"
+   ],
+   "fr": [
+    "seulement / seul"
+   ],
+   "it": [
+    "solo / soltanto"
+   ],
+   "pt": [
+    "só / sozinho"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "solo un poco",
+    "ja": "ほんの少しだけ"
+   },
+   {
+    "es": "estar solo",
+    "ja": "一人でいる"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Solo tengo diez euros.",
+    "ja": "10ユーロしか持っていません。"
+   },
+   {
+    "es": "Hoy estudio solo en casa.",
+    "ja": "今日は家で一人で勉強します。"
+   }
+  ]
+ },
+ {
+  "id": "casi",
+  "sid": "2026-00553",
+  "word": "casi",
+  "ipa": "/ˈkasi/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "ほとんど、もう少しで"
+   ],
+   "es": [
+    "Por poco, aproximadamente."
+   ]
+  },
+  "nuance": {
+   "ja": "casi nunca（ほとんど〜ない）、casi las tres（もうすぐ3時）。casi me caigo（もう少しで転ぶところだった）。",
+   "es": "Por poco, aproximadamente."
+  },
+  "etymology": {
+   "ja": "ラテン語 quasi（あたかも）から。イタリア語 quasi と同語源で、スペイン語では qu→c の綴り変化が見える。",
+   "es": "Por poco, aproximadamente."
+  },
+  "minimal": [
+   {
+    "word": "casi",
+    "ja": "ほとんど",
+    "es": "ほとんど"
+   },
+   {
+    "word": "apenas",
+    "ja": "かろうじて",
+    "es": "かろうじて"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "almost"
+   ],
+   "de": [
+    "fast / beinahe"
+   ],
+   "fr": [
+    "presque"
+   ],
+   "it": [
+    "quasi"
+   ],
+   "pt": [
+    "quase"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "casi nunca",
+    "ja": "ほとんど〜ない"
+   },
+   {
+    "es": "casi siempre",
+    "ja": "ほとんどいつも"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Casi nunca como carne.",
+    "ja": "私はほとんど肉を食べません。"
+   },
+   {
+    "es": "Ya son casi las tres.",
+    "ja": "もうすぐ3時です。"
+   }
+  ]
+ },
+ {
+  "id": "bien",
+  "sid": "2026-00554",
+  "word": "bien",
+  "ipa": "/bjen/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "よく、上手に"
+   ],
+   "es": [
+    "De buena manera."
+   ]
+  },
+  "nuance": {
+   "ja": "estar bien（元気だ）、hablar bien español。muy bien（とても良い）。mal と対。también は tan+bien の複合。",
+   "es": "De buena manera."
+  },
+  "etymology": {
+   "ja": "ラテン語 bene から。イタリア語 bene と同語源で、ie の二重母音化がスペイン語の特徴。",
+   "es": "De buena manera."
+  },
+  "minimal": [
+   {
+    "word": "bien",
+    "ja": "よく",
+    "es": "よく"
+   },
+   {
+    "word": "mal",
+    "ja": "悪く",
+    "es": "悪く"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "well"
+   ],
+   "de": [
+    "gut"
+   ],
+   "fr": [
+    "bien"
+   ],
+   "it": [
+    "bene"
+   ],
+   "pt": [
+    "bem"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "muy bien",
+    "ja": "とても良い"
+   },
+   {
+    "es": "estar bien",
+    "ja": "元気だ"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Estoy muy bien, gracias.",
+    "ja": "とても元気です、ありがとう。"
+   },
+   {
+    "es": "Ella habla bien italiano.",
+    "ja": "彼女はイタリア語を上手に話します。"
+   }
+  ]
+ },
+ {
+  "id": "mal",
+  "sid": "2026-00555",
+  "word": "mal",
+  "ipa": "/mal/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "悪く、下手に"
+   ],
+   "es": [
+    "De mala manera."
+   ]
+  },
+  "nuance": {
+   "ja": "estar mal（具合が悪い）、hablar mal。bien と対。形容詞 malo（悪い）の短縮形 mal もある（mal tiempo）。",
+   "es": "De mala manera."
+  },
+  "etymology": {
+   "ja": "ラテン語 male から。イタリア語 male と同語源で、語尾の e が落ちた形。",
+   "es": "De mala manera."
+  },
+  "minimal": [
+   {
+    "word": "bien",
+    "ja": "よく",
+    "es": "よく"
+   },
+   {
+    "word": "mal",
+    "ja": "悪く",
+    "es": "悪く"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "badly"
+   ],
+   "de": [
+    "schlecht"
+   ],
+   "fr": [
+    "mal"
+   ],
+   "it": [
+    "male"
+   ],
+   "pt": [
+    "mal"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "estar mal",
+    "ja": "具合が悪い"
+   },
+   {
+    "es": "muy mal",
+    "ja": "とても悪い"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Hoy me siento mal.",
+    "ja": "今日は具合が悪いです。"
+   },
+   {
+    "es": "No está mal este café.",
+    "ja": "このコーヒーは悪くないです。"
+   }
+  ]
+ },
+ {
+  "id": "donde",
+  "sid": "2026-00556",
+  "word": "donde",
+  "ipa": "/ˈdonde/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "〜するところに（関係副詞）"
+   ],
+   "es": [
+    "En el lugar en que."
+   ]
+  },
+  "nuance": {
+   "ja": "la casa donde vivo（私が住んでいる家）。疑問詞 ¿dónde? とアクセントで区別。adonde は方向。",
+   "es": "En el lugar en que."
+  },
+  "etymology": {
+   "ja": "ラテン語 de + unde（どこから）から。イタリア語 dove は de + ubi 由来で構成が違う。西 donde／伊 dove の対。",
+   "es": "En el lugar en que."
+  },
+  "minimal": [
+   {
+    "word": "donde",
+    "ja": "〜するところ",
+    "es": "〜するところ"
+   },
+   {
+    "word": "¿dónde?",
+    "ja": "どこ？",
+    "es": "どこ？"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "where (relative)"
+   ],
+   "de": [
+    "wo"
+   ],
+   "fr": [
+    "où"
+   ],
+   "it": [
+    "dove"
+   ],
+   "pt": [
+    "onde"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "la ciudad donde vivo",
+    "ja": "私が住む市"
+   },
+   {
+    "es": "el lugar donde",
+    "ja": "〜する場所"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Esta es la escuela donde estudio.",
+    "ja": "ここが私が勉強している学校です。"
+   },
+   {
+    "es": "No sé dónde está, pero es donde siempre.",
+    "ja": "どこか分からないけど、いつもの場所です。"
+   }
+  ]
+ },
+ {
+  "id": "adonde",
+  "sid": "2026-00557",
+  "word": "adónde",
+  "ipa": "/aˈðonde/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "どこへ"
+   ],
+   "es": [
+    "A qué lugar."
+   ]
+  },
+  "nuance": {
+   "ja": "¿Adónde vas?（どこへ行くの）。方向を聞く。¿Dónde estás?（どこにいる）と対。a + dónde の複合。",
+   "es": "A qué lugar."
+  },
+  "etymology": {
+   "ja": "a + donde の複合。イタリア語は dove 一語で場所も方向も聞く。西 ¿dónde?/¿adónde? の区別はイタリア語にない。",
+   "es": "A qué lugar."
+  },
+  "minimal": [
+   {
+    "word": "¿dónde?",
+    "ja": "どこに",
+    "es": "どこに"
+   },
+   {
+    "word": "¿adónde?",
+    "ja": "どこへ",
+    "es": "どこへ"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "where to"
+   ],
+   "de": [
+    "wohin"
+   ],
+   "fr": [
+    "où (direction)"
+   ],
+   "it": [
+    "dove"
+   ],
+   "pt": [
+    "para onde"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "¿adónde vas?",
+    "ja": "どこへ行くの"
+   },
+   {
+    "es": "¿adónde vamos?",
+    "ja": "どこへ行きましょうか"
+   }
+  ],
+  "examples": [
+   {
+    "es": "¿Adónde vas mañana?",
+    "ja": "明日どこへ行きますか。"
+   },
+   {
+    "es": "No sé adónde ir.",
+    "ja": "どこへ行けばいいか分かりません。"
+   }
+  ]
+ },
+ {
+  "id": "interior",
+  "sid": "2026-00558",
+  "word": "interior",
+  "ipa": "/inteˈɾjoɾ/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "interiores"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "内部、内側"
+   ],
+   "es": [
+    "Parte de dentro de algo."
+   ]
+  },
+  "nuance": {
+   "ja": "en el interior de la casa。形容詞「内側の」としても。exterior と対。",
+   "es": "Parte de dentro de algo."
+  },
+  "etymology": {
+   "ja": "ラテン語 interior（より内側の）から。イタリア語 interno が日常語で、interiore は文語的。西 interior／伊 interno の対。",
+   "es": "Parte de dentro de algo."
+  },
+  "minimal": [
+   {
+    "word": "interior",
+    "ja": "内部",
+    "es": "内部"
+   },
+   {
+    "word": "exterior",
+    "ja": "外部",
+    "es": "外部"
+   }
+  ],
+  "synonyms": [
+   "dentro"
+  ],
+  "equivalents": {
+   "en": [
+    "interior"
+   ],
+   "de": [
+    "Inneres / innen"
+   ],
+   "fr": [
+    "intérieur"
+   ],
+   "it": [
+    "interno"
+   ],
+   "pt": [
+    "interior"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "en el interior",
+    "ja": "内部に"
+   },
+   {
+    "es": "ropa interior",
+    "ja": "下着"
+   }
+  ],
+  "examples": [
+   {
+    "es": "En el interior de la casa hace calor.",
+    "ja": "家の中は暖かいです。"
+   },
+   {
+    "es": "El interior del coche es nuevo.",
+    "ja": "車の内装は新しいです。"
+   }
+  ]
+ },
+ {
+  "id": "exterior",
+  "sid": "2026-00559",
+  "word": "exterior",
+  "ipa": "/eɣsteˈɾjoɾ/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "exteriores"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "外部、外側"
+   ],
+   "es": [
+    "Parte de fuera de algo."
+   ]
+  },
+  "nuance": {
+   "ja": "en el exterior。形容詞「外側の」としても。interior と対。",
+   "es": "Parte de fuera de algo."
+  },
+  "etymology": {
+   "ja": "ラテン語 exterior（より外側の）から。イタリア語 esterno が日常語。西 exterior／伊 esterno の対。",
+   "es": "Parte de fuera de algo."
+  },
+  "minimal": [
+   {
+    "word": "interior",
+    "ja": "内部",
+    "es": "内部"
+   },
+   {
+    "word": "exterior",
+    "ja": "外部",
+    "es": "外部"
+   }
+  ],
+  "synonyms": [
+   "fuera"
+  ],
+  "equivalents": {
+   "en": [
+    "exterior"
+   ],
+   "de": [
+    "Äußeres / außen"
+   ],
+   "fr": [
+    "extérieur"
+   ],
+   "it": [
+    "esterno"
+   ],
+   "pt": [
+    "exterior"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "en el exterior",
+    "ja": "外部に"
+   },
+   {
+    "es": "parte exterior",
+    "ja": "外側の部分"
+   }
+  ],
+  "examples": [
+   {
+    "es": "En el exterior de la casa hay un jardín.",
+    "ja": "家の外に庭があります。"
+   },
+   {
+    "es": "La parte exterior es de madera.",
+    "ja": "外側の部分は木製です。"
+   }
+  ]
+ },
+ {
+  "id": "superior",
+  "sid": "2026-00560",
+  "word": "superior",
+  "ipa": "/supeˈɾjoɾ/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adjective",
+   "label": {
+    "ja": "形容詞",
+    "es": "adjetivo"
+   },
+   "pattern": "superior a + sustantivo"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "上の、上位の"
+   ],
+   "es": [
+    "Que está encima o es mejor que otro."
+   ]
+  },
+  "nuance": {
+   "ja": "la parte superior（上部）、superior a（〜より優れた）。inferior と対。比較級的な形だが más は付けない。",
+   "es": "Que está encima o es mejor que otro."
+  },
+  "etymology": {
+   "ja": "ラテン語 superior から。イタリア語 superiore と同語源で語尾だけ違う。",
+   "es": "Que está encima o es mejor que otro."
+  },
+  "minimal": [
+   {
+    "word": "superior",
+    "ja": "上の・上位の",
+    "es": "上の・上位の"
+   },
+   {
+    "word": "inferior",
+    "ja": "下の・下位の",
+    "es": "下の・下位の"
+   }
+  ],
+  "synonyms": [],
+  "equivalents": {
+   "en": [
+    "upper / superior"
+   ],
+   "de": [
+    "oberer / überlegen"
+   ],
+   "fr": [
+    "supérieur"
+   ],
+   "it": [
+    "superiore"
+   ],
+   "pt": [
+    "superior"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "parte superior",
+    "ja": "上部"
+   },
+   {
+    "es": "superior a",
+    "ja": "〜より優れた"
+   }
+  ],
+  "examples": [
+   {
+    "es": "La parte superior de la casa es nueva.",
+    "ja": "家の上部は新しいです。"
+   },
+   {
+    "es": "Este vino es superior al otro.",
+    "ja": "このワインはもう一方より上です。"
+   }
+  ]
+ }
+]
