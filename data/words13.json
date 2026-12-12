@@ -1,0 +1,3951 @@
+[
+  {
+    "id": "nieto",
+    "sid": "2026-00481",
+    "word": "nieto",
+    "ipa": "/ˈnjeto/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "nietos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "孫（男）"
+      ],
+      "es": [
+        "Hijo de un hijo o de una hija."
+      ]
+    },
+    "nuance": {
+      "ja": "女性は nieta。複数 nietos は孫全体。祖父母 abuelos と対で覚える。",
+      "es": "La forma femenina es nieta."
+    },
+    "etymology": {
+      "ja": "ラテン語 nepos（孫・甥）から。イタリア語 nipote は同語源だが「甥・姪」と「孫」の両方を一語で担う。スペイン語は孫 nieto と甥 sobrino に分かれる点が大きなずれ。",
+      "es": "Del latín nepos. El italiano nipote cubre nieto y sobrino."
+    },
+    "minimal": [
+      {
+        "word": "nieto",
+        "ja": "孫（男）",
+        "es": "孫（男）"
+      },
+      {
+        "word": "nieta",
+        "ja": "孫（女）",
+        "es": "孫（女）"
+      },
+      {
+        "word": "sobrino",
+        "ja": "甥",
+        "es": "甥"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "grandson"
+      ],
+      "de": [
+        "Enkel"
+      ],
+      "fr": [
+        "petit-fils"
+      ],
+      "it": [
+        "nipote"
+      ],
+      "pt": [
+        "neto"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi nieto",
+        "ja": "私の孫"
+      },
+      {
+        "es": "nietos pequeños",
+        "ja": "小さい孫たち"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi nieto tiene cinco años.",
+        "ja": "私の孫は5歳です。"
+      },
+      {
+        "es": "Los abuelos juegan con sus nietos.",
+        "ja": "祖父母は孫たちと遊びます。"
+      }
+    ]
+  },
+  {
+    "id": "nieta",
+    "sid": "2026-00482",
+    "word": "nieta",
+    "ipa": "/ˈnjeta/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "nietas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "孫（女）"
+      ],
+      "es": [
+        "Hija de un hijo o de una hija."
+      ]
+    },
+    "nuance": {
+      "ja": "男性は nieto。la nieta mayor＝長女の孫娘のように mayor/menor で区別する。",
+      "es": "La forma masculina es nieto."
+    },
+    "etymology": {
+      "ja": "nieto の女性形。イタリア語 nipote は男女同形で la nipote と冠詞で区別するが、スペイン語は語尾 -o/-a で区別する。",
+      "es": "Femenino de nieto; el italiano nipote es invariable."
+    },
+    "minimal": [
+      {
+        "word": "nieta",
+        "ja": "孫（女）",
+        "es": "孫（女）"
+      },
+      {
+        "word": "nieto",
+        "ja": "孫（男）",
+        "es": "孫（男）"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "granddaughter"
+      ],
+      "de": [
+        "Enkelin"
+      ],
+      "fr": [
+        "petite-fille"
+      ],
+      "it": [
+        "nipote"
+      ],
+      "pt": [
+        "neta"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi nieta",
+        "ja": "私の孫娘"
+      },
+      {
+        "es": "nieta mayor",
+        "ja": "一番上の孫娘"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi nieta vive cerca de aquí.",
+        "ja": "私の孫娘はこの近くに住んでいます。"
+      },
+      {
+        "es": "Ella es la nieta de la señora García.",
+        "ja": "彼女はガルシアさんの孫娘です。"
+      }
+    ]
+  },
+  {
+    "id": "prima",
+    "sid": "2026-00483",
+    "word": "prima",
+    "ipa": "/ˈpɾima/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "primas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "いとこ（女）"
+      ],
+      "es": [
+        "Hija de un tío o una tía."
+      ]
+    },
+    "nuance": {
+      "ja": "男性は primo。複数 primas は女性のいとこたち。男女混合は primos。",
+      "es": "La forma masculina es primo."
+    },
+    "etymology": {
+      "ja": "ラテン語 primus（第一の）からで、もとは「第一のいとこ」の略。イタリア語 cugina は consobrinus 由来で語根が違う。西 prima／伊 cugina の対で覚える。",
+      "es": "Del latín primus; el italiano cugina viene de consobrinus."
+    },
+    "minimal": [
+      {
+        "word": "prima",
+        "ja": "いとこ（女）",
+        "es": "いとこ（女）"
+      },
+      {
+        "word": "primo",
+        "ja": "いとこ（男）",
+        "es": "いとこ（男）"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "cousin (f)"
+      ],
+      "de": [
+        "Cousine"
+      ],
+      "fr": [
+        "cousine"
+      ],
+      "it": [
+        "cugina"
+      ],
+      "pt": [
+        "prima"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi prima",
+        "ja": "私のいとこ"
+      },
+      {
+        "es": "prima hermana",
+        "ja": "いとこ（同世代）"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi prima estudia en Barcelona.",
+        "ja": "私のいとこはバルセロナで勉強しています。"
+      },
+      {
+        "es": "Salí con mis primas el domingo.",
+        "ja": "日曜日にいとこたちと出かけました。"
+      }
+    ]
+  },
+  {
+    "id": "sobrino",
+    "sid": "2026-00484",
+    "word": "sobrino",
+    "ipa": "/soˈβɾino/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "sobrinos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "甥"
+      ],
+      "es": [
+        "Hijo de un hermano o una hermana."
+      ]
+    },
+    "nuance": {
+      "ja": "女性は sobrina。複数 sobrinos は甥・姪全体。孫 nieto と混同しない。",
+      "es": "La forma femenina es sobrina."
+    },
+    "etymology": {
+      "ja": "ラテン語 sobrinus（いとこ）から意味がずれて「甥」になった。イタリア語 nipote は nepos 由来で孫と兼用。西 sobrino／伊 nipote と、語の切り分け方が全く違う。",
+      "es": "Del latín sobrinus; el italiano nipote viene de nepos."
+    },
+    "minimal": [
+      {
+        "word": "sobrino",
+        "ja": "甥",
+        "es": "甥"
+      },
+      {
+        "word": "sobrina",
+        "ja": "姪",
+        "es": "姪"
+      },
+      {
+        "word": "nieto",
+        "ja": "孫（男）",
+        "es": "孫（男）"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "nephew"
+      ],
+      "de": [
+        "Neffe"
+      ],
+      "fr": [
+        "neveu"
+      ],
+      "it": [
+        "nipote"
+      ],
+      "pt": [
+        "sobrinho"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi sobrino",
+        "ja": "私の甥"
+      },
+      {
+        "es": "sobrino pequeño",
+        "ja": "小さい甥"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi sobrino tiene ocho años.",
+        "ja": "私の甥は8歳です。"
+      },
+      {
+        "es": "Compré un regalo para mi sobrino.",
+        "ja": "甥のためにプレゼントを買いました。"
+      }
+    ]
+  },
+  {
+    "id": "sobrina",
+    "sid": "2026-00485",
+    "word": "sobrina",
+    "ipa": "/soˈβɾina/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "sobrinas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "姪"
+      ],
+      "es": [
+        "Hija de un hermano o una hermana."
+      ]
+    },
+    "nuance": {
+      "ja": "男性は sobrino。la sobrina de mi hermana のように de で関係を示す。",
+      "es": "La forma masculina es sobrino."
+    },
+    "etymology": {
+      "ja": "sobrino の女性形。イタリア語では nipote 一語で男女・孫まで担うため、伊→西では文脈で nieta か sobrina かを判断する必要がある。",
+      "es": "Femenino de sobrino; en italiano, nipote."
+    },
+    "minimal": [
+      {
+        "word": "sobrina",
+        "ja": "姪",
+        "es": "姪"
+      },
+      {
+        "word": "sobrino",
+        "ja": "甥",
+        "es": "甥"
+      },
+      {
+        "word": "nieta",
+        "ja": "孫（女）",
+        "es": "孫（女）"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "niece"
+      ],
+      "de": [
+        "Nichte"
+      ],
+      "fr": [
+        "nièce"
+      ],
+      "it": [
+        "nipote"
+      ],
+      "pt": [
+        "sobrinha"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi sobrina",
+        "ja": "私の姪"
+      },
+      {
+        "es": "sobrina mayor",
+        "ja": "一番上の姪"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi sobrina va a la escuela.",
+        "ja": "私の姪は学校に通っています。"
+      },
+      {
+        "es": "Es la sobrina de mi amigo.",
+        "ja": "彼は私の友達の姪です。"
+      }
+    ]
+  },
+  {
+    "id": "esposo",
+    "sid": "2026-00486",
+    "word": "esposo",
+    "ipa": "/esˈposo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "esposos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "夫、配偶者（男）"
+      ],
+      "es": [
+        "Hombre casado con respecto a su mujer."
+      ]
+    },
+    "nuance": {
+      "ja": "やや改まった語。日常では marido も多い。複数 esposos は「夫婦」。",
+      "es": "En plural, esposos es la pareja casada."
+    },
+    "etymology": {
+      "ja": "ラテン語 sponsus（婚約した人、spondere＝約束する）から。イタリア語 sposo と同語源で、伊 sposo は「花婿」の意味が強い。",
+      "es": "Del latín sponsus, como el italiano sposo."
+    },
+    "minimal": [
+      {
+        "word": "esposo",
+        "ja": "夫",
+        "es": "夫"
+      },
+      {
+        "word": "esposa",
+        "ja": "妻",
+        "es": "妻"
+      },
+      {
+        "word": "marido",
+        "ja": "夫",
+        "es": "夫"
+      }
+    ],
+    "synonyms": [
+      "marido"
+    ],
+    "equivalents": {
+      "en": [
+        "husband",
+        "spouse"
+      ],
+      "de": [
+        "Ehemann"
+      ],
+      "fr": [
+        "époux",
+        "mari"
+      ],
+      "it": [
+        "sposo",
+        "marito"
+      ],
+      "pt": [
+        "esposo",
+        "marido"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi esposo",
+        "ja": "私の夫"
+      },
+      {
+        "es": "los esposos",
+        "ja": "夫婦"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Su esposo trabaja en un banco.",
+        "ja": "彼女の夫は銀行で働いています。"
+      },
+      {
+        "es": "Los esposos viven en Sevilla.",
+        "ja": "その夫婦はセビーリャに住んでいます。"
+      }
+    ]
+  },
+  {
+    "id": "esposa",
+    "sid": "2026-00487",
+    "word": "esposa",
+    "ipa": "/esˈposa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "esposas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "妻、配偶者（女）"
+      ],
+      "es": [
+        "Mujer casada con respecto a su marido."
+      ]
+    },
+    "nuance": {
+      "ja": "日常では mujer（妻）もよく使う。mi mujer＝私の妻。esposa は改まった響き。",
+      "es": "También se dice mi mujer."
+    },
+    "etymology": {
+      "ja": "ラテン語 sponsa から。イタリア語 sposa と同語源で、伊では「花嫁」の意味が中心。西 esposa は結婚後も普通に使う。",
+      "es": "Del latín sponsa, como el italiano sposa."
+    },
+    "minimal": [
+      {
+        "word": "esposa",
+        "ja": "妻",
+        "es": "妻"
+      },
+      {
+        "word": "esposo",
+        "ja": "夫",
+        "es": "夫"
+      },
+      {
+        "word": "mujer",
+        "ja": "妻・女性",
+        "es": "妻・女性"
+      }
+    ],
+    "synonyms": [
+      "mujer"
+    ],
+    "equivalents": {
+      "en": [
+        "wife",
+        "spouse"
+      ],
+      "de": [
+        "Ehefrau"
+      ],
+      "fr": [
+        "épouse",
+        "femme"
+      ],
+      "it": [
+        "sposa",
+        "moglie"
+      ],
+      "pt": [
+        "esposa"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi esposa",
+        "ja": "私の妻"
+      },
+      {
+        "es": "esposa e hijos",
+        "ja": "妻と子供たち"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi esposa es profesora.",
+        "ja": "私の妻は教師です。"
+      },
+      {
+        "es": "Viajé con mi esposa a Italia.",
+        "ja": "妻とイタリアへ旅行しました。"
+      }
+    ]
+  },
+  {
+    "id": "marido",
+    "sid": "2026-00488",
+    "word": "marido",
+    "ipa": "/maˈɾiðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "maridos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "夫"
+      ],
+      "es": [
+        "Hombre casado con respecto a su mujer."
+      ]
+    },
+    "nuance": {
+      "ja": "日常会話で最も普通。esposo はやや改まる。妻は mujer／esposa。",
+      "es": "Es la palabra cotidiana para esposo."
+    },
+    "etymology": {
+      "ja": "ラテン語 maritus（maritare＝結婚させる）から。イタリア語 marito と同語源で形も近い。",
+      "es": "Del latín maritus, como el italiano marito."
+    },
+    "minimal": [
+      {
+        "word": "marido",
+        "ja": "夫",
+        "es": "夫"
+      },
+      {
+        "word": "mujer",
+        "ja": "妻",
+        "es": "妻"
+      },
+      {
+        "word": "esposo",
+        "ja": "夫（改まった）",
+        "es": "夫（改まった）"
+      }
+    ],
+    "synonyms": [
+      "esposo"
+    ],
+    "equivalents": {
+      "en": [
+        "husband"
+      ],
+      "de": [
+        "Ehemann"
+      ],
+      "fr": [
+        "mari"
+      ],
+      "it": [
+        "marito"
+      ],
+      "pt": [
+        "marido"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi marido",
+        "ja": "私の夫"
+      },
+      {
+        "es": "marido y mujer",
+        "ja": "夫婦"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi marido cocina los domingos.",
+        "ja": "私の夫は日曜日に料理します。"
+      },
+      {
+        "es": "¿Cómo se llama tu marido?",
+        "ja": "あなたの夫の名前は何ですか。"
+      }
+    ]
+  },
+  {
+    "id": "amiga",
+    "sid": "2026-00489",
+    "word": "amiga",
+    "ipa": "/aˈmiɣa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "amigas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "友達（女）"
+      ],
+      "es": [
+        "Persona con la que se tiene amistad."
+      ]
+    },
+    "nuance": {
+      "ja": "男性は amigo。una amiga mía＝私の友達の一人。複数 amigas は女性の友達たち。",
+      "es": "La forma masculina es amigo."
+    },
+    "etymology": {
+      "ja": "ラテン語 amica から。イタリア語 amica と同語源で形もほぼ同じ。",
+      "es": "Del latín amica, como el italiano amica."
+    },
+    "minimal": [
+      {
+        "word": "amiga",
+        "ja": "友達（女）",
+        "es": "友達（女）"
+      },
+      {
+        "word": "amigo",
+        "ja": "友達（男）",
+        "es": "友達（男）"
+      }
+    ],
+    "synonyms": [
+      "compañera"
+    ],
+    "equivalents": {
+      "en": [
+        "friend (f)"
+      ],
+      "de": [
+        "Freundin"
+      ],
+      "fr": [
+        "amie"
+      ],
+      "it": [
+        "amica"
+      ],
+      "pt": [
+        "amiga"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "una buena amiga",
+        "ja": "よい友達"
+      },
+      {
+        "es": "amiga de la infancia",
+        "ja": "幼なじみ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi amiga vive en Madrid.",
+        "ja": "私の友達はマドリードに住んでいます。"
+      },
+      {
+        "es": "Salgo con mis amigas mañana.",
+        "ja": "明日、友達たちと出かけます。"
+      }
+    ]
+  },
+  {
+    "id": "nombre",
+    "sid": "2026-00490",
+    "word": "nombre",
+    "ipa": "/ˈnombɾe/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "nombres"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "名前"
+      ],
+      "es": [
+        "Palabra que identifica a una persona o cosa."
+      ]
+    },
+    "nuance": {
+      "ja": "¿Cómo te llamas? と nombre は自己紹介の基本。苗字は apellido。a nombre de＝〜名義で。",
+      "es": "El apellido es el nombre de familia."
+    },
+    "etymology": {
+      "ja": "ラテン語 nomen から。イタリア語 nome と同語源で、-mb- が挿入された形。",
+      "es": "Del latín nomen, como el italiano nome."
+    },
+    "minimal": [
+      {
+        "word": "nombre",
+        "ja": "名前",
+        "es": "名前"
+      },
+      {
+        "word": "apellido",
+        "ja": "苗字",
+        "es": "苗字"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "name"
+      ],
+      "de": [
+        "Name"
+      ],
+      "fr": [
+        "nom",
+        "prénom"
+      ],
+      "it": [
+        "nome"
+      ],
+      "pt": [
+        "nome"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "nombre y apellido",
+        "ja": "姓名"
+      },
+      {
+        "es": "¿cuál es tu nombre?",
+        "ja": "あなたの名前は？"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi nombre es Ana.",
+        "ja": "私の名前はアナです。"
+      },
+      {
+        "es": "No recuerdo su nombre.",
+        "ja": "彼の名前を思い出せません。"
+      }
+    ]
+  },
+  {
+    "id": "apellido",
+    "sid": "2026-00491",
+    "word": "apellido",
+    "ipa": "/apeˈʎiðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "apellidos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "苗字、姓"
+      ],
+      "es": [
+        "Nombre de familia que sigue al nombre propio."
+      ]
+    },
+    "nuance": {
+      "ja": "スペインでは父方・母方の二つの apellido を持つのが普通。nombre と対で覚える。",
+      "es": "En España se usan dos apellidos."
+    },
+    "etymology": {
+      "ja": "apellidar（呼ぶ、ラテン語 appellare）から。イタリア語 cognome はラテン語 cognomen 由来で語根が違う。西 apellido／伊 cognome の対で覚える。",
+      "es": "De appellare; el italiano cognome viene de cognomen."
+    },
+    "minimal": [
+      {
+        "word": "apellido",
+        "ja": "苗字",
+        "es": "苗字"
+      },
+      {
+        "word": "nombre",
+        "ja": "名前",
+        "es": "名前"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "surname",
+        "last name"
+      ],
+      "de": [
+        "Nachname"
+      ],
+      "fr": [
+        "nom de famille"
+      ],
+      "it": [
+        "cognome"
+      ],
+      "pt": [
+        "sobrenome",
+        "apelido"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "nombre y apellidos",
+        "ja": "姓名"
+      },
+      {
+        "es": "primer apellido",
+        "ja": "第一の苗字（父方）"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Cuál es tu apellido?",
+        "ja": "あなたの苗字は何ですか。"
+      },
+      {
+        "es": "Escribe tu nombre y apellido.",
+        "ja": "姓名を書いてください。"
+      }
+    ]
+  },
+  {
+    "id": "edad",
+    "sid": "2026-00492",
+    "word": "edad",
+    "ipa": "/eˈðað/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "edades"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "年齢"
+      ],
+      "es": [
+        "Años que tiene una persona."
+      ]
+    },
+    "nuance": {
+      "ja": "tener + 数 + años で年齢を言う。¿Qué edad tienes?＝何歳ですか。de mi edad＝私と同い年の。",
+      "es": "Se dice tener años: tengo veinte años."
+    },
+    "etymology": {
+      "ja": "ラテン語 aetas（aevum＝時代・一生）から。イタリア語 età と同語源で、語尾 -dad／-tà の対応が見える。",
+      "es": "Del latín aetas, como el italiano età."
+    },
+    "minimal": [
+      {
+        "word": "edad",
+        "ja": "年齢",
+        "es": "年齢"
+      },
+      {
+        "word": "año",
+        "ja": "年・歳",
+        "es": "年・歳"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "age"
+      ],
+      "de": [
+        "Alter"
+      ],
+      "fr": [
+        "âge"
+      ],
+      "it": [
+        "età"
+      ],
+      "pt": [
+        "idade"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "¿qué edad tienes?",
+        "ja": "何歳ですか"
+      },
+      {
+        "es": "de mi edad",
+        "ja": "私と同い年の"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Qué edad tiene tu hermana?",
+        "ja": "あなたの姉妹は何歳ですか。"
+      },
+      {
+        "es": "A mi edad, viajo mucho.",
+        "ja": "私の年齢でも、よく旅行します。"
+      }
+    ]
+  },
+  {
+    "id": "nacimiento",
+    "sid": "2026-00493",
+    "word": "nacimiento",
+    "ipa": "/naθiˈmjento/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "nacimientos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "誕生、出生"
+      ],
+      "es": [
+        "Momento en que nace una persona."
+      ]
+    },
+    "nuance": {
+      "ja": "fecha de nacimiento＝生年月日で、書類・試験の定番。cumpleaños（誕生日）と区別する。",
+      "es": "Fecha de nacimiento es un dato oficial."
+    },
+    "etymology": {
+      "ja": "nacer（ラテン語 nasci）+ -miento。イタリア語 nascita も nascere からで作りは平行だが語尾が違う。",
+      "es": "De nacer; el italiano nascita, de nascere."
+    },
+    "minimal": [
+      {
+        "word": "nacimiento",
+        "ja": "誕生",
+        "es": "誕生"
+      },
+      {
+        "word": "cumpleaños",
+        "ja": "誕生日",
+        "es": "誕生日"
+      },
+      {
+        "word": "muerte",
+        "ja": "死",
+        "es": "死"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "birth"
+      ],
+      "de": [
+        "Geburt"
+      ],
+      "fr": [
+        "naissance"
+      ],
+      "it": [
+        "nascita"
+      ],
+      "pt": [
+        "nascimento"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "fecha de nacimiento",
+        "ja": "生年月日"
+      },
+      {
+        "es": "lugar de nacimiento",
+        "ja": "出生地"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi fecha de nacimiento es el 3 de mayo.",
+        "ja": "私の生年月日は5月3日です。"
+      },
+      {
+        "es": "El nacimiento del bebé fue en febrero.",
+        "ja": "赤ちゃんの誕生は2月でした。"
+      }
+    ]
+  },
+  {
+    "id": "boda",
+    "sid": "2026-00494",
+    "word": "boda",
+    "ipa": "/ˈboða/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "bodas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "結婚式"
+      ],
+      "es": [
+        "Ceremonia en la que dos personas se casan."
+      ]
+    },
+    "nuance": {
+      "ja": "結婚そのもの・結婚生活は matrimonio、式・披露宴は boda。invitado a una boda＝結婚式の招待客。",
+      "es": "La ceremonia es la boda; el estado, el matrimonio."
+    },
+    "etymology": {
+      "ja": "ラテン語 vota（誓い、votum の複数）から。イタリア語 matrimonio／nozze とは語根が違い、西 boda は「誓い」由来という点が覚えどころ。",
+      "es": "Del latín vota; en italiano, matrimonio o nozze."
+    },
+    "minimal": [
+      {
+        "word": "boda",
+        "ja": "結婚式",
+        "es": "結婚式"
+      },
+      {
+        "word": "matrimonio",
+        "ja": "結婚",
+        "es": "結婚"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "wedding"
+      ],
+      "de": [
+        "Hochzeit"
+      ],
+      "fr": [
+        "mariage"
+      ],
+      "it": [
+        "matrimonio",
+        "nozze"
+      ],
+      "pt": [
+        "casamento",
+        "boda"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ir a una boda",
+        "ja": "結婚式に行く"
+      },
+      {
+        "es": "boda en junio",
+        "ja": "6月の結婚式"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La boda es en junio.",
+        "ja": "結婚式は6月です。"
+      },
+      {
+        "es": "Fui a la boda de mi prima.",
+        "ja": "いとこの結婚式に行きました。"
+      }
+    ]
+  },
+  {
+    "id": "matrimonio",
+    "sid": "2026-00495",
+    "word": "matrimonio",
+    "ipa": "/matɾiˈmonjo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "matrimonios"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "結婚、夫婦"
+      ],
+      "es": [
+        "Unión legal de dos personas; también la pareja casada."
+      ]
+    },
+    "nuance": {
+      "ja": "結婚生活・制度は matrimonio、式は boda。un matrimonio joven＝若い夫婦とも言える。",
+      "es": "También significa la pareja: un matrimonio joven."
+    },
+    "etymology": {
+      "ja": "ラテン語 matrimonium（mater＝母）から。イタリア語 matrimonio と同語源・同形。",
+      "es": "Del latín matrimonium, como el italiano matrimonio."
+    },
+    "minimal": [
+      {
+        "word": "matrimonio",
+        "ja": "結婚・夫婦",
+        "es": "結婚・夫婦"
+      },
+      {
+        "word": "boda",
+        "ja": "結婚式",
+        "es": "結婚式"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "marriage",
+        "married couple"
+      ],
+      "de": [
+        "Ehe"
+      ],
+      "fr": [
+        "mariage"
+      ],
+      "it": [
+        "matrimonio"
+      ],
+      "pt": [
+        "matrimónio",
+        "casamento"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "matrimonio civil",
+        "ja": "民事婚"
+      },
+      {
+        "es": "un matrimonio feliz",
+        "ja": "幸せな夫婦"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Su matrimonio es muy feliz.",
+        "ja": "彼らの結婚生活はとても幸せです。"
+      },
+      {
+        "es": "Conozco a un matrimonio español.",
+        "ja": "スペイン人の夫婦を知っています。"
+      }
+    ]
+  },
+  {
+    "id": "soltero",
+    "sid": "2026-00496",
+    "word": "soltero",
+    "ipa": "/solˈteɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "soltero/soltera, solteros/solteras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "独身の"
+      ],
+      "es": [
+        "Que no está casado."
+      ]
+    },
+    "nuance": {
+      "ja": "estar soltero と estar を使うのが普通。女性は soltera。casado の反対。",
+      "es": "Se dice estar soltero; lo contrario es casado."
+    },
+    "etymology": {
+      "ja": "suelto（解かれた、soltar）からで「縛られていない人」。イタリア語 celibe（男性）／nubile（女性）はラテン語 caelebs／nubilis 由来で語根が違い、男女で語が分かれる点も対照的。",
+      "es": "De suelto; el italiano celibe/nubile es otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "soltero",
+        "ja": "独身の",
+        "es": "独身の"
+      },
+      {
+        "word": "casado",
+        "ja": "既婚の",
+        "es": "既婚の"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "single"
+      ],
+      "de": [
+        "ledig"
+      ],
+      "fr": [
+        "célibataire"
+      ],
+      "it": [
+        "celibe",
+        "nubile",
+        "single"
+      ],
+      "pt": [
+        "solteiro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar soltero",
+        "ja": "独身である"
+      },
+      {
+        "es": "madre soltera",
+        "ja": "シングルマザー"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi hermano está soltero.",
+        "ja": "私の兄は独身です。"
+      },
+      {
+        "es": "Ella es soltera y vive sola.",
+        "ja": "彼女は独身で一人暮らしです。"
+      }
+    ]
+  },
+  {
+    "id": "casado",
+    "sid": "2026-00497",
+    "word": "casado",
+    "ipa": "/kaˈsaðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "casado/casada, casados/casadas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "結婚している、既婚の"
+      ],
+      "es": [
+        "Que tiene marido o mujer."
+      ]
+    },
+    "nuance": {
+      "ja": "estar casado con 〜＝〜と結婚している。casarse（結婚する）の過去分詞。",
+      "es": "Estar casado con alguien."
+    },
+    "etymology": {
+      "ja": "casa（家）から casarse＝家を持つ＝結婚する、という発想。イタリア語 sposato は sponsus 由来で語根が違う。西 casado／伊 sposato の対で覚える。",
+      "es": "De casa; el italiano sposato viene de sponsus."
+    },
+    "minimal": [
+      {
+        "word": "casado",
+        "ja": "既婚の",
+        "es": "既婚の"
+      },
+      {
+        "word": "soltero",
+        "ja": "独身の",
+        "es": "独身の"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "married"
+      ],
+      "de": [
+        "verheiratet"
+      ],
+      "fr": [
+        "marié"
+      ],
+      "it": [
+        "sposato"
+      ],
+      "pt": [
+        "casado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar casado",
+        "ja": "結婚している"
+      },
+      {
+        "es": "casado con Ana",
+        "ja": "アナと結婚している"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Estoy casado desde 2020.",
+        "ja": "2020年から結婚しています。"
+      },
+      {
+        "es": "Mi hermana está casada con un italiano.",
+        "ja": "私の姉妹はイタリア人と結婚しています。"
+      }
+    ]
+  },
+  {
+    "id": "divorciado",
+    "sid": "2026-00498",
+    "word": "divorciado",
+    "ipa": "/diβoɾˈθjaðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "divorciado/divorciada, divorciados/divorciadas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "離婚した"
+      ],
+      "es": [
+        "Que ya no está casado por divorcio."
+      ]
+    },
+    "nuance": {
+      "ja": "estar divorciado。名詞 divorcio＝離婚。soltero とは区別される身分表示。",
+      "es": "Estar divorciado; el sustantivo es divorcio."
+    },
+    "etymology": {
+      "ja": "ラテン語 divortium（divertere＝分かれる）から。イタリア語 divorziato と同語源。",
+      "es": "Del latín divortium, como el italiano divorziato."
+    },
+    "minimal": [
+      {
+        "word": "divorciado",
+        "ja": "離婚した",
+        "es": "離婚した"
+      },
+      {
+        "word": "casado",
+        "ja": "既婚の",
+        "es": "既婚の"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "divorced"
+      ],
+      "de": [
+        "geschieden"
+      ],
+      "fr": [
+        "divorcé"
+      ],
+      "it": [
+        "divorziato"
+      ],
+      "pt": [
+        "divorciado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar divorciado",
+        "ja": "離婚している"
+      },
+      {
+        "es": "padres divorciados",
+        "ja": "離婚した両親"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Él está divorciado.",
+        "ja": "彼は離婚しています。"
+      },
+      {
+        "es": "Sus padres están divorciados.",
+        "ja": "彼の両親は離婚しています。"
+      }
+    ]
+  },
+  {
+    "id": "viudo",
+    "sid": "2026-00499",
+    "word": "viudo",
+    "ipa": "/ˈbjuðo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "viudo/viuda, viudos/viudas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "配偶者を亡くした、未亡人の"
+      ],
+      "es": [
+        "Que ha perdido a su marido o mujer por muerte."
+      ]
+    },
+    "nuance": {
+      "ja": "女性は viuda（未亡人）。名詞としても使う。estar／ser viudo 両方あり。",
+      "es": "La forma femenina es viuda."
+    },
+    "etymology": {
+      "ja": "ラテン語 viduus（欠けた、空の）から。イタリア語 vedovo／vedova と同語源で、v- の脱落など形の違いが見える。",
+      "es": "Del latín viduus, como el italiano vedovo."
+    },
+    "minimal": [
+      {
+        "word": "viudo",
+        "ja": "配偶者を亡くした（男）",
+        "es": "配偶者を亡くした（男）"
+      },
+      {
+        "word": "viuda",
+        "ja": "未亡人",
+        "es": "未亡人"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "widowed",
+        "widower"
+      ],
+      "de": [
+        "verwitwet",
+        "Witwer"
+      ],
+      "fr": [
+        "veuf"
+      ],
+      "it": [
+        "vedovo"
+      ],
+      "pt": [
+        "viúvo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "quedarse viudo",
+        "ja": "配偶者を亡くす"
+      },
+      {
+        "es": "una viuda",
+        "ja": "未亡人"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi abuelo es viudo.",
+        "ja": "私の祖父は妻を亡くしています。"
+      },
+      {
+        "es": "La viuda vive con su hija.",
+        "ja": "未亡人は娘と住んでいます。"
+      }
+    ]
+  },
+  {
+    "id": "pariente",
+    "sid": "2026-00500",
+    "word": "pariente",
+    "ipa": "/paˈɾjente/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "parientes",
+      "pattern": "男女同形 la pariente"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "親戚、親類"
+      ],
+      "es": [
+        "Persona de la misma familia."
+      ]
+    },
+    "nuance": {
+      "ja": "familia（家族全体）に対し pariente は親戚一人ひとり。un pariente lejano＝遠い親戚。",
+      "es": "Un pariente es un miembro de la familia."
+    },
+    "etymology": {
+      "ja": "ラテン語 parens（親、parere＝産む）から意味が広がった。イタリア語 parente と同語源・ほぼ同形。",
+      "es": "Del latín parens, como el italiano parente."
+    },
+    "minimal": [
+      {
+        "word": "pariente",
+        "ja": "親戚",
+        "es": "親戚"
+      },
+      {
+        "word": "familia",
+        "ja": "家族",
+        "es": "家族"
+      }
+    ],
+    "synonyms": [
+      "familiar"
+    ],
+    "equivalents": {
+      "en": [
+        "relative"
+      ],
+      "de": [
+        "Verwandte"
+      ],
+      "fr": [
+        "parent"
+      ],
+      "it": [
+        "parente"
+      ],
+      "pt": [
+        "parente"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un pariente cercano",
+        "ja": "近い親戚"
+      },
+      {
+        "es": "parientes lejanos",
+        "ja": "遠い親戚"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo parientes en México.",
+        "ja": "メキシコに親戚がいます。"
+      },
+      {
+        "es": "Es un pariente de mi madre.",
+        "ja": "彼は母の親戚です。"
+      }
+    ]
+  },
+  {
+    "id": "gemelo",
+    "sid": "2026-00501",
+    "word": "gemelo",
+    "ipa": "/xeˈmelo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "gemelos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "双子（男）、双子の"
+      ],
+      "es": [
+        "Hermano nacido en el mismo parto que otro."
+      ]
+    },
+    "nuance": {
+      "ja": "女性は gemela。複数 gemelos＝双子。形容詞としても「双子の」。hermanos gemelos。",
+      "es": "La forma femenina es gemela."
+    },
+    "etymology": {
+      "ja": "ラテン語 gemellus（geminus＝二重の）から。イタリア語 gemello と同語源で、ll の対応が見える。",
+      "es": "Del latín gemellus, como el italiano gemello."
+    },
+    "minimal": [
+      {
+        "word": "gemelo",
+        "ja": "双子（男）",
+        "es": "双子（男）"
+      },
+      {
+        "word": "gemela",
+        "ja": "双子（女）",
+        "es": "双子（女）"
+      }
+    ],
+    "synonyms": [
+      "mellizo"
+    ],
+    "equivalents": {
+      "en": [
+        "twin"
+      ],
+      "de": [
+        "Zwilling"
+      ],
+      "fr": [
+        "jumeau"
+      ],
+      "it": [
+        "gemello"
+      ],
+      "pt": [
+        "gêmeo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hermanos gemelos",
+        "ja": "双子の兄弟"
+      },
+      {
+        "es": "mi gemelo",
+        "ja": "私の双子の片割れ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo un hermano gemelo.",
+        "ja": "私には双子の兄（弟）がいます。"
+      },
+      {
+        "es": "Las gemelas van a la misma escuela.",
+        "ja": "双子の姉妹は同じ学校に通っています。"
+      }
+    ]
+  },
+  {
+    "id": "embarazo",
+    "sid": "2026-00502",
+    "word": "embarazo",
+    "ipa": "/embaˈɾaθo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "embarazos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "妊娠"
+      ],
+      "es": [
+        "Estado de la mujer que espera un hijo."
+      ]
+    },
+    "nuance": {
+      "ja": "estar embarazada＝妊娠している。embarazo は名詞。英語 embarrass（恥ずかしさ）とは無関係の false friend。",
+      "es": "No tiene relación con el inglés embarrass."
+    },
+    "etymology": {
+      "ja": "ポルトガル語 embaraço（もつれ・妨げ）経由とされる。イタリア語 gravidanza は gravida（重い）由来で語根が全く違う。西 embarazo／伊 gravidanza の対で覚える。",
+      "es": "Del portugués embaraço; el italiano gravidanza es otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "embarazo",
+        "ja": "妊娠",
+        "es": "妊娠"
+      },
+      {
+        "word": "embarazada",
+        "ja": "妊娠している",
+        "es": "妊娠している"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "pregnancy"
+      ],
+      "de": [
+        "Schwangerschaft"
+      ],
+      "fr": [
+        "grossesse"
+      ],
+      "it": [
+        "gravidanza"
+      ],
+      "pt": [
+        "gravidez"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "durante el embarazo",
+        "ja": "妊娠中"
+      },
+      {
+        "es": "prueba de embarazo",
+        "ja": "妊娠検査"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El embarazo dura nueve meses.",
+        "ja": "妊娠は9か月続きます。"
+      },
+      {
+        "es": "Durante el embarazo, descansa mucho.",
+        "ja": "妊娠中、彼女はよく休みます。"
+      }
+    ]
+  },
+  {
+    "id": "embarazada",
+    "sid": "2026-00503",
+    "word": "embarazada",
+    "ipa": "/embaɾaˈθaða/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞",
+        "es": "adjetivo"
+      },
+      "pattern": "embarazada（女性形のみ通常）"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "妊娠している"
+      ],
+      "es": [
+        "Que espera un hijo."
+      ]
+    },
+    "nuance": {
+      "ja": "estar embarazada が定型。英語 embarrassed（恥ずかしい）ではない最重要 false friend。恥ずかしいは avergonzado。",
+      "es": "No es embarrassed: es estar esperando un hijo."
+    },
+    "etymology": {
+      "ja": "embarazo の形容詞形。イタリア語 incinta はラテン語 incincta（帯を締めていない）由来で語根が違う。西 embarazada／伊 incinta の対で覚える。",
+      "es": "De embarazo; el italiano incinta es otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "embarazada",
+        "ja": "妊娠している",
+        "es": "妊娠している"
+      },
+      {
+        "word": "avergonzado",
+        "ja": "恥ずかしい",
+        "es": "恥ずかしい"
+      }
+    ],
+    "synonyms": [
+      "encinta"
+    ],
+    "equivalents": {
+      "en": [
+        "pregnant"
+      ],
+      "de": [
+        "schwanger"
+      ],
+      "fr": [
+        "enceinte"
+      ],
+      "it": [
+        "incinta"
+      ],
+      "pt": [
+        "grávida"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "estar embarazada",
+        "ja": "妊娠している"
+      },
+      {
+        "es": "embarazada de tres meses",
+        "ja": "妊娠3か月"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi hermana está embarazada.",
+        "ja": "私の姉妹は妊娠しています。"
+      },
+      {
+        "es": "Está embarazada de cinco meses.",
+        "ja": "彼女は妊娠5か月です。"
+      }
+    ]
+  },
+  {
+    "id": "regalo",
+    "sid": "2026-00504",
+    "word": "regalo",
+    "ipa": "/reˈɣalo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "regalos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "贈り物、プレゼント"
+      ],
+      "es": [
+        "Cosa que se da a alguien sin pedir nada."
+      ]
+    },
+    "nuance": {
+      "ja": "regalo de cumpleaños＝誕生日プレゼント。hacer un regalo＝プレゼントをする。",
+      "es": "Hacer un regalo a alguien."
+    },
+    "etymology": {
+      "ja": "regalar（贈る、もとはもてなす）からで、フランス語 régal（ごちそう）系とされる。イタリア語 regalo はスペイン語からの借用で形が同じ。",
+      "es": "De regalar; el italiano regalo es préstamo del español."
+    },
+    "minimal": [
+      {
+        "word": "regalo",
+        "ja": "贈り物",
+        "es": "贈り物"
+      },
+      {
+        "word": "cumpleaños",
+        "ja": "誕生日",
+        "es": "誕生日"
+      }
+    ],
+    "synonyms": [
+      "presente"
+    ],
+    "equivalents": {
+      "en": [
+        "gift",
+        "present"
+      ],
+      "de": [
+        "Geschenk"
+      ],
+      "fr": [
+        "cadeau"
+      ],
+      "it": [
+        "regalo"
+      ],
+      "pt": [
+        "presente",
+        "prenda"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "regalo de cumpleaños",
+        "ja": "誕生日プレゼント"
+      },
+      {
+        "es": "hacer un regalo",
+        "ja": "プレゼントをする"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Compré un regalo para mi madre.",
+        "ja": "母のためにプレゼントを買いました。"
+      },
+      {
+        "es": "Gracias por el regalo.",
+        "ja": "プレゼントありがとう。"
+      }
+    ]
+  },
+  {
+    "id": "dinero",
+    "sid": "2026-00505",
+    "word": "dinero",
+    "ipa": "/diˈneɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "dineros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "お金"
+      ],
+      "es": [
+        "Monedas y billetes para comprar cosas."
+      ]
+    },
+    "nuance": {
+      "ja": "通常は不可算で複数にしない。ganar dinero＝稼ぐ、gastar dinero＝使う。",
+      "es": "Normalmente no se usa en plural."
+    },
+    "etymology": {
+      "ja": "ラテン語 denarius（古代ローマの銀貨）から。イタリア語 denaro は同語源だが文語的で、日常は soldi（複数）。西 dinero／伊 soldi の対で覚える。",
+      "es": "Del latín denarius; en italiano cotidiano, soldi."
+    },
+    "minimal": [
+      {
+        "word": "dinero",
+        "ja": "お金",
+        "es": "お金"
+      },
+      {
+        "word": "precio",
+        "ja": "値段",
+        "es": "値段"
+      }
+    ],
+    "synonyms": [
+      "plata"
+    ],
+    "equivalents": {
+      "en": [
+        "money"
+      ],
+      "de": [
+        "Geld"
+      ],
+      "fr": [
+        "argent"
+      ],
+      "it": [
+        "soldi",
+        "denaro"
+      ],
+      "pt": [
+        "dinheiro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ganar dinero",
+        "ja": "お金を稼ぐ"
+      },
+      {
+        "es": "mucho dinero",
+        "ja": "たくさんのお金"
+      }
+    ],
+    "examples": [
+      {
+        "es": "No tengo dinero hoy.",
+        "ja": "今日はお金がありません。"
+      },
+      {
+        "es": "El dinero está en el banco.",
+        "ja": "お金は銀行にあります。"
+      }
+    ]
+  },
+  {
+    "id": "sobre",
+    "sid": "2026-00506",
+    "word": "sobre",
+    "ipa": "/ˈsoβɾe/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "sobres"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "封筒；（前置詞）〜の上に、〜について"
+      ],
+      "es": [
+        "Cubierta de papel para cartas; también preposición."
+      ]
+    },
+    "nuance": {
+      "ja": "名詞 el sobre＝封筒、前置詞 sobre la mesa＝机の上に、と同形二役。出産祝いなどお金を入れる封筒も sobre。",
+      "es": "Como sustantivo es la cubierta de la carta."
+    },
+    "etymology": {
+      "ja": "ラテン語 super（上に）からで「覆うもの」が封筒になった。イタリア語 busta は後期ラテン語系で語根が違う。西 sobre／伊 busta の対で覚える。",
+      "es": "Del latín super; el italiano busta es otra palabra."
+    },
+    "minimal": [
+      {
+        "word": "sobre",
+        "ja": "封筒・〜の上に",
+        "es": "封筒・〜の上に"
+      },
+      {
+        "word": "carta",
+        "ja": "手紙",
+        "es": "手紙"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "envelope",
+        "on",
+        "about"
+      ],
+      "de": [
+        "Umschlag",
+        "auf"
+      ],
+      "fr": [
+        "enveloppe",
+        "sur"
+      ],
+      "it": [
+        "busta",
+        "sopra"
+      ],
+      "pt": [
+        "envelope",
+        "sobre"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un sobre blanco",
+        "ja": "白い封筒"
+      },
+      {
+        "es": "dinero en un sobre",
+        "ja": "封筒に入れたお金"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Puse el dinero en un sobre.",
+        "ja": "お金を封筒に入れました。"
+      },
+      {
+        "es": "El libro está sobre la mesa.",
+        "ja": "本は机の上にあります。"
+      }
+    ]
+  },
+  {
+    "id": "suegro",
+    "sid": "2026-00507",
+    "word": "suegro",
+    "ipa": "/ˈsweɣɾo/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "suegros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "義父（配偶者の父）"
+      ],
+      "es": [
+        "Padre del marido o de la mujer."
+      ]
+    },
+    "nuance": {
+      "ja": "複数 suegros は「義父母」。女性は suegra。日本の「舅」に当たる。",
+      "es": "En plural, suegros son los padres políticos."
+    },
+    "etymology": {
+      "ja": "ラテン語 socer から。イタリア語 suocero と同語源で、-gr-／-cer- の形の違いが見える。",
+      "es": "Del latín socer, como el italiano suocero."
+    },
+    "minimal": [
+      {
+        "word": "suegro",
+        "ja": "義父",
+        "es": "義父"
+      },
+      {
+        "word": "suegra",
+        "ja": "義母",
+        "es": "義母"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "father-in-law"
+      ],
+      "de": [
+        "Schwiegervater"
+      ],
+      "fr": [
+        "beau-père"
+      ],
+      "it": [
+        "suocero"
+      ],
+      "pt": [
+        "sogro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mis suegros",
+        "ja": "義父母"
+      },
+      {
+        "es": "casa de mis suegros",
+        "ja": "義父母の家"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi suegro vive en el campo.",
+        "ja": "義父は田舎に住んでいます。"
+      },
+      {
+        "es": "Visito a mis suegros en Navidad.",
+        "ja": "クリスマスに義父母を訪ねます。"
+      }
+    ]
+  },
+  {
+    "id": "suegra",
+    "sid": "2026-00508",
+    "word": "suegra",
+    "ipa": "/ˈsweɣɾa/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "suegras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "義母（配偶者の母）"
+      ],
+      "es": [
+        "Madre del marido o de la mujer."
+      ]
+    },
+    "nuance": {
+      "ja": "男性は suegro。日本の「姑」に当たる。",
+      "es": "La forma masculina es suegro."
+    },
+    "etymology": {
+      "ja": "ラテン語 socrus から。イタリア語 suocera と同語源。",
+      "es": "Del latín socrus, como el italiano suocera."
+    },
+    "minimal": [
+      {
+        "word": "suegra",
+        "ja": "義母",
+        "es": "義母"
+      },
+      {
+        "word": "suegro",
+        "ja": "義父",
+        "es": "義父"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "mother-in-law"
+      ],
+      "de": [
+        "Schwiegermutter"
+      ],
+      "fr": [
+        "belle-mère"
+      ],
+      "it": [
+        "suocera"
+      ],
+      "pt": [
+        "sogra"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi suegra",
+        "ja": "私の義母"
+      },
+      {
+        "es": "suegra y nuera",
+        "ja": "姑と嫁"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi suegra cocina muy bien.",
+        "ja": "義母は料理がとても上手です。"
+      },
+      {
+        "es": "Hablo con mi suegra por teléfono.",
+        "ja": "義母と電話で話します。"
+      }
+    ]
+  },
+  {
+    "id": "yerno",
+    "sid": "2026-00509",
+    "word": "yerno",
+    "ipa": "/ˈʝeɾno/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "yernos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "婿（娘の夫）"
+      ],
+      "es": [
+        "Marido de la hija."
+      ]
+    },
+    "nuance": {
+      "ja": "嫁は nuera と対。suegros から見た関係の語。",
+      "es": "La pareja es nuera, la mujer del hijo."
+    },
+    "etymology": {
+      "ja": "ラテン語 gener から。イタリア語 genero と同語源で、g→y の変化で形が離れた。",
+      "es": "Del latín gener, como el italiano genero."
+    },
+    "minimal": [
+      {
+        "word": "yerno",
+        "ja": "婿",
+        "es": "婿"
+      },
+      {
+        "word": "nuera",
+        "ja": "嫁",
+        "es": "嫁"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "son-in-law"
+      ],
+      "de": [
+        "Schwiegersohn"
+      ],
+      "fr": [
+        "gendre"
+      ],
+      "it": [
+        "genero"
+      ],
+      "pt": [
+        "genro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi yerno",
+        "ja": "私の婿"
+      },
+      {
+        "es": "yerno y nuera",
+        "ja": "婿と嫁"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi yerno trabaja en Tokio.",
+        "ja": "婿は東京で働いています。"
+      },
+      {
+        "es": "El yerno ayuda a sus suegros.",
+        "ja": "婿は義父母を手伝います。"
+      }
+    ]
+  },
+  {
+    "id": "nuera",
+    "sid": "2026-00510",
+    "word": "nuera",
+    "ipa": "/ˈnweɾa/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "nueras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "嫁（息子の妻）"
+      ],
+      "es": [
+        "Mujer del hijo."
+      ]
+    },
+    "nuance": {
+      "ja": "婿は yerno と対。suegra（姑）と組で覚える。",
+      "es": "La pareja es yerno, el marido de la hija."
+    },
+    "etymology": {
+      "ja": "ラテン語 nurus から。イタリア語 nuora と同語源で形も近い。",
+      "es": "Del latín nurus, como el italiano nuora."
+    },
+    "minimal": [
+      {
+        "word": "nuera",
+        "ja": "嫁",
+        "es": "嫁"
+      },
+      {
+        "word": "yerno",
+        "ja": "婿",
+        "es": "婿"
+      },
+      {
+        "word": "suegra",
+        "ja": "姑",
+        "es": "姑"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "daughter-in-law"
+      ],
+      "de": [
+        "Schwiegertochter"
+      ],
+      "fr": [
+        "belle-fille"
+      ],
+      "it": [
+        "nuora"
+      ],
+      "pt": [
+        "nora"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi nuera",
+        "ja": "私の嫁"
+      },
+      {
+        "es": "suegra y nuera",
+        "ja": "姑と嫁"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi nuera es muy amable.",
+        "ja": "嫁はとても親切です。"
+      },
+      {
+        "es": "La nuera visita a su suegra.",
+        "ja": "嫁は姑を訪ねます。"
+      }
+    ]
+  },
+  {
+    "id": "cunado",
+    "sid": "2026-00511",
+    "word": "cuñado",
+    "ipa": "/kuˈɲaðo/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "cuñados"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "義兄弟（配偶者の兄弟／姉妹の夫）"
+      ],
+      "es": [
+        "Hermano del marido o de la mujer; marido de la hermana."
+      ]
+    },
+    "nuance": {
+      "ja": "女性は cuñada。複数 cuñados は義兄弟姉妹全体。",
+      "es": "La forma femenina es cuñada."
+    },
+    "etymology": {
+      "ja": "ラテン語 cognatus（血のつながった）から。イタリア語 cognato と同語源で、gn→ñ の対応が見える。",
+      "es": "Del latín cognatus, como el italiano cognato."
+    },
+    "minimal": [
+      {
+        "word": "cuñado",
+        "ja": "義兄弟",
+        "es": "義兄弟"
+      },
+      {
+        "word": "cuñada",
+        "ja": "義姉妹",
+        "es": "義姉妹"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "brother-in-law"
+      ],
+      "de": [
+        "Schwager"
+      ],
+      "fr": [
+        "beau-frère"
+      ],
+      "it": [
+        "cognato"
+      ],
+      "pt": [
+        "cunhado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi cuñado",
+        "ja": "私の義兄弟"
+      },
+      {
+        "es": "cuñados y suegros",
+        "ja": "義兄弟と義父母"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi cuñado vive cerca.",
+        "ja": "義兄弟は近くに住んでいます。"
+      },
+      {
+        "es": "Salí con mi cuñado ayer.",
+        "ja": "昨日、義兄弟と出かけました。"
+      }
+    ]
+  },
+  {
+    "id": "cunada",
+    "sid": "2026-00512",
+    "word": "cuñada",
+    "ipa": "/kuˈɲaða/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "cuñadas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "義姉妹（配偶者の姉妹／兄弟の妻）"
+      ],
+      "es": [
+        "Hermana del marido o de la mujer; mujer del hermano."
+      ]
+    },
+    "nuance": {
+      "ja": "男性は cuñado。姉の夫も義理の関係では cuñado 側になる。",
+      "es": "La forma masculina es cuñado."
+    },
+    "etymology": {
+      "ja": "cuñado の女性形。イタリア語 cognata と同語源。",
+      "es": "Femenino de cuñado; en italiano, cognata."
+    },
+    "minimal": [
+      {
+        "word": "cuñada",
+        "ja": "義姉妹",
+        "es": "義姉妹"
+      },
+      {
+        "word": "cuñado",
+        "ja": "義兄弟",
+        "es": "義兄弟"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "sister-in-law"
+      ],
+      "de": [
+        "Schwägerin"
+      ],
+      "fr": [
+        "belle-sœur"
+      ],
+      "it": [
+        "cognata"
+      ],
+      "pt": [
+        "cunhada"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi cuñada",
+        "ja": "私の義姉妹"
+      },
+      {
+        "es": "cuñada mayor",
+        "ja": "義姉"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi cuñada tiene un bebé.",
+        "ja": "義姉妹には赤ちゃんがいます。"
+      },
+      {
+        "es": "Hablo mucho con mi cuñada.",
+        "ja": "義姉妹とよく話します。"
+      }
+    ]
+  },
+  {
+    "id": "padrino",
+    "sid": "2026-00513",
+    "word": "padrino",
+    "ipa": "/paˈðɾino/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "padrinos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "名付け親（男）、ゴッドファーザー"
+      ],
+      "es": [
+        "Hombre que presenta a un niño en el bautismo."
+      ]
+    },
+    "nuance": {
+      "ja": "女性は madrina。複数 padrinos は名付け親二人。結婚式の立会人も指す。",
+      "es": "La forma femenina es madrina."
+    },
+    "etymology": {
+      "ja": "padre + 指小辞 -ino（小さな父）。イタリア語 padrino と同語源・同形。",
+      "es": "De padre + -ino, como el italiano padrino."
+    },
+    "minimal": [
+      {
+        "word": "padrino",
+        "ja": "名付け親（男）",
+        "es": "名付け親（男）"
+      },
+      {
+        "word": "madrina",
+        "ja": "名付け親（女）",
+        "es": "名付け親（女）"
+      },
+      {
+        "word": "ahijado",
+        "ja": "名付け子",
+        "es": "名付け子"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "godfather"
+      ],
+      "de": [
+        "Pate"
+      ],
+      "fr": [
+        "parrain"
+      ],
+      "it": [
+        "padrino"
+      ],
+      "pt": [
+        "padrinho"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "padrino de bautismo",
+        "ja": "洗礼の名付け親"
+      },
+      {
+        "es": "los padrinos",
+        "ja": "名付け親たち"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi padrino vive en España.",
+        "ja": "私の名付け親はスペインに住んでいます。"
+      },
+      {
+        "es": "El padrino da un regalo al niño.",
+        "ja": "名付け親は子供にプレゼントをあげます。"
+      }
+    ]
+  },
+  {
+    "id": "madrina",
+    "sid": "2026-00514",
+    "word": "madrina",
+    "ipa": "/maˈðɾina/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "madrinas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "名付け親（女）、ゴッドマザー"
+      ],
+      "es": [
+        "Mujer que presenta a un niño en el bautismo."
+      ]
+    },
+    "nuance": {
+      "ja": "男性は padrino。madre + -ina の作り。",
+      "es": "La forma masculina es padrino."
+    },
+    "etymology": {
+      "ja": "madre + 指小辞 -ina（小さな母）。イタリア語 madrina と同語源・同形。",
+      "es": "De madre + -ina, como el italiano madrina."
+    },
+    "minimal": [
+      {
+        "word": "madrina",
+        "ja": "名付け親（女）",
+        "es": "名付け親（女）"
+      },
+      {
+        "word": "padrino",
+        "ja": "名付け親（男）",
+        "es": "名付け親（男）"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "godmother"
+      ],
+      "de": [
+        "Patin"
+      ],
+      "fr": [
+        "marraine"
+      ],
+      "it": [
+        "madrina"
+      ],
+      "pt": [
+        "madrinha"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "madrina de bautismo",
+        "ja": "洗礼の名付け親"
+      },
+      {
+        "es": "mi madrina",
+        "ja": "私の名付け親"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi madrina es muy cariñosa.",
+        "ja": "私の名付け親はとても優しいです。"
+      },
+      {
+        "es": "La madrina visita al bebé.",
+        "ja": "名付け親は赤ちゃんを訪ねます。"
+      }
+    ]
+  },
+  {
+    "id": "ahijado",
+    "sid": "2026-00515",
+    "word": "ahijado",
+    "ipa": "/aiˈxaðo/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "ahijados"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "名付け子（男）"
+      ],
+      "es": [
+        "Niño con respecto a su padrino o madrina."
+      ]
+    },
+    "nuance": {
+      "ja": "女性は ahijada。padrino／madrina と対で覚える。",
+      "es": "La forma femenina es ahijada."
+    },
+    "etymology": {
+      "ja": "a + hijo（子として迎える）から。イタリア語 figlioccio は figlio の派生で作りが違う。西 ahijado／伊 figlioccio の対で覚える。",
+      "es": "De a + hijo; el italiano figlioccio, de figlio."
+    },
+    "minimal": [
+      {
+        "word": "ahijado",
+        "ja": "名付け子（男）",
+        "es": "名付け子（男）"
+      },
+      {
+        "word": "ahijada",
+        "ja": "名付け子（女）",
+        "es": "名付け子（女）"
+      },
+      {
+        "word": "padrino",
+        "ja": "名付け親",
+        "es": "名付け親"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "godson"
+      ],
+      "de": [
+        "Patenkind"
+      ],
+      "fr": [
+        "filleul"
+      ],
+      "it": [
+        "figlioccio"
+      ],
+      "pt": [
+        "afilhado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi ahijado",
+        "ja": "私の名付け子"
+      },
+      {
+        "es": "ahijado pequeño",
+        "ja": "小さい名付け子"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi ahijado cumple tres años.",
+        "ja": "名付け子は3歳になります。"
+      },
+      {
+        "es": "Compré un libro para mi ahijado.",
+        "ja": "名付け子のために本を買いました。"
+      }
+    ]
+  },
+  {
+    "id": "novio",
+    "sid": "2026-00516",
+    "word": "novio",
+    "ipa": "/ˈnoβjo/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "novios"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "恋人（男）、彼氏、花婿"
+      ],
+      "es": [
+        "Hombre con quien se tiene una relación amorosa."
+      ]
+    },
+    "nuance": {
+      "ja": "女性は novia。複数 novios は「恋人同士・カップル」。結婚式では花婿も novio。",
+      "es": "En plural, novios es la pareja."
+    },
+    "etymology": {
+      "ja": "ラテン語 novus（新しい）から「新しい関係の相手」。イタリア語 fidanzato は fidanza（信頼）由来で語根が違う。西 novio／伊 fidanzato の対で覚える。",
+      "es": "Del latín novus; el italiano fidanzato es otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "novio",
+        "ja": "彼氏・花婿",
+        "es": "彼氏・花婿"
+      },
+      {
+        "word": "novia",
+        "ja": "彼女・花嫁",
+        "es": "彼女・花嫁"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "boyfriend",
+        "groom"
+      ],
+      "de": [
+        "Freund",
+        "Bräutigam"
+      ],
+      "fr": [
+        "petit ami",
+        "fiancé"
+      ],
+      "it": [
+        "fidanzato",
+        "sposo"
+      ],
+      "pt": [
+        "namorado",
+        "noivo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi novio",
+        "ja": "私の彼氏"
+      },
+      {
+        "es": "los novios",
+        "ja": "恋人同士・新郎新婦"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi novio estudia español.",
+        "ja": "私の彼氏はスペイン語を勉強しています。"
+      },
+      {
+        "es": "Los novios se casan en mayo.",
+        "ja": "二人は5月に結婚します。"
+      }
+    ]
+  },
+  {
+    "id": "vecina",
+    "sid": "2026-00517",
+    "word": "vecina",
+    "ipa": "/beˈθina/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "vecinas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "隣人（女）、近所の人（女）"
+      ],
+      "es": [
+        "Mujer que vive cerca."
+      ]
+    },
+    "nuance": {
+      "ja": "男性は vecino。de al lado（隣の）と組むことも多い。",
+      "es": "La forma masculina es vecino."
+    },
+    "etymology": {
+      "ja": "ラテン語 vicinus（vicus＝集落）から。イタリア語 vicina と同語源で、v→b の音対応が見える。",
+      "es": "Del latín vicinus, como el italiano vicina."
+    },
+    "minimal": [
+      {
+        "word": "vecina",
+        "ja": "隣人（女）",
+        "es": "隣人（女）"
+      },
+      {
+        "word": "vecino",
+        "ja": "隣人（男）",
+        "es": "隣人（男）"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "neighbor (f)"
+      ],
+      "de": [
+        "Nachbarin"
+      ],
+      "fr": [
+        "voisine"
+      ],
+      "it": [
+        "vicina"
+      ],
+      "pt": [
+        "vizinha"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi vecina",
+        "ja": "私の隣人"
+      },
+      {
+        "es": "vecina de al lado",
+        "ja": "隣の家の人"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi vecina es muy amable.",
+        "ja": "隣の人はとても親切です。"
+      },
+      {
+        "es": "Saludo a mi vecina cada mañana.",
+        "ja": "毎朝、隣の人に挨拶します。"
+      }
+    ]
+  },
+  {
+    "id": "novia",
+    "sid": "2026-00518",
+    "word": "novia",
+    "ipa": "/ˈnoβja/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "novias"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "恋人（女）、彼女、花嫁"
+      ],
+      "es": [
+        "Mujer con quien se tiene una relación amorosa."
+      ]
+    },
+    "nuance": {
+      "ja": "男性は novio。結婚式では花嫁。vestido de novia＝ウェディングドレス。",
+      "es": "También es la mujer que se casa."
+    },
+    "etymology": {
+      "ja": "novio の女性形。イタリア語 fidanzata とは語根が違う。",
+      "es": "Femenino de novio; en italiano, fidanzata."
+    },
+    "minimal": [
+      {
+        "word": "novia",
+        "ja": "彼女・花嫁",
+        "es": "彼女・花嫁"
+      },
+      {
+        "word": "novio",
+        "ja": "彼氏・花婿",
+        "es": "彼氏・花婿"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "girlfriend",
+        "bride"
+      ],
+      "de": [
+        "Freundin",
+        "Braut"
+      ],
+      "fr": [
+        "petite amie",
+        "fiancée"
+      ],
+      "it": [
+        "fidanzata",
+        "sposa"
+      ],
+      "pt": [
+        "namorada",
+        "noiva"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi novia",
+        "ja": "私の彼女"
+      },
+      {
+        "es": "vestido de novia",
+        "ja": "ウェディングドレス"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi novia vive en Kioto.",
+        "ja": "私の彼女は京都に住んでいます。"
+      },
+      {
+        "es": "La novia lleva un vestido blanco.",
+        "ja": "花嫁は白いドレスを着ています。"
+      }
+    ]
+  },
+  {
+    "id": "pareja",
+    "sid": "2026-00519",
+    "word": "pareja",
+    "ipa": "/paˈɾexa/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "parejas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "カップル、パートナー、ペア"
+      ],
+      "es": [
+        "Dos personas unidas; también cada una de ellas."
+      ]
+    },
+    "nuance": {
+      "ja": "mi pareja＝私のパートナー（男女問わず）。女性名詞だが男性のパートナーにも使う。",
+      "es": "Mi pareja puede ser hombre o mujer."
+    },
+    "etymology": {
+      "ja": "ラテン語 par（等しい、二つで一組）から。イタリア語 coppia は copula 由来で語根が違う。西 pareja／伊 coppia の対で覚える。",
+      "es": "Del latín par; el italiano coppia es otra raíz."
+    },
+    "minimal": [
+      {
+        "word": "pareja",
+        "ja": "カップル・パートナー",
+        "es": "カップル・パートナー"
+      },
+      {
+        "word": "novios",
+        "ja": "恋人同士",
+        "es": "恋人同士"
+      }
+    ],
+    "synonyms": [],
+    "equivalents": {
+      "en": [
+        "couple",
+        "partner"
+      ],
+      "de": [
+        "Paar",
+        "Partner"
+      ],
+      "fr": [
+        "couple",
+        "partenaire"
+      ],
+      "it": [
+        "coppia",
+        "partner"
+      ],
+      "pt": [
+        "casal",
+        "par"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "mi pareja",
+        "ja": "私のパートナー"
+      },
+      {
+        "es": "una pareja joven",
+        "ja": "若いカップル"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Vivo con mi pareja.",
+        "ja": "パートナーと住んでいます。"
+      },
+      {
+        "es": "Son una pareja muy feliz.",
+        "ja": "彼らはとても幸せなカップルです。"
+      }
+    ]
+  },
+  {
+    "id": "invitado",
+    "sid": "2026-00520",
+    "word": "invitado",
+    "ipa": "/imbiˈtaðo/",
+    "level": "A1",
+    "frequency": "common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "invitados"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "招待客、ゲスト"
+      ],
+      "es": [
+        "Persona que ha sido invitada a un acto."
+      ]
+    },
+    "nuance": {
+      "ja": "女性は invitada。invitar（招待する）の過去分詞が名詞化。invitado a una boda。",
+      "es": "La forma femenina es invitada."
+    },
+    "etymology": {
+      "ja": "ラテン語 invitatus から。イタリア語 invitato と同語源で、v→b の対応が見える。",
+      "es": "Del latín invitatus, como el italiano invitato."
+    },
+    "minimal": [
+      {
+        "word": "invitado",
+        "ja": "招待客（男）",
+        "es": "招待客（男）"
+      },
+      {
+        "word": "invitada",
+        "ja": "招待客（女）",
+        "es": "招待客（女）"
+      }
+    ],
+    "synonyms": [
+      "huésped"
+    ],
+    "equivalents": {
+      "en": [
+        "guest"
+      ],
+      "de": [
+        "Gast"
+      ],
+      "fr": [
+        "invité"
+      ],
+      "it": [
+        "invitato",
+        "ospite"
+      ],
+      "pt": [
+        "convidado"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "invitado a una boda",
+        "ja": "結婚式の招待客"
+      },
+      {
+        "es": "muchos invitados",
+        "ja": "たくさんの招待客"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay muchos invitados en la fiesta.",
+        "ja": "パーティーには招待客がたくさんいます。"
+      },
+      {
+        "es": "Soy un invitado en su casa.",
+        "ja": "私は彼の家の客です。"
+      }
+    ]
+  }
+]
