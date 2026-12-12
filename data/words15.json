@@ -1,0 +1,4281 @@
+[
+  {
+    "id": "vendedora",
+    "sid": "2026-00561",
+    "word": "vendedora",
+    "ipa": "/bendeˈðoɾa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "vendedoras"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "女性の売り子・販売員"
+      ],
+      "es": [
+        "Mujer que vende algo en una tienda o en un mercado."
+      ]
+    },
+    "nuance": {
+      "ja": "市場や店で売る女性。男性形は vendedor。物語の la vendedora のように定冠詞とよく使う。",
+      "es": "Mujer que vende algo en una tienda o en un mercado."
+    },
+    "etymology": {
+      "ja": "vender（売る、ラテン語 vendere）＋-dora。イタリア語 venditrice も vendere 系で、作りはほぼ平行。",
+      "es": "Mujer que vende algo en una tienda o en un mercado."
+    },
+    "minimal": [
+      {
+        "word": "vendedora",
+        "ja": "女性の売り子・販売員",
+        "es": "女性の売り子・販売員"
+      },
+      {
+        "word": "vendedor",
+        "ja": "男性の売り子",
+        "es": "男性の売り子"
+      }
+    ],
+    "synonyms": [
+      "dependienta"
+    ],
+    "equivalents": {
+      "en": [
+        "saleswoman"
+      ],
+      "de": [
+        "Verkäuferin"
+      ],
+      "fr": [
+        "vendeuse"
+      ],
+      "it": [
+        "venditrice"
+      ],
+      "pt": [
+        "vendedora"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "la vendedora del mercado",
+        "ja": "市場の売り子"
+      },
+      {
+        "es": "preguntar a la vendedora",
+        "ja": "売り子に尋ねる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "La vendedora me dijo el precio.",
+        "ja": "売り子が値段を教えてくれました。"
+      },
+      {
+        "es": "La vendedora del mercado es amable.",
+        "ja": "市場の売り子は親切です。"
+      }
+    ]
+  },
+  {
+    "id": "vendedor",
+    "sid": "2026-00562",
+    "word": "vendedor",
+    "ipa": "/bendeˈðoɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "vendedores"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "男性の売り子・販売員"
+      ],
+      "es": [
+        "Hombre que vende algo en una tienda o en un mercado."
+      ]
+    },
+    "nuance": {
+      "ja": "女性形 vendedora と対。店員一般は dependiente／dependienta とも言う。",
+      "es": "Hombre que vende algo en una tienda o en un mercado."
+    },
+    "etymology": {
+      "ja": "vender（ラテン語 vendere）＋-dor。イタリア語 venditore と同語源・同構造。",
+      "es": "Hombre que vende algo en una tienda o en un mercado."
+    },
+    "minimal": [
+      {
+        "word": "vendedor",
+        "ja": "男性の売り子・販売員",
+        "es": "男性の売り子・販売員"
+      },
+      {
+        "word": "vendedora",
+        "ja": "女性の売り子",
+        "es": "女性の売り子"
+      }
+    ],
+    "synonyms": [
+      "dependiente"
+    ],
+    "equivalents": {
+      "en": [
+        "salesman"
+      ],
+      "de": [
+        "Verkäufer"
+      ],
+      "fr": [
+        "vendeur"
+      ],
+      "it": [
+        "venditore"
+      ],
+      "pt": [
+        "vendedor"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "el vendedor de la tienda",
+        "ja": "店の販売員"
+      },
+      {
+        "es": "un vendedor amable",
+        "ja": "親切な販売員"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El vendedor me ayudó a elegir.",
+        "ja": "販売員が選ぶのを手伝ってくれました。"
+      },
+      {
+        "es": "¿Dónde está el vendedor?",
+        "ja": "販売員はどこですか。"
+      }
+    ]
+  },
+  {
+    "id": "acompanar",
+    "sid": "2026-00563",
+    "word": "acompañar",
+    "ipa": "/akompaˈɲaɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "acompañado",
+      "gerundPresent": "acompañando",
+      "pattern": "acompañar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "付き添う、同行する"
+      ],
+      "es": [
+        "Ir con una persona para hacerle compañía."
+      ]
+    },
+    "nuance": {
+      "ja": "a + 人を伴う：acompañar a mi madre。目的語代名詞 la／lo とも使う（Yo la acompañaba）。",
+      "es": "Ir con una persona para hacerle compañía."
+    },
+    "etymology": {
+      "ja": "compañero（仲間、ラテン語 com-＋panis「パンを共にする人」）から。イタリア語 accompagnare も同語源でほぼ同形。",
+      "es": "Ir con una persona para hacerle compañía."
+    },
+    "minimal": [
+      {
+        "word": "acompañar",
+        "ja": "付き添う、同行する",
+        "es": "付き添う、同行する"
+      },
+      {
+        "word": "seguir",
+        "ja": "後について行く",
+        "es": "後について行く"
+      }
+    ],
+    "synonyms": [
+      "ir con"
+    ],
+    "equivalents": {
+      "en": [
+        "to accompany"
+      ],
+      "de": [
+        "begleiten"
+      ],
+      "fr": [
+        "accompagner"
+      ],
+      "it": [
+        "accompagnare"
+      ],
+      "pt": [
+        "acompanhar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "acompañar a casa",
+        "ja": "家まで付き添う"
+      },
+      {
+        "es": "acompañar a un amigo",
+        "ja": "友人に同行する"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Yo acompañaba a mi madre al mercado.",
+        "ja": "私は母に付き添って市場へ行っていました。"
+      },
+      {
+        "es": "¿Me acompañas a la estación?",
+        "ja": "駅まで一緒に来てくれる？"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "acompaño",
+          "acompañas",
+          "acompaña",
+          "acompañamos",
+          "acompañáis",
+          "acompañan"
+        ],
+        "Pretérito indefinido": [
+          "acompañé",
+          "acompañaste",
+          "acompañó",
+          "acompañamos",
+          "acompañasteis",
+          "acompañaron"
+        ],
+        "Futuro simple": [
+          "acompañaré",
+          "acompañarás",
+          "acompañará",
+          "acompañaremos",
+          "acompañaréis",
+          "acompañarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "acompañe",
+          "acompañes",
+          "acompañe",
+          "acompañemos",
+          "acompañéis",
+          "acompañen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "bolsa",
+    "sid": "2026-00564",
+    "word": "bolsa",
+    "ipa": "/ˈbolsa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "bolsas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "袋、バッグ"
+      ],
+      "es": [
+        "Objeto para llevar cosas, de tela, papel o plástico."
+      ]
+    },
+    "nuance": {
+      "ja": "買い物袋もバッグも bolsa。bolsa de plástico＝ビニール袋。",
+      "es": "Objeto para llevar cosas, de tela, papel o plástico."
+    },
+    "etymology": {
+      "ja": "ラテン語 bursa（革袋、ギリシャ語 býrsa 由来）から。イタリア語 borsa と同語源で、複数形の作りだけ違う（bolsas／borse）。",
+      "es": "Objeto para llevar cosas, de tela, papel o plástico."
+    },
+    "minimal": [
+      {
+        "word": "bolsa",
+        "ja": "袋、バッグ",
+        "es": "袋、バッグ"
+      },
+      {
+        "word": "bolso",
+        "ja": "ハンドバッグ",
+        "es": "ハンドバッグ"
+      }
+    ],
+    "synonyms": [
+      "saco"
+    ],
+    "equivalents": {
+      "en": [
+        "bag"
+      ],
+      "de": [
+        "Tüte / Tasche"
+      ],
+      "fr": [
+        "sac"
+      ],
+      "it": [
+        "borsa"
+      ],
+      "pt": [
+        "bolsa / saco"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "bolsa de plástico",
+        "ja": "ビニール袋"
+      },
+      {
+        "es": "llevar las bolsas",
+        "ja": "袋を持つ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Llevaba las bolsas del mercado.",
+        "ja": "市場の買い物袋を持っていました。"
+      },
+      {
+        "es": "Necesito una bolsa, por favor.",
+        "ja": "袋をください。"
+      }
+    ]
+  },
+  {
+    "id": "olvidar",
+    "sid": "2026-00565",
+    "word": "olvidar",
+    "ipa": "/olβiˈðaɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "olvidado",
+      "gerundPresent": "olvidando",
+      "pattern": "olvidar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "忘れる"
+      ],
+      "es": [
+        "No recordar algo."
+      ]
+    },
+    "nuance": {
+      "ja": "olvidar algo／olvidarse de algo の両形がある。casi lo olvido＝忘れるところだった。",
+      "es": "No recordar algo."
+    },
+    "etymology": {
+      "ja": "ラテン語 oblitare（忘れさせる）から。フランス語 oublier と同源だが、イタリア語は de＋mente（心から外す）系の dimenticare に置き換わった。西 olvidar／仏 oublier／伊 dimenticare の対で覚える。",
+      "es": "No recordar algo."
+    },
+    "minimal": [
+      {
+        "word": "olvidar",
+        "ja": "忘れる",
+        "es": "忘れる"
+      },
+      {
+        "word": "recordar",
+        "ja": "思い出す・覚えている",
+        "es": "思い出す・覚えている"
+      }
+    ],
+    "synonyms": [
+      "olvidarse de"
+    ],
+    "equivalents": {
+      "en": [
+        "to forget"
+      ],
+      "de": [
+        "vergessen"
+      ],
+      "fr": [
+        "oublier"
+      ],
+      "it": [
+        "dimenticare"
+      ],
+      "pt": [
+        "esquecer"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "olvidar el pan",
+        "ja": "パンを忘れる"
+      },
+      {
+        "es": "casi lo olvido",
+        "ja": "忘れるところだった"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ayer olvidé el pan.",
+        "ja": "昨日パンを忘れました。"
+      },
+      {
+        "es": "No olvides tu libro.",
+        "ja": "本を忘れないでね。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "olvido",
+          "olvidas",
+          "olvida",
+          "olvidamos",
+          "olvidáis",
+          "olvidan"
+        ],
+        "Pretérito indefinido": [
+          "olvidé",
+          "olvidaste",
+          "olvidó",
+          "olvidamos",
+          "olvidasteis",
+          "olvidaron"
+        ],
+        "Futuro simple": [
+          "olvidaré",
+          "olvidarás",
+          "olvidará",
+          "olvidaremos",
+          "olvidaréis",
+          "olvidarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "olvide",
+          "olvides",
+          "olvide",
+          "olvidemos",
+          "olvidéis",
+          "olviden"
+        ]
+      }
+    }
+  },
+  {
+    "id": "responder",
+    "sid": "2026-00566",
+    "word": "responder",
+    "ipa": "/responˈdeɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "respondido",
+      "gerundPresent": "respondiendo",
+      "pattern": "responder"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "答える、返事をする"
+      ],
+      "es": [
+        "Contestar a una pregunta o a una persona."
+      ]
+    },
+    "nuance": {
+      "ja": "responder a + 人／質問。le respondí＝彼女に答えた（与格 le）。",
+      "es": "Contestar a una pregunta o a una persona."
+    },
+    "etymology": {
+      "ja": "ラテン語 respondere から。イタリア語 rispondere と同語源。点過去 respondí（私）／respondió（彼・彼女）の語尾に注意。",
+      "es": "Contestar a una pregunta o a una persona."
+    },
+    "minimal": [
+      {
+        "word": "responder",
+        "ja": "答える、返事をする",
+        "es": "答える、返事をする"
+      },
+      {
+        "word": "preguntar",
+        "ja": "質問する",
+        "es": "質問する"
+      }
+    ],
+    "synonyms": [
+      "contestar"
+    ],
+    "equivalents": {
+      "en": [
+        "to answer"
+      ],
+      "de": [
+        "antworten"
+      ],
+      "fr": [
+        "répondre"
+      ],
+      "it": [
+        "rispondere"
+      ],
+      "pt": [
+        "responder"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "responder a una pregunta",
+        "ja": "質問に答える"
+      },
+      {
+        "es": "responder en español",
+        "ja": "スペイン語で答える"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Le respondí: «Sí, gracias».",
+        "ja": "私は彼女に「はい、ありがとう」と答えました。"
+      },
+      {
+        "es": "¿Puedes responder a mi pregunta?",
+        "ja": "私の質問に答えてくれる？"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "respondo",
+          "respondes",
+          "responde",
+          "respondemos",
+          "respondéis",
+          "responden"
+        ],
+        "Pretérito indefinido": [
+          "respondí",
+          "respondiste",
+          "respondió",
+          "respondimos",
+          "respondisteis",
+          "respondieron"
+        ],
+        "Futuro simple": [
+          "responderé",
+          "responderás",
+          "responderá",
+          "responderemos",
+          "responderéis",
+          "responderán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "responda",
+          "respondas",
+          "responda",
+          "respondamos",
+          "respondáis",
+          "respondan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "juntos",
+    "sid": "2026-00567",
+    "word": "juntos",
+    "ipa": "/ˈxuntos/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "adjective",
+      "label": {
+        "ja": "形容詞・副詞",
+        "es": "adjetivo / adverbio"
+      },
+      "pattern": "juntos / juntas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "一緒に（複数）"
+      ],
+      "es": [
+        "En compañía, unos con otros."
+      ]
+    },
+    "nuance": {
+      "ja": "性数一致する：juntos（男性複数）／juntas（女性複数）。comer juntos＝一緒に食べる。",
+      "es": "En compañía, unos con otros."
+    },
+    "etymology": {
+      "ja": "ラテン語 iunctus（結ばれた、iungere の過去分詞）から。junto a（〜のそばに）も同語源。イタリア語 insieme は in＋simul（同時に）系で語根が違う。西 juntos／伊 insieme の対で覚える。",
+      "es": "En compañía, unos con otros."
+    },
+    "minimal": [
+      {
+        "word": "juntos",
+        "ja": "一緒に（複数）",
+        "es": "一緒に（複数）"
+      },
+      {
+        "word": "solo",
+        "ja": "一人で",
+        "es": "一人で"
+      }
+    ],
+    "synonyms": [
+      "en compañía"
+    ],
+    "equivalents": {
+      "en": [
+        "together"
+      ],
+      "de": [
+        "zusammen"
+      ],
+      "fr": [
+        "ensemble"
+      ],
+      "it": [
+        "insieme"
+      ],
+      "pt": [
+        "juntos"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "comer juntos",
+        "ja": "一緒に食べる"
+      },
+      {
+        "es": "estar juntos",
+        "ja": "一緒にいる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hemos comido juntos en casa.",
+        "ja": "家で一緒に食べました。"
+      },
+      {
+        "es": "Vamos juntos al mercado.",
+        "ja": "一緒に市場へ行こう。"
+      }
+    ]
+  },
+  {
+    "id": "mama",
+    "sid": "2026-00568",
+    "word": "mamá",
+    "ipa": "/maˈma/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "mamás"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ママ、お母さん"
+      ],
+      "es": [
+        "Madre, en lenguaje familiar."
+      ]
+    },
+    "nuance": {
+      "ja": "家族の呼称なので冠詞なしが多い：de mamá、con mamá。改まった場では madre。",
+      "es": "Madre, en lenguaje familiar."
+    },
+    "etymology": {
+      "ja": "幼児語 mamma から。イタリア語 mamma と同源だが、スペイン語は語末にアクセント（mamá）。",
+      "es": "Madre, en lenguaje familiar."
+    },
+    "minimal": [
+      {
+        "word": "mamá",
+        "ja": "ママ、お母さん",
+        "es": "ママ、お母さん"
+      },
+      {
+        "word": "madre",
+        "ja": "母（改まった言い方）",
+        "es": "母（改まった言い方）"
+      }
+    ],
+    "synonyms": [
+      "madre"
+    ],
+    "equivalents": {
+      "en": [
+        "mom"
+      ],
+      "de": [
+        "Mama"
+      ],
+      "fr": [
+        "maman"
+      ],
+      "it": [
+        "mamma"
+      ],
+      "pt": [
+        "mamãe"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "de mamá",
+        "ja": "ママの"
+      },
+      {
+        "es": "con mamá",
+        "ja": "ママと一緒に"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hemos hablado de mamá.",
+        "ja": "ママのことを話しました。"
+      },
+      {
+        "es": "Mamá está en la cocina.",
+        "ja": "ママは台所にいます。"
+      }
+    ]
+  },
+  {
+    "id": "campo",
+    "sid": "2026-00569",
+    "word": "campo",
+    "ipa": "/ˈkampo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "campos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "田舎、野原、畑"
+      ],
+      "es": [
+        "Terreno fuera de la ciudad; zona rural."
+      ]
+    },
+    "nuance": {
+      "ja": "en el campo＝田舎で。trabajar en el campo＝農作業をする。スポーツの「グラウンド」も campo。",
+      "es": "Terreno fuera de la ciudad; zona rural."
+    },
+    "etymology": {
+      "ja": "ラテン語 campus（平地・野）から。イタリア語 campo／campagna と同語源。",
+      "es": "Terreno fuera de la ciudad; zona rural."
+    },
+    "minimal": [
+      {
+        "word": "campo",
+        "ja": "田舎、野原、畑",
+        "es": "田舎、野原、畑"
+      },
+      {
+        "word": "ciudad",
+        "ja": "都市",
+        "es": "都市"
+      }
+    ],
+    "synonyms": [
+      "pueblo"
+    ],
+    "equivalents": {
+      "en": [
+        "countryside / field"
+      ],
+      "de": [
+        "Land / Feld"
+      ],
+      "fr": [
+        "campagne / champ"
+      ],
+      "it": [
+        "campo / campagna"
+      ],
+      "pt": [
+        "campo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en el campo",
+        "ja": "田舎で"
+      },
+      {
+        "es": "trabajar en el campo",
+        "ja": "農作業をする"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi abuelo trabajaba en el campo.",
+        "ja": "祖父は畑で働いていました。"
+      },
+      {
+        "es": "Vivimos en el campo, lejos de la ciudad.",
+        "ja": "私たちは都市から離れた田舎に住んでいます。"
+      }
+    ]
+  },
+  {
+    "id": "arbol",
+    "sid": "2026-00570",
+    "word": "árbol",
+    "ipa": "/ˈaɾβol/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "árboles"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "木"
+      ],
+      "es": [
+        "Planta grande con tronco y ramas."
+      ]
+    },
+    "nuance": {
+      "ja": "複数形 árboles はアクセント位置が保たれる。entre los árboles＝木々の間で。",
+      "es": "Planta grande con tronco y ramas."
+    },
+    "etymology": {
+      "ja": "ラテン語 arbor から。スペイン語は r と l が入れ替わって árbol になった。イタリア語 albero も同じ arbor の変化で、abuelo（祖父）とは無関係。",
+      "es": "Planta grande con tronco y ramas."
+    },
+    "minimal": [
+      {
+        "word": "árbol",
+        "ja": "木",
+        "es": "木"
+      },
+      {
+        "word": "flor",
+        "ja": "花",
+        "es": "花"
+      }
+    ],
+    "synonyms": [
+      "planta"
+    ],
+    "equivalents": {
+      "en": [
+        "tree"
+      ],
+      "de": [
+        "Baum"
+      ],
+      "fr": [
+        "arbre"
+      ],
+      "it": [
+        "albero"
+      ],
+      "pt": [
+        "árvore"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "entre los árboles",
+        "ja": "木々の間で"
+      },
+      {
+        "es": "un árbol grande",
+        "ja": "大きな木"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Yo jugaba entre los árboles.",
+        "ja": "私は木々の間で遊んでいました。"
+      },
+      {
+        "es": "Hay un árbol delante de la casa.",
+        "ja": "家の前に木があります。"
+      }
+    ]
+  },
+  {
+    "id": "quedar",
+    "sid": "2026-00571",
+    "word": "quedar",
+    "ipa": "/keˈðaɾ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "動詞",
+        "es": "verbo"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "quedado",
+      "gerundPresent": "quedando",
+      "pattern": "quedar"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "残る、留まる、（約束して）会う"
+      ],
+      "es": [
+        "Permanecer en un lugar; también, encontrarse con alguien."
+      ]
+    },
+    "nuance": {
+      "ja": "quedarse（再帰）で「留まる」が普通：nos quedamos aquí。quedar con amigos＝友人と会う約束をする。",
+      "es": "Permanecer en un lugar; también, encontrarse con alguien."
+    },
+    "etymology": {
+      "ja": "ラテン語 quietare（静かにする）から。イタリア語 restare／rimanere は stare／manere 系で語根が違う。西 quedarse／伊 restare の対で覚える。",
+      "es": "Permanecer en un lugar; también, encontrarse con alguien."
+    },
+    "minimal": [
+      {
+        "word": "quedar",
+        "ja": "残る、留まる、（約束して）会う",
+        "es": "残る、留まる、（約束して）会う"
+      },
+      {
+        "word": "irse",
+        "ja": "去る",
+        "es": "去る"
+      }
+    ],
+    "synonyms": [
+      "permanecer"
+    ],
+    "equivalents": {
+      "en": [
+        "to stay / to meet"
+      ],
+      "de": [
+        "bleiben / sich treffen"
+      ],
+      "fr": [
+        "rester"
+      ],
+      "it": [
+        "restare"
+      ],
+      "pt": [
+        "ficar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "quedarse en casa",
+        "ja": "家に留まる"
+      },
+      {
+        "es": "quedar con amigos",
+        "ja": "友人と会う約束をする"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Nos quedamos aquí hasta mañana.",
+        "ja": "明日までここに留まります。"
+      },
+      {
+        "es": "Quedo con Ana a las cinco.",
+        "ja": "5時にアナと会います。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "quedo",
+          "quedas",
+          "queda",
+          "quedamos",
+          "quedáis",
+          "quedan"
+        ],
+        "Pretérito indefinido": [
+          "quedé",
+          "quedaste",
+          "quedó",
+          "quedamos",
+          "quedasteis",
+          "quedaron"
+        ],
+        "Futuro simple": [
+          "quedaré",
+          "quedarás",
+          "quedará",
+          "quedaremos",
+          "quedaréis",
+          "quedarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "quede",
+          "quedes",
+          "quede",
+          "quedemos",
+          "quedéis",
+          "queden"
+        ]
+      }
+    }
+  },
+  {
+    "id": "sentarse",
+    "sid": "2026-00572",
+    "word": "sentarse",
+    "ipa": "/senˈtaɾse/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "再帰動詞",
+        "es": "verbo pronominal"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "sentado",
+      "gerundPresent": "sentándose",
+      "pattern": "sentarse"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "座る"
+      ],
+      "es": [
+        "Ponerse en una silla o en el suelo."
+      ]
+    },
+    "nuance": {
+      "ja": "再帰動詞。母音変化 e→ie：me siento。座っている状態は estar sentado。",
+      "es": "Ponerse en una silla o en el suelo."
+    },
+    "etymology": {
+      "ja": "sentar（座らせる、ラテン語 sedens「座っている」系）＋se。イタリア語 sedersi も sedere 系で同源。",
+      "es": "Ponerse en una silla o en el suelo."
+    },
+    "minimal": [
+      {
+        "word": "sentarse",
+        "ja": "座る",
+        "es": "座る"
+      },
+      {
+        "word": "levantarse",
+        "ja": "立ち上がる・起きる",
+        "es": "立ち上がる・起きる"
+      }
+    ],
+    "synonyms": [
+      "tomar asiento"
+    ],
+    "equivalents": {
+      "en": [
+        "to sit down"
+      ],
+      "de": [
+        "sich setzen"
+      ],
+      "fr": [
+        "s'asseoir"
+      ],
+      "it": [
+        "sedersi"
+      ],
+      "pt": [
+        "sentar-se"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "sentarse en una silla",
+        "ja": "椅子に座る"
+      },
+      {
+        "es": "sentarse a la mesa",
+        "ja": "食卓に着く"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Me siento en esta silla.",
+        "ja": "この椅子に座ります。"
+      },
+      {
+        "es": "Siéntate aquí, por favor.",
+        "ja": "ここに座ってください。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "me siento",
+          "te sientas",
+          "se sienta",
+          "nos sentamos",
+          "os sentáis",
+          "se sientan"
+        ],
+        "Pretérito indefinido": [
+          "me senté",
+          "te sentaste",
+          "se sentó",
+          "nos sentamos",
+          "os sentasteis",
+          "se sentaron"
+        ],
+        "Futuro simple": [
+          "me sentaré",
+          "te sentarás",
+          "se sentará",
+          "nos sentaremos",
+          "os sentaréis",
+          "se sentarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "me siente",
+          "te sientes",
+          "se siente",
+          "nos sentemos",
+          "os sentéis",
+          "se sienten"
+        ]
+      }
+    }
+  },
+  {
+    "id": "acostarse",
+    "sid": "2026-00573",
+    "word": "acostarse",
+    "ipa": "/akosˈtaɾse/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "再帰動詞",
+        "es": "verbo pronominal"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "acostado",
+      "gerundPresent": "acostándose",
+      "pattern": "acostarse"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "寝る、床につく"
+      ],
+      "es": [
+        "Ir a la cama para dormir."
+      ]
+    },
+    "nuance": {
+      "ja": "再帰動詞。母音変化 o→ue：me acuesto。levantarse（起きる）と対。",
+      "es": "Ir a la cama para dormir."
+    },
+    "etymology": {
+      "ja": "costa（脇・側）から「横になる」意に。イタリア語 coricarsi は collocare（置く）系で語根が違う。西 acostarse／伊 coricarsi の対で覚える。",
+      "es": "Ir a la cama para dormir."
+    },
+    "minimal": [
+      {
+        "word": "acostarse",
+        "ja": "寝る、床につく",
+        "es": "寝る、床につく"
+      },
+      {
+        "word": "levantarse",
+        "ja": "起きる",
+        "es": "起きる"
+      }
+    ],
+    "synonyms": [
+      "ir a la cama"
+    ],
+    "equivalents": {
+      "en": [
+        "to go to bed"
+      ],
+      "de": [
+        "ins Bett gehen"
+      ],
+      "fr": [
+        "se coucher"
+      ],
+      "it": [
+        "coricarsi"
+      ],
+      "pt": [
+        "deitar-se"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "acostarse temprano",
+        "ja": "早く寝る"
+      },
+      {
+        "es": "acostarse a las once",
+        "ja": "11時に寝る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Me acuesto a las once.",
+        "ja": "11時に寝ます。"
+      },
+      {
+        "es": "Ayer me acosté muy tarde.",
+        "ja": "昨日はとても遅く寝ました。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "me acuesto",
+          "te acuestas",
+          "se acuesta",
+          "nos acostamos",
+          "os acostáis",
+          "se acuestan"
+        ],
+        "Pretérito indefinido": [
+          "me acosté",
+          "te acostaste",
+          "se acostó",
+          "nos acostamos",
+          "os acostasteis",
+          "se acostaron"
+        ],
+        "Futuro simple": [
+          "me acostaré",
+          "te acostarás",
+          "se acostará",
+          "nos acostaremos",
+          "os acostaréis",
+          "se acostarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "me acueste",
+          "te acuestes",
+          "se acueste",
+          "nos acostemos",
+          "os acostéis",
+          "se acuesten"
+        ]
+      }
+    }
+  },
+  {
+    "id": "despertarse",
+    "sid": "2026-00574",
+    "word": "despertarse",
+    "ipa": "/despeɾˈtaɾse/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "再帰動詞",
+        "es": "verbo pronominal"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "despertado",
+      "gerundPresent": "despertándose",
+      "pattern": "despertarse"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "目覚める"
+      ],
+      "es": [
+        "Dejar de dormir."
+      ]
+    },
+    "nuance": {
+      "ja": "再帰動詞。母音変化 e→ie：me despierto。起こす（他動詞）は despertar。",
+      "es": "Dejar de dormir."
+    },
+    "etymology": {
+      "ja": "des-＋古い pertar 系（目覚めた状態を表すラテン語系）から。イタリア語 svegliarsi は ex＋vigilare（見張る・起きている）系で語根が違う。西 despertarse／伊 svegliarsi の対で覚える。",
+      "es": "Dejar de dormir."
+    },
+    "minimal": [
+      {
+        "word": "despertarse",
+        "ja": "目覚める",
+        "es": "目覚める"
+      },
+      {
+        "word": "dormirse",
+        "ja": "眠りにつく",
+        "es": "眠りにつく"
+      }
+    ],
+    "synonyms": [
+      "despertar"
+    ],
+    "equivalents": {
+      "en": [
+        "to wake up"
+      ],
+      "de": [
+        "aufwachen"
+      ],
+      "fr": [
+        "se réveiller"
+      ],
+      "it": [
+        "svegliarsi"
+      ],
+      "pt": [
+        "acordar"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "despertarse temprano",
+        "ja": "早く目覚める"
+      },
+      {
+        "es": "despertarse a las seis",
+        "ja": "6時に目覚める"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Me despierto a las seis y media.",
+        "ja": "6時半に目覚めます。"
+      },
+      {
+        "es": "Hoy me he despertado tarde.",
+        "ja": "今日は遅く目覚めました。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "me despierto",
+          "te despiertas",
+          "se despierta",
+          "nos despertamos",
+          "os despertáis",
+          "se despiertan"
+        ],
+        "Pretérito indefinido": [
+          "me desperté",
+          "te despertaste",
+          "se despertó",
+          "nos despertamos",
+          "os despertasteis",
+          "se despertaron"
+        ],
+        "Futuro simple": [
+          "me despertaré",
+          "te despertarás",
+          "se despertará",
+          "nos despertaremos",
+          "os despertaréis",
+          "se despertarán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "me despierte",
+          "te despiertes",
+          "se despierte",
+          "nos despertemos",
+          "os despertéis",
+          "se despierten"
+        ]
+      }
+    }
+  },
+  {
+    "id": "ducharse",
+    "sid": "2026-00575",
+    "word": "ducharse",
+    "ipa": "/duˈtʃaɾse/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "再帰動詞",
+        "es": "verbo pronominal"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "duchado",
+      "gerundPresent": "duchándose",
+      "pattern": "ducharse"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "シャワーを浴びる"
+      ],
+      "es": [
+        "Lavarse con la ducha."
+      ]
+    },
+    "nuance": {
+      "ja": "再帰動詞：me ducho。朝の日常動作の定番。",
+      "es": "Lavarse con la ducha."
+    },
+    "etymology": {
+      "ja": "ducha（シャワー）はイタリア語 doccia（水路・樋、ラテン語 ducere「導く」系）からの借用。イタリア語 farsi la doccia と対で覚える。",
+      "es": "Lavarse con la ducha."
+    },
+    "minimal": [
+      {
+        "word": "ducharse",
+        "ja": "シャワーを浴びる",
+        "es": "シャワーを浴びる"
+      },
+      {
+        "word": "bañarse",
+        "ja": "入浴する",
+        "es": "入浴する"
+      }
+    ],
+    "synonyms": [
+      "lavarse"
+    ],
+    "equivalents": {
+      "en": [
+        "to shower"
+      ],
+      "de": [
+        "sich duschen"
+      ],
+      "fr": [
+        "se doucher"
+      ],
+      "it": [
+        "farsi la doccia"
+      ],
+      "pt": [
+        "tomar banho"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ducharse por la mañana",
+        "ja": "朝シャワーを浴びる"
+      },
+      {
+        "es": "ducharse antes de cenar",
+        "ja": "夕食前にシャワーを浴びる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Me ducho por la mañana.",
+        "ja": "朝シャワーを浴びます。"
+      },
+      {
+        "es": "¿Te duchas antes de dormir?",
+        "ja": "寝る前にシャワーを浴びる？"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "me ducho",
+          "te duchas",
+          "se ducha",
+          "nos duchamos",
+          "os ducháis",
+          "se duchan"
+        ],
+        "Pretérito indefinido": [
+          "me duché",
+          "te duchaste",
+          "se duchó",
+          "nos duchamos",
+          "os duchasteis",
+          "se ducharon"
+        ],
+        "Futuro simple": [
+          "me ducharé",
+          "te ducharás",
+          "se duchará",
+          "nos ducharemos",
+          "os ducharéis",
+          "se ducharán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "me duche",
+          "te duches",
+          "se duche",
+          "nos duchemos",
+          "os duchéis",
+          "se duchen"
+        ]
+      }
+    }
+  },
+  {
+    "id": "vestirse",
+    "sid": "2026-00576",
+    "word": "vestirse",
+    "ipa": "/besˈtiɾse/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "verb",
+      "label": {
+        "ja": "再帰動詞",
+        "es": "verbo pronominal"
+      },
+      "auxiliary": "haber",
+      "pastParticiple": "vistido",
+      "gerundPresent": "vistiéndose",
+      "pattern": "vestirse"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "服を着る"
+      ],
+      "es": [
+        "Ponerse la ropa."
+      ]
+    },
+    "nuance": {
+      "ja": "再帰動詞。母音変化 e→i：me visto。点過去三人称も e→i（se vistió）。",
+      "es": "Ponerse la ropa."
+    },
+    "etymology": {
+      "ja": "ラテン語 vestire から。イタリア語 vestirsi と同語源・同構造だが、スペイン語は母音変化 e→i がある。",
+      "es": "Ponerse la ropa."
+    },
+    "minimal": [
+      {
+        "word": "vestirse",
+        "ja": "服を着る",
+        "es": "服を着る"
+      },
+      {
+        "word": "desvestirse",
+        "ja": "服を脱ぐ",
+        "es": "服を脱ぐ"
+      }
+    ],
+    "synonyms": [
+      "ponerse la ropa"
+    ],
+    "equivalents": {
+      "en": [
+        "to get dressed"
+      ],
+      "de": [
+        "sich anziehen"
+      ],
+      "fr": [
+        "s'habiller"
+      ],
+      "it": [
+        "vestirsi"
+      ],
+      "pt": [
+        "vestir-se"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "vestirse rápido",
+        "ja": "早く服を着る"
+      },
+      {
+        "es": "vestirse de rojo",
+        "ja": "赤い服を着る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Me visto y salgo de casa.",
+        "ja": "服を着て家を出ます。"
+      },
+      {
+        "es": "Ella se vistió en cinco minutos.",
+        "ja": "彼女は5分で服を着ました。"
+      }
+    ],
+    "conjugations": {
+      "Indicativo": {
+        "Presente": [
+          "me visto",
+          "te vistes",
+          "se viste",
+          "nos vestimos",
+          "os vestís",
+          "se visten"
+        ],
+        "Pretérito indefinido": [
+          "me vestí",
+          "te vestiste",
+          "se vistió",
+          "nos vestimos",
+          "os vestisteis",
+          "se vistieron"
+        ],
+        "Futuro simple": [
+          "me vestiré",
+          "te vestirás",
+          "se vestirá",
+          "nos vestiremos",
+          "os vestiréis",
+          "se vestirán"
+        ]
+      },
+      "Subjuntivo": {
+        "Presente": [
+          "me vista",
+          "te vistas",
+          "se vista",
+          "nos vistamos",
+          "os vistáis",
+          "se vistan"
+        ]
+      }
+    }
+  },
+  {
+    "id": "camisa",
+    "sid": "2026-00577",
+    "word": "camisa",
+    "ipa": "/kaˈmisa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "camisas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "シャツ"
+      ],
+      "es": [
+        "Prenda de vestir con cuello y botones."
+      ]
+    },
+    "nuance": {
+      "ja": "camisa blanca＝白シャツ。Tシャツは camiseta。",
+      "es": "Prenda de vestir con cuello y botones."
+    },
+    "etymology": {
+      "ja": "後期ラテン語 camisia から。イタリア語 camicia と同語源。",
+      "es": "Prenda de vestir con cuello y botones."
+    },
+    "minimal": [
+      {
+        "word": "camisa",
+        "ja": "シャツ",
+        "es": "シャツ"
+      },
+      {
+        "word": "camiseta",
+        "ja": "Tシャツ",
+        "es": "Tシャツ"
+      }
+    ],
+    "synonyms": [
+      "blusa"
+    ],
+    "equivalents": {
+      "en": [
+        "shirt"
+      ],
+      "de": [
+        "Hemd"
+      ],
+      "fr": [
+        "chemise"
+      ],
+      "it": [
+        "camicia"
+      ],
+      "pt": [
+        "camisa"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "camisa blanca",
+        "ja": "白シャツ"
+      },
+      {
+        "es": "ponerse la camisa",
+        "ja": "シャツを着る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Lleva una camisa azul.",
+        "ja": "彼は青いシャツを着ています。"
+      },
+      {
+        "es": "Esta camisa es nueva.",
+        "ja": "このシャツは新しいです。"
+      }
+    ]
+  },
+  {
+    "id": "pantalones",
+    "sid": "2026-00578",
+    "word": "pantalones",
+    "ipa": "/pantaˈlones/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "pantalones"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ズボン"
+      ],
+      "es": [
+        "Prenda que cubre las piernas."
+      ]
+    },
+    "nuance": {
+      "ja": "通常複数形で使う：unos pantalones。単数 pantalón もある。",
+      "es": "Prenda que cubre las piernas."
+    },
+    "etymology": {
+      "ja": "イタリア喜劇の登場人物 Pantalone の衣装から。イタリア語 pantaloni と同源。",
+      "es": "Prenda que cubre las piernas."
+    },
+    "minimal": [
+      {
+        "word": "pantalones",
+        "ja": "ズボン",
+        "es": "ズボン"
+      },
+      {
+        "word": "falda",
+        "ja": "スカート",
+        "es": "スカート"
+      }
+    ],
+    "synonyms": [
+      "pantalón"
+    ],
+    "equivalents": {
+      "en": [
+        "trousers / pants"
+      ],
+      "de": [
+        "Hose"
+      ],
+      "fr": [
+        "pantalon"
+      ],
+      "it": [
+        "pantaloni"
+      ],
+      "pt": [
+        "calças"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "pantalones largos",
+        "ja": "長ズボン"
+      },
+      {
+        "es": "pantalones cortos",
+        "ja": "短パン"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Lleva pantalones negros.",
+        "ja": "黒いズボンをはいています。"
+      },
+      {
+        "es": "Estos pantalones son cómodos.",
+        "ja": "このズボンは楽です。"
+      }
+    ]
+  },
+  {
+    "id": "zapatos",
+    "sid": "2026-00579",
+    "word": "zapatos",
+    "ipa": "/θaˈpatos/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "zapatos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "靴"
+      ],
+      "es": [
+        "Calzado que cubre el pie."
+      ]
+    },
+    "nuance": {
+      "ja": "単数 zapato。通常複数形で言う。ponerse los zapatos＝靴をはく。",
+      "es": "Calzado que cubre el pie."
+    },
+    "etymology": {
+      "ja": "アラビア語 sabbāṭ（靴）系から。イタリア語 scarpe はゲルマン系で語根が違う。西 zapatos／伊 scarpe の対で覚える。",
+      "es": "Calzado que cubre el pie."
+    },
+    "minimal": [
+      {
+        "word": "zapatos",
+        "ja": "靴",
+        "es": "靴"
+      },
+      {
+        "word": "calcetines",
+        "ja": "靴下",
+        "es": "靴下"
+      }
+    ],
+    "synonyms": [
+      "calzado"
+    ],
+    "equivalents": {
+      "en": [
+        "shoes"
+      ],
+      "de": [
+        "Schuhe"
+      ],
+      "fr": [
+        "chaussures"
+      ],
+      "it": [
+        "scarpe"
+      ],
+      "pt": [
+        "sapatos"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "zapatos nuevos",
+        "ja": "新しい靴"
+      },
+      {
+        "es": "ponerse los zapatos",
+        "ja": "靴をはく"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo unos zapatos nuevos.",
+        "ja": "新しい靴を持っています。"
+      },
+      {
+        "es": "Quítate los zapatos, por favor.",
+        "ja": "靴を脱いでください。"
+      }
+    ]
+  },
+  {
+    "id": "falda",
+    "sid": "2026-00580",
+    "word": "falda",
+    "ipa": "/ˈfalda/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "faldas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "スカート"
+      ],
+      "es": [
+        "Prenda que cuelga de la cintura."
+      ]
+    },
+    "nuance": {
+      "ja": "falda larga／corta＝ロング／ミニスカート。山の「斜面」の意もある。",
+      "es": "Prenda que cuelga de la cintura."
+    },
+    "etymology": {
+      "ja": "ゲルマン系 *falda（折り目）から。イタリア語 gonna は後期ラテン語 gunna（毛皮の衣）系で語根が違う。西 falda／伊 gonna の対で覚える。",
+      "es": "Prenda que cuelga de la cintura."
+    },
+    "minimal": [
+      {
+        "word": "falda",
+        "ja": "スカート",
+        "es": "スカート"
+      },
+      {
+        "word": "pantalones",
+        "ja": "ズボン",
+        "es": "ズボン"
+      }
+    ],
+    "synonyms": [
+      "vestido"
+    ],
+    "equivalents": {
+      "en": [
+        "skirt"
+      ],
+      "de": [
+        "Rock"
+      ],
+      "fr": [
+        "jupe"
+      ],
+      "it": [
+        "gonna"
+      ],
+      "pt": [
+        "saia"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "falda larga",
+        "ja": "ロングスカート"
+      },
+      {
+        "es": "llevar falda",
+        "ja": "スカートをはく"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Ella lleva una falda roja.",
+        "ja": "彼女は赤いスカートをはています。"
+      },
+      {
+        "es": "Esta falda es de mi hermana.",
+        "ja": "このスカートは姉妹のものです。"
+      }
+    ]
+  },
+  {
+    "id": "abrigo",
+    "sid": "2026-00581",
+    "word": "abrigo",
+    "ipa": "/aˈβɾiɣo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "abrigos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "コート"
+      ],
+      "es": [
+        "Prenda gruesa para el frío."
+      ]
+    },
+    "nuance": {
+      "ja": "冬のコート。ponerse el abrigo＝コートを着る。",
+      "es": "Prenda gruesa para el frío."
+    },
+    "etymology": {
+      "ja": "abrigar（暖める、ラテン語 apricare「日なたで暖める」系）から。イタリア語 cappotto は cappa（マント）系で語根が違う。西 abrigo／伊 cappotto の対で覚える。",
+      "es": "Prenda gruesa para el frío."
+    },
+    "minimal": [
+      {
+        "word": "abrigo",
+        "ja": "コート",
+        "es": "コート"
+      },
+      {
+        "word": "chaqueta",
+        "ja": "ジャケット",
+        "es": "ジャケット"
+      }
+    ],
+    "synonyms": [
+      "gabán"
+    ],
+    "equivalents": {
+      "en": [
+        "coat"
+      ],
+      "de": [
+        "Mantel"
+      ],
+      "fr": [
+        "manteau"
+      ],
+      "it": [
+        "cappotto"
+      ],
+      "pt": [
+        "casaco"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "abrigo de invierno",
+        "ja": "冬のコート"
+      },
+      {
+        "es": "ponerse el abrigo",
+        "ja": "コートを着る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "En invierno llevo un abrigo grueso.",
+        "ja": "冬は厚いコートを着ます。"
+      },
+      {
+        "es": "Ponte el abrigo, hace frío.",
+        "ja": "コートを着て、寒いよ。"
+      }
+    ]
+  },
+  {
+    "id": "sombrero",
+    "sid": "2026-00582",
+    "word": "sombrero",
+    "ipa": "/somˈbɾeɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "sombreros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "帽子（つばのある）"
+      ],
+      "es": [
+        "Prenda para cubrir la cabeza, con ala."
+      ]
+    },
+    "nuance": {
+      "ja": "つばのある帽子。キャップは gorra。",
+      "es": "Prenda para cubrir la cabeza, con ala."
+    },
+    "etymology": {
+      "ja": "sombra（影、ラテン語 umbra）から「影を作るもの」。イタリア語 cappello は cappa（マント）系で語根が違う。",
+      "es": "Prenda para cubrir la cabeza, con ala."
+    },
+    "minimal": [
+      {
+        "word": "sombrero",
+        "ja": "帽子（つばのある）",
+        "es": "帽子（つばのある）"
+      },
+      {
+        "word": "gorra",
+        "ja": "キャップ",
+        "es": "キャップ"
+      }
+    ],
+    "synonyms": [
+      "gorro"
+    ],
+    "equivalents": {
+      "en": [
+        "hat"
+      ],
+      "de": [
+        "Hut"
+      ],
+      "fr": [
+        "chapeau"
+      ],
+      "it": [
+        "cappello"
+      ],
+      "pt": [
+        "chapéu"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "sombrero de paja",
+        "ja": "麦わら帽子"
+      },
+      {
+        "es": "ponerse el sombrero",
+        "ja": "帽子をかぶる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Lleva un sombrero blanco.",
+        "ja": "白い帽子をかぶっています。"
+      },
+      {
+        "es": "El sombrero está en la mesa.",
+        "ja": "帽子はテーブルの上にあります。"
+      }
+    ]
+  },
+  {
+    "id": "perro",
+    "sid": "2026-00583",
+    "word": "perro",
+    "ipa": "/ˈpero/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "perros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "犬"
+      ],
+      "es": [
+        "Animal doméstico que ladra."
+      ]
+    },
+    "nuance": {
+      "ja": "女性形 perra。¡Qué perro! のような俗用もあるが基本は動物。",
+      "es": "Animal doméstico que ladra."
+    },
+    "etymology": {
+      "ja": "語源不詳で、イベリア半島の古い言語に遡るとされる。イタリア語 cane はラテン語 canis 系で全く違う。西 perro／伊 cane は暗記必須の対。なお perra は侮蔑語にもなるので注意。",
+      "es": "Animal doméstico que ladra."
+    },
+    "minimal": [
+      {
+        "word": "perro",
+        "ja": "犬",
+        "es": "犬"
+      },
+      {
+        "word": "gato",
+        "ja": "猫",
+        "es": "猫"
+      }
+    ],
+    "synonyms": [
+      "can"
+    ],
+    "equivalents": {
+      "en": [
+        "dog"
+      ],
+      "de": [
+        "Hund"
+      ],
+      "fr": [
+        "chien"
+      ],
+      "it": [
+        "cane"
+      ],
+      "pt": [
+        "cachorro / cão"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tener un perro",
+        "ja": "犬を飼う"
+      },
+      {
+        "es": "el perro ladra",
+        "ja": "犬が吠える"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tengo un perro pequeño.",
+        "ja": "小さい犬を飼っています。"
+      },
+      {
+        "es": "El perro está en el jardín.",
+        "ja": "犬は庭にいます。"
+      }
+    ]
+  },
+  {
+    "id": "gato",
+    "sid": "2026-00584",
+    "word": "gato",
+    "ipa": "/ˈɡato/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "gatos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "猫"
+      ],
+      "es": [
+        "Animal doméstico pequeño que maúlla."
+      ]
+    },
+    "nuance": {
+      "ja": "女性形 gata。perro と対で覚える。",
+      "es": "Animal doméstico pequeño que maúlla."
+    },
+    "etymology": {
+      "ja": "後期ラテン語 cattus から。イタリア語 gatto と同語源で、perro／cane と違いこちらは素直に対応する。",
+      "es": "Animal doméstico pequeño que maúlla."
+    },
+    "minimal": [
+      {
+        "word": "gato",
+        "ja": "猫",
+        "es": "猫"
+      },
+      {
+        "word": "perro",
+        "ja": "犬",
+        "es": "犬"
+      }
+    ],
+    "synonyms": [
+      "minino"
+    ],
+    "equivalents": {
+      "en": [
+        "cat"
+      ],
+      "de": [
+        "Katze"
+      ],
+      "fr": [
+        "chat"
+      ],
+      "it": [
+        "gatto"
+      ],
+      "pt": [
+        "gato"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tener un gato",
+        "ja": "猫を飼う"
+      },
+      {
+        "es": "el gato duerme",
+        "ja": "猫が寝ている"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Mi gato duerme en el sofá.",
+        "ja": "私の猫はソファで寝ています。"
+      },
+      {
+        "es": "¿Tienes un perro o un gato?",
+        "ja": "犬と猫、どちらを飼っていますか。"
+      }
+    ]
+  },
+  {
+    "id": "caballo",
+    "sid": "2026-00585",
+    "word": "caballo",
+    "ipa": "/kaˈβaʎo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "caballos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "馬"
+      ],
+      "es": [
+        "Animal grande que se usa para montar."
+      ]
+    },
+    "nuance": {
+      "ja": "montar a caballo＝馬に乗る。女性形 yegua（雌馬）は別語。",
+      "es": "Animal grande que se usa para montar."
+    },
+    "etymology": {
+      "ja": "ラテン語 caballus（駄馬）から。イタリア語 cavallo と同語源で、ll／gli の対応が典型。",
+      "es": "Animal grande que se usa para montar."
+    },
+    "minimal": [
+      {
+        "word": "caballo",
+        "ja": "馬",
+        "es": "馬"
+      },
+      {
+        "word": "yegua",
+        "ja": "雌馬",
+        "es": "雌馬"
+      }
+    ],
+    "synonyms": [
+      "corcel"
+    ],
+    "equivalents": {
+      "en": [
+        "horse"
+      ],
+      "de": [
+        "Pferd"
+      ],
+      "fr": [
+        "cheval"
+      ],
+      "it": [
+        "cavallo"
+      ],
+      "pt": [
+        "cavalo"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "montar a caballo",
+        "ja": "馬に乗る"
+      },
+      {
+        "es": "un caballo blanco",
+        "ja": "白い馬"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El caballo corre por el campo.",
+        "ja": "馬が野原を走っています。"
+      },
+      {
+        "es": "Quiero montar a caballo.",
+        "ja": "馬に乗りたいです。"
+      }
+    ]
+  },
+  {
+    "id": "pajaro",
+    "sid": "2026-00586",
+    "word": "pájaro",
+    "ipa": "/ˈpaxaɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "pájaros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "鳥"
+      ],
+      "es": [
+        "Animal con alas y plumas que vuela."
+      ]
+    },
+    "nuance": {
+      "ja": "小鳥一般。大きな鳥や猛禽には ave も使う。",
+      "es": "Animal con alas y plumas que vuela."
+    },
+    "etymology": {
+      "ja": "ラテン語 passer（スズメ）が鳥一般の名に広がった。イタリア語 uccello は avis（鳥）の指小形 avicellus 系で語根が違う。西 pájaro／伊 uccello の対で覚える。",
+      "es": "Animal con alas y plumas que vuela."
+    },
+    "minimal": [
+      {
+        "word": "pájaro",
+        "ja": "鳥",
+        "es": "鳥"
+      },
+      {
+        "word": "ave",
+        "ja": "鳥（大きな鳥・公式）",
+        "es": "鳥（大きな鳥・公式）"
+      }
+    ],
+    "synonyms": [
+      "ave"
+    ],
+    "equivalents": {
+      "en": [
+        "bird"
+      ],
+      "de": [
+        "Vogel"
+      ],
+      "fr": [
+        "oiseau"
+      ],
+      "it": [
+        "uccello"
+      ],
+      "pt": [
+        "pássaro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un pájaro pequeño",
+        "ja": "小鳥"
+      },
+      {
+        "es": "el pájaro canta",
+        "ja": "鳥がさえずる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Un pájaro canta en el árbol.",
+        "ja": "鳥が木でさえずっています。"
+      },
+      {
+        "es": "Hay pájaros en el parque.",
+        "ja": "公園に鳥がいます。"
+      }
+    ]
+  },
+  {
+    "id": "pez",
+    "sid": "2026-00587",
+    "word": "pez",
+    "ipa": "/peθ/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "peces"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "魚（生きている）"
+      ],
+      "es": [
+        "Animal que vive en el agua."
+      ]
+    },
+    "nuance": {
+      "ja": "生きている魚は pez、食用の魚は pescado。複数形 peces。",
+      "es": "Animal que vive en el agua."
+    },
+    "etymology": {
+      "ja": "ラテン語 piscis から。イタリア語 pesce と同語源。スペイン語は pez（生きた魚）／pescado（食用）の区別がある。",
+      "es": "Animal que vive en el agua."
+    },
+    "minimal": [
+      {
+        "word": "pez",
+        "ja": "魚（生きている）",
+        "es": "魚（生きている）"
+      },
+      {
+        "word": "pescado",
+        "ja": "食用の魚",
+        "es": "食用の魚"
+      }
+    ],
+    "synonyms": [
+      "pescado"
+    ],
+    "equivalents": {
+      "en": [
+        "fish"
+      ],
+      "de": [
+        "Fisch"
+      ],
+      "fr": [
+        "poisson"
+      ],
+      "it": [
+        "pesce"
+      ],
+      "pt": [
+        "peixe"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "un pez en el río",
+        "ja": "川の魚"
+      },
+      {
+        "es": "peces de colores",
+        "ja": "色とりどりの魚"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay peces en el río.",
+        "ja": "川に魚がいます。"
+      },
+      {
+        "es": "El pez nada muy rápido.",
+        "ja": "魚はとても速く泳ぎます。"
+      }
+    ]
+  },
+  {
+    "id": "futbol",
+    "sid": "2026-00588",
+    "word": "fútbol",
+    "ipa": "/ˈfutβol/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "fútboles"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "サッカー"
+      ],
+      "es": [
+        "Deporte de equipo con un balón."
+      ]
+    },
+    "nuance": {
+      "ja": "jugar al fútbol＝サッカーをする（al が必要）。",
+      "es": "Deporte de equipo con un balón."
+    },
+    "etymology": {
+      "ja": "英語 football からの借用。イタリア語 calcio は「蹴ること」から来た自国語で、借用のスペイン語と対照的。",
+      "es": "Deporte de equipo con un balón."
+    },
+    "minimal": [
+      {
+        "word": "fútbol",
+        "ja": "サッカー",
+        "es": "サッカー"
+      },
+      {
+        "word": "baloncesto",
+        "ja": "バスケットボール",
+        "es": "バスケットボール"
+      }
+    ],
+    "synonyms": [
+      "balompié"
+    ],
+    "equivalents": {
+      "en": [
+        "football / soccer"
+      ],
+      "de": [
+        "Fußball"
+      ],
+      "fr": [
+        "football"
+      ],
+      "it": [
+        "calcio"
+      ],
+      "pt": [
+        "futebol"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "jugar al fútbol",
+        "ja": "サッカーをする"
+      },
+      {
+        "es": "ver el fútbol",
+        "ja": "サッカーを見る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Los niños juegan al fútbol en el parque.",
+        "ja": "子供たちは公園でサッカーをしています。"
+      },
+      {
+        "es": "¿Te gusta el fútbol?",
+        "ja": "サッカーは好きですか。"
+      }
+    ]
+  },
+  {
+    "id": "musica",
+    "sid": "2026-00589",
+    "word": "música",
+    "ipa": "/ˈmusika/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "músicas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "音楽"
+      ],
+      "es": [
+        "Arte de combinar sonidos."
+      ]
+    },
+    "nuance": {
+      "ja": "escuchar música＝音楽を聴く。形容詞は musical。",
+      "es": "Arte de combinar sonidos."
+    },
+    "etymology": {
+      "ja": "ギリシャ語 mousikḗ からラテン語 musica を経て。イタリア語 musica と同語源でアクセント位置も同じ。",
+      "es": "Arte de combinar sonidos."
+    },
+    "minimal": [
+      {
+        "word": "música",
+        "ja": "音楽",
+        "es": "音楽"
+      },
+      {
+        "word": "canción",
+        "ja": "歌",
+        "es": "歌"
+      }
+    ],
+    "synonyms": [
+      "melodía"
+    ],
+    "equivalents": {
+      "en": [
+        "music"
+      ],
+      "de": [
+        "Musik"
+      ],
+      "fr": [
+        "musique"
+      ],
+      "it": [
+        "musica"
+      ],
+      "pt": [
+        "música"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "escuchar música",
+        "ja": "音楽を聴く"
+      },
+      {
+        "es": "música clásica",
+        "ja": "クラシック音楽"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Escucho música todos los días.",
+        "ja": "毎日音楽を聴きます。"
+      },
+      {
+        "es": "Me gusta la música española.",
+        "ja": "スペインの音楽が好きです。"
+      }
+    ]
+  },
+  {
+    "id": "deporte",
+    "sid": "2026-00590",
+    "word": "deporte",
+    "ipa": "/deˈpoɾte/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "deportes"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "スポーツ"
+      ],
+      "es": [
+        "Actividad física, como el fútbol o la natación."
+      ]
+    },
+    "nuance": {
+      "ja": "hacer deporte＝スポーツをする。deportista＝スポーツ選手。",
+      "es": "Actividad física, como el fútbol o la natación."
+    },
+    "etymology": {
+      "ja": "古フランス語 desport（気晴らし）から。英語 sport も同系。イタリア語は英語借用の sport が主流。",
+      "es": "Actividad física, como el fútbol o la natación."
+    },
+    "minimal": [
+      {
+        "word": "deporte",
+        "ja": "スポーツ",
+        "es": "スポーツ"
+      },
+      {
+        "word": "ejercicio",
+        "ja": "運動",
+        "es": "運動"
+      }
+    ],
+    "synonyms": [
+      "actividad física"
+    ],
+    "equivalents": {
+      "en": [
+        "sport"
+      ],
+      "de": [
+        "Sport"
+      ],
+      "fr": [
+        "sport"
+      ],
+      "it": [
+        "sport"
+      ],
+      "pt": [
+        "desporto / esporte"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "hacer deporte",
+        "ja": "スポーツをする"
+      },
+      {
+        "es": "deporte favorito",
+        "ja": "好きなスポーツ"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hago deporte los fines de semana.",
+        "ja": "週末にスポーツをします。"
+      },
+      {
+        "es": "El fútbol es mi deporte favorito.",
+        "ja": "サッカーが一番好きなスポーツです。"
+      }
+    ]
+  },
+  {
+    "id": "pelicula",
+    "sid": "2026-00591",
+    "word": "película",
+    "ipa": "/peˈlikula/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "películas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "映画"
+      ],
+      "es": [
+        "Obra de cine."
+      ]
+    },
+    "nuance": {
+      "ja": "ver una película＝映画を見る。cine は映画館・映画芸術。",
+      "es": "Obra de cine."
+    },
+    "etymology": {
+      "ja": "ラテン語 pellicula（薄い皮・膜、pellis の指小形）から、フィルムの膜が映画そのものを指すようになった。イタリア語 film は英語借用。西 película／伊 film の対で覚える。",
+      "es": "Obra de cine."
+    },
+    "minimal": [
+      {
+        "word": "película",
+        "ja": "映画",
+        "es": "映画"
+      },
+      {
+        "word": "cine",
+        "ja": "映画館・映画",
+        "es": "映画館・映画"
+      }
+    ],
+    "synonyms": [
+      "film"
+    ],
+    "equivalents": {
+      "en": [
+        "film / movie"
+      ],
+      "de": [
+        "Film"
+      ],
+      "fr": [
+        "film"
+      ],
+      "it": [
+        "film"
+      ],
+      "pt": [
+        "filme"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ver una película",
+        "ja": "映画を見る"
+      },
+      {
+        "es": "película de amor",
+        "ja": "恋愛映画"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Anoche vi una película española.",
+        "ja": "昨夜スペイン映画を見ました。"
+      },
+      {
+        "es": "Esta película es muy famosa.",
+        "ja": "この映画はとても有名です。"
+      }
+    ]
+  },
+  {
+    "id": "libro",
+    "sid": "2026-00592",
+    "word": "libro",
+    "ipa": "/ˈliβɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "libros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "本"
+      ],
+      "es": [
+        "Conjunto de hojas impresas y encuadernadas."
+      ]
+    },
+    "nuance": {
+      "ja": "leer un libro＝本を読む。libro de texto＝教科書。",
+      "es": "Conjunto de hojas impresas y encuadernadas."
+    },
+    "etymology": {
+      "ja": "ラテン語 liber（樹皮→書物）から。イタリア語 libro と同語源・同形。",
+      "es": "Conjunto de hojas impresas y encuadernadas."
+    },
+    "minimal": [
+      {
+        "word": "libro",
+        "ja": "本",
+        "es": "本"
+      },
+      {
+        "word": "cuaderno",
+        "ja": "ノート",
+        "es": "ノート"
+      }
+    ],
+    "synonyms": [
+      "novela"
+    ],
+    "equivalents": {
+      "en": [
+        "book"
+      ],
+      "de": [
+        "Buch"
+      ],
+      "fr": [
+        "livre"
+      ],
+      "it": [
+        "libro"
+      ],
+      "pt": [
+        "livro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "leer un libro",
+        "ja": "本を読む"
+      },
+      {
+        "es": "libro de español",
+        "ja": "スペイン語の本"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Leo un libro antes de dormir.",
+        "ja": "寝る前に本を読みます。"
+      },
+      {
+        "es": "Este libro es de mi hermana.",
+        "ja": "この本は姉妹のものです。"
+      }
+    ]
+  },
+  {
+    "id": "telefono",
+    "sid": "2026-00593",
+    "word": "teléfono",
+    "ipa": "/teˈlefono/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "teléfonos"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "電話"
+      ],
+      "es": [
+        "Aparato para hablar a distancia."
+      ]
+    },
+    "nuance": {
+      "ja": "teléfono móvil＝携帯電話。llamar por teléfono＝電話をかける。",
+      "es": "Aparato para hablar a distancia."
+    },
+    "etymology": {
+      "ja": "ギリシャ語 tḗle（遠く）＋phōnḗ（声）から。イタリア語 telefono と同語源で、アクセントはスペイン語が té-、イタリア語が -lé- とずれる。",
+      "es": "Aparato para hablar a distancia."
+    },
+    "minimal": [
+      {
+        "word": "teléfono",
+        "ja": "電話",
+        "es": "電話"
+      },
+      {
+        "word": "móvil",
+        "ja": "携帯電話",
+        "es": "携帯電話"
+      }
+    ],
+    "synonyms": [
+      "celular"
+    ],
+    "equivalents": {
+      "en": [
+        "telephone"
+      ],
+      "de": [
+        "Telefon"
+      ],
+      "fr": [
+        "téléphone"
+      ],
+      "it": [
+        "telefono"
+      ],
+      "pt": [
+        "telefone"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "llamar por teléfono",
+        "ja": "電話をかける"
+      },
+      {
+        "es": "teléfono móvil",
+        "ja": "携帯電話"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hablo con mi madre por teléfono.",
+        "ja": "母と電話で話します。"
+      },
+      {
+        "es": "Mi teléfono está en la mesa.",
+        "ja": "私の電話はテーブルの上にあります。"
+      }
+    ]
+  },
+  {
+    "id": "coche",
+    "sid": "2026-00594",
+    "word": "coche",
+    "ipa": "/ˈkotʃe/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "coches"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "自動車"
+      ],
+      "es": [
+        "Vehículo con motor para viajar por carretera."
+      ]
+    },
+    "nuance": {
+      "ja": "en coche＝車で。スペインでは coche、中南米では carro／auto も多い。",
+      "es": "Vehículo con motor para viajar por carretera."
+    },
+    "etymology": {
+      "ja": "ハンガリーの町 Kocs で作られた馬車 kocsi の名がヨーロッパに広がった。イタリア語 macchina はラテン語 machina（機械）系で語根が違う。西 coche／伊 macchina の対で覚える。",
+      "es": "Vehículo con motor para viajar por carretera."
+    },
+    "minimal": [
+      {
+        "word": "coche",
+        "ja": "自動車",
+        "es": "自動車"
+      },
+      {
+        "word": "autobús",
+        "ja": "バス",
+        "es": "バス"
+      }
+    ],
+    "synonyms": [
+      "automóvil"
+    ],
+    "equivalents": {
+      "en": [
+        "car"
+      ],
+      "de": [
+        "Auto"
+      ],
+      "fr": [
+        "voiture"
+      ],
+      "it": [
+        "macchina / auto"
+      ],
+      "pt": [
+        "carro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ir en coche",
+        "ja": "車で行く"
+      },
+      {
+        "es": "coche nuevo",
+        "ja": "新しい車"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Voy al trabajo en coche.",
+        "ja": "車で仕事に行きます。"
+      },
+      {
+        "es": "El coche está delante de la casa.",
+        "ja": "車は家の前にあります。"
+      }
+    ]
+  },
+  {
+    "id": "bicicleta",
+    "sid": "2026-00595",
+    "word": "bicicleta",
+    "ipa": "/biθiˈkleta/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "bicicletas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "自転車"
+      ],
+      "es": [
+        "Vehículo de dos ruedas que se mueve con los pies."
+      ]
+    },
+    "nuance": {
+      "ja": "en bicicleta＝自転車で。略して bici とも言う。",
+      "es": "Vehículo de dos ruedas que se mueve con los pies."
+    },
+    "etymology": {
+      "ja": "bi-（二つ）＋ギリシャ語 kýklos（輪）から、フランス語を経て広まった。イタリア語 bicicletta と同語源。",
+      "es": "Vehículo de dos ruedas que se mueve con los pies."
+    },
+    "minimal": [
+      {
+        "word": "bicicleta",
+        "ja": "自転車",
+        "es": "自転車"
+      },
+      {
+        "word": "moto",
+        "ja": "バイク",
+        "es": "バイク"
+      }
+    ],
+    "synonyms": [
+      "bici"
+    ],
+    "equivalents": {
+      "en": [
+        "bicycle"
+      ],
+      "de": [
+        "Fahrrad"
+      ],
+      "fr": [
+        "vélo"
+      ],
+      "it": [
+        "bicicletta"
+      ],
+      "pt": [
+        "bicicleta"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "ir en bicicleta",
+        "ja": "自転車で行く"
+      },
+      {
+        "es": "bicicleta nueva",
+        "ja": "新しい自転車"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Voy a la escuela en bicicleta.",
+        "ja": "自転車で学校に行きます。"
+      },
+      {
+        "es": "Mi bicicleta es roja.",
+        "ja": "私の自転車は赤いです。"
+      }
+    ]
+  },
+  {
+    "id": "avion",
+    "sid": "2026-00596",
+    "word": "avión",
+    "ipa": "/aˈβjon/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "aviones"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "飛行機"
+      ],
+      "es": [
+        "Vehículo que vuela por el aire."
+      ]
+    },
+    "nuance": {
+      "ja": "en avión＝飛行機で。複数形 aviones はアクセントが消える。",
+      "es": "Vehículo que vuela por el aire."
+    },
+    "etymology": {
+      "ja": "フランス語 avion（ラテン語 avis「鳥」系の造語）から。イタリア語 aereo はギリシャ語 aḗr（空気）系で語根が違う。西 avión／伊 aereo の対で覚える。",
+      "es": "Vehículo que vuela por el aire."
+    },
+    "minimal": [
+      {
+        "word": "avión",
+        "ja": "飛行機",
+        "es": "飛行機"
+      },
+      {
+        "word": "tren",
+        "ja": "電車",
+        "es": "電車"
+      }
+    ],
+    "synonyms": [
+      "aeroplano"
+    ],
+    "equivalents": {
+      "en": [
+        "airplane"
+      ],
+      "de": [
+        "Flugzeug"
+      ],
+      "fr": [
+        "avion"
+      ],
+      "it": [
+        "aereo"
+      ],
+      "pt": [
+        "avião"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "viajar en avión",
+        "ja": "飛行機で旅行する"
+      },
+      {
+        "es": "avión a Madrid",
+        "ja": "マドリード行きの飛行機"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Viajamos a España en avión.",
+        "ja": "飛行機でスペインへ旅行します。"
+      },
+      {
+        "es": "El avión llega a las tres.",
+        "ja": "飛行機は3時に着きます。"
+      }
+    ]
+  },
+  {
+    "id": "taxi",
+    "sid": "2026-00597",
+    "word": "taxi",
+    "ipa": "/ˈtaksi/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "taxis"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "タクシー"
+      ],
+      "es": [
+        "Coche que lleva pasajeros por dinero."
+      ]
+    },
+    "nuance": {
+      "ja": "en taxi＝タクシーで。tomar un taxi＝タクシーに乗る。",
+      "es": "Coche que lleva pasajeros por dinero."
+    },
+    "etymology": {
+      "ja": "taxímetro（料金メーター）の略から。イタリア語 taxi も同源の国際語。",
+      "es": "Coche que lleva pasajeros por dinero."
+    },
+    "minimal": [
+      {
+        "word": "taxi",
+        "ja": "タクシー",
+        "es": "タクシー"
+      },
+      {
+        "word": "autobús",
+        "ja": "バス",
+        "es": "バス"
+      }
+    ],
+    "synonyms": [
+      "cab"
+    ],
+    "equivalents": {
+      "en": [
+        "taxi"
+      ],
+      "de": [
+        "Taxi"
+      ],
+      "fr": [
+        "taxi"
+      ],
+      "it": [
+        "taxi"
+      ],
+      "pt": [
+        "táxi"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "tomar un taxi",
+        "ja": "タクシーに乗る"
+      },
+      {
+        "es": "ir en taxi",
+        "ja": "タクシーで行く"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Tomamos un taxi en la estación.",
+        "ja": "駅でタクシーに乗りました。"
+      },
+      {
+        "es": "El taxi llega en cinco minutos.",
+        "ja": "タクシーは5分で着きます。"
+      }
+    ]
+  },
+  {
+    "id": "precio",
+    "sid": "2026-00598",
+    "word": "precio",
+    "ipa": "/ˈpɾeθjo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "precios"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "値段、価格"
+      ],
+      "es": [
+        "Cantidad de dinero que cuesta algo."
+      ]
+    },
+    "nuance": {
+      "ja": "¿Cuál es el precio?／¿Cuánto cuesta? とセット。precio bajo／alto＝安い／高い値段。",
+      "es": "Cantidad de dinero que cuesta algo."
+    },
+    "etymology": {
+      "ja": "ラテン語 pretium から。イタリア語 prezzo と同語源。",
+      "es": "Cantidad de dinero que cuesta algo."
+    },
+    "minimal": [
+      {
+        "word": "precio",
+        "ja": "値段、価格",
+        "es": "値段、価格"
+      },
+      {
+        "word": "dinero",
+        "ja": "お金",
+        "es": "お金"
+      }
+    ],
+    "synonyms": [
+      "coste"
+    ],
+    "equivalents": {
+      "en": [
+        "price"
+      ],
+      "de": [
+        "Preis"
+      ],
+      "fr": [
+        "prix"
+      ],
+      "it": [
+        "prezzo"
+      ],
+      "pt": [
+        "preço"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "precio bajo",
+        "ja": "安い値段"
+      },
+      {
+        "es": "preguntar el precio",
+        "ja": "値段を尋ねる"
+      }
+    ],
+    "examples": [
+      {
+        "es": "¿Cuál es el precio de este libro?",
+        "ja": "この本の値段はいくらですか。"
+      },
+      {
+        "es": "El precio es muy alto.",
+        "ja": "値段がとても高いです。"
+      }
+    ]
+  },
+  {
+    "id": "euro",
+    "sid": "2026-00599",
+    "word": "euro",
+    "ipa": "/ˈewɾo/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "masculine",
+      "plural": "euros"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "ユーロ"
+      ],
+      "es": [
+        "Moneda de muchos países de Europa."
+      ]
+    },
+    "nuance": {
+      "ja": "cuesta diez euros＝10ユーロする。数字と一緒に複数形で使うことが多い。",
+      "es": "Moneda de muchos países de Europa."
+    },
+    "etymology": {
+      "ja": "Europa の略から作られた通貨名。イタリア語 euro も同じ。",
+      "es": "Moneda de muchos países de Europa."
+    },
+    "minimal": [
+      {
+        "word": "euro",
+        "ja": "ユーロ",
+        "es": "ユーロ"
+      },
+      {
+        "word": "dinero",
+        "ja": "お金",
+        "es": "お金"
+      }
+    ],
+    "synonyms": [
+      "moneda"
+    ],
+    "equivalents": {
+      "en": [
+        "euro"
+      ],
+      "de": [
+        "Euro"
+      ],
+      "fr": [
+        "euro"
+      ],
+      "it": [
+        "euro"
+      ],
+      "pt": [
+        "euro"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "diez euros",
+        "ja": "10ユーロ"
+      },
+      {
+        "es": "pagar en euros",
+        "ja": "ユーロで払う"
+      }
+    ],
+    "examples": [
+      {
+        "es": "El pan cuesta un euro.",
+        "ja": "パンは1ユーロです。"
+      },
+      {
+        "es": "Tengo veinte euros.",
+        "ja": "20ユーロ持っています。"
+      }
+    ]
+  },
+  {
+    "id": "montana",
+    "sid": "2026-00600",
+    "word": "montaña",
+    "ipa": "/monˈtaɲa/",
+    "level": "A1",
+    "frequency": "very_common",
+    "grammar": {
+      "pos": "noun",
+      "label": {
+        "ja": "名詞",
+        "es": "sustantivo"
+      },
+      "gender": "feminine",
+      "plural": "montañas"
+    },
+    "usage": {
+      "register": [
+        "neutral"
+      ],
+      "medium": [
+        "spoken",
+        "written"
+      ],
+      "situations": [
+        "conversation",
+        "exam"
+      ]
+    },
+    "meaning": {
+      "ja": [
+        "山"
+      ],
+      "es": [
+        "Elevación grande del terreno."
+      ]
+    },
+    "nuance": {
+      "ja": "en la montaña＝山で。subir a la montaña＝山に登る。",
+      "es": "Elevación grande del terreno."
+    },
+    "etymology": {
+      "ja": "ラテン語 mons（山）系の montanea から。イタリア語 montagna と同語源で、ñ／gn の対応が典型。",
+      "es": "Elevación grande del terreno."
+    },
+    "minimal": [
+      {
+        "word": "montaña",
+        "ja": "山",
+        "es": "山"
+      },
+      {
+        "word": "mar",
+        "ja": "海",
+        "es": "海"
+      }
+    ],
+    "synonyms": [
+      "monte"
+    ],
+    "equivalents": {
+      "en": [
+        "mountain"
+      ],
+      "de": [
+        "Berg"
+      ],
+      "fr": [
+        "montagne"
+      ],
+      "it": [
+        "montagna"
+      ],
+      "pt": [
+        "montanha"
+      ]
+    },
+    "collocations": [
+      {
+        "es": "en la montaña",
+        "ja": "山で"
+      },
+      {
+        "es": "subir a la montaña",
+        "ja": "山に登る"
+      }
+    ],
+    "examples": [
+      {
+        "es": "Hay una montaña cerca del pueblo.",
+        "ja": "村の近くに山があります。"
+      },
+      {
+        "es": "En verano vamos a la montaña.",
+        "ja": "夏に山へ行きます。"
+      }
+    ]
+  }
+]
