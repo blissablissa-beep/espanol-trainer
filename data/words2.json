@@ -39,7 +39,7 @@
       ]
     },
     "nuance": {
-      "ja": "言語を話すときは hablar español のように無冠詞が基本。con と組めば「〜と話す」。",
+      "ja": "言語を話すときは hablar español のように無冠詞が基本。con と組めば「〜と話す」。線過去は規則的：不定形の語幹+aba（yo hablaba）。",
       "es": "Con idiomas se usa sin artículo: hablar español."
     },
     "etymology": {
@@ -178,7 +178,7 @@
       ]
     },
     "nuance": {
-      "ja": "食事の回数を言うときも comer を使う（comer tres veces al día）。",
+      "ja": "食事の回数を言うときも comer を使う（comer tres veces al día）。線過去は規則的：不定形の語幹+ía（yo comía）。",
       "es": "También para las comidas del día: comer tres veces al día."
     },
     "etymology": {
@@ -316,7 +316,7 @@
       ]
     },
     "nuance": {
-      "ja": "「〜に住む」は vivir en + 場所。en を忘れないのが5級の要点。",
+      "ja": "「〜に住む」は vivir en + 場所。en を忘れないのが5級の要点。線過去は規則的：不定形の語幹+ía（yo vivía）。",
       "es": "Vivir en + lugar: vivo en Tokio."
     },
     "etymology": {
@@ -455,7 +455,7 @@
       ]
     },
     "nuance": {
-      "ja": "学校の科目・言語に使う。aprender は「身につける」結果に寄る。",
+      "ja": "学校の科目・言語に使う。aprender は「身につける」結果に寄る。線過去は規則的：不定形の語幹+aba（yo estudiaba）。",
       "es": "Estudiar es el proceso; aprender, el resultado."
     },
     "etymology": {
@@ -593,7 +593,7 @@
       ]
     },
     "nuance": {
-      "ja": "trabajo（仕事）とセット。trabajar en + 会社・場所。",
+      "ja": "trabajo（仕事）とセット。trabajar en + 会社・場所。線過去は規則的：不定形の語幹+aba（yo trabajaba）。",
       "es": "Trabajar en + lugar o empresa."
     },
     "etymology": {
@@ -731,7 +731,7 @@
       ]
     },
     "nuance": {
-      "ja": "vender（売る）と対。comprar algo en + 店。",
+      "ja": "vender（売る）と対。comprar algo en + 店。線過去は規則的：不定形の語幹+aba（yo compraba）。",
       "es": "Comprar algo en + tienda; contrario de vender."
     },
     "etymology": {
@@ -869,7 +869,7 @@
       ]
     },
     "nuance": {
-      "ja": "llegar a + 場所。salir（出発する）と対で移動の基本ペア。",
+      "ja": "llegar a + 場所。salir（出発する）と対で移動の基本ペア。線過去は規則的：不定形の語幹+aba（yo llegaba）。",
       "es": "Llegar a + lugar; contrario de salir."
     },
     "etymology": {
@@ -1007,7 +1007,7 @@
       ]
     },
     "nuance": {
-      "ja": "volver a + 場所／不定詞（再び〜する）。現在形は o→ue の母音変化。",
+      "ja": "volver a + 場所／不定詞（再び〜する）。現在形は o→ue の母音変化。線過去は規則的：不定形の語幹+ía（yo volvía）。",
       "es": "Volver a + lugar; volver a + infinitivo = hacer otra vez."
     },
     "etymology": {
@@ -1146,7 +1146,7 @@
       ]
     },
     "nuance": {
-      "ja": "現在形 o→ue、過去・接続法で o→u も出る。acostarse（床につく）と区別。",
+      "ja": "現在形 o→ue、過去・接続法で o→u も出る。acostarse（床につく）と区別。線過去は規則的：不定形の語幹+ía（yo dormía）。",
       "es": "Dormir es el sueño; acostarse, ir a la cama."
     },
     "etymology": {
@@ -1284,7 +1284,7 @@
       ]
     },
     "nuance": {
-      "ja": "再帰動詞。me levanto のように代名詞を前に置くのが自己紹介文の定番。",
+      "ja": "再帰動詞。me levanto のように代名詞を前に置くのが自己紹介文の定番。線過去は規則的：不定形の語幹+aba（yo me levantaba）。",
       "es": "Verbo pronominal: me levanto a las siete."
     },
     "etymology": {
@@ -1422,7 +1422,7 @@
       ]
     },
     "nuance": {
-      "ja": "Me llamo 〜. は自己紹介の第一文。¿Cómo te llamas? とセット。",
+      "ja": "Me llamo 〜. は自己紹介の第一文。¿Cómo te llamas? とセット。線過去は規則的：不定形の語幹+aba（yo me llamaba）。",
       "es": "Me llamo... es la primera frase al presentarse."
     },
     "etymology": {
@@ -1560,7 +1560,7 @@
       ]
     },
     "nuance": {
-      "ja": "主語は「好きなもの」側。Me gusta el café.（私はコーヒーが好き）。複数なら gustan。",
+      "ja": "主語は「好きなもの」側。Me gusta el café.（私はコーヒーが好き）。複数なら gustan。線過去は規則的：不定形の語幹+aba（yo gustaba）。",
       "es": "El sujeto es lo que gusta: me gusta el café, me gustan los libros."
     },
     "etymology": {

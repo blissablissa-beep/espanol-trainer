@@ -2048,6 +2048,14 @@
      "veis",
      "ven"
     ],
+    "Pretérito imperfecto": [
+     "veía",
+     "veías",
+     "veía",
+     "veíamos",
+     "veíais",
+     "veían"
+    ],
     "Pretérito indefinido": [
      "vi",
      "viste",
@@ -2117,7 +2125,7 @@
    ]
   },
   "nuance": {
-   "ja": "意識して視線を向けるのが mirar、目に入るのが ver。¡Mira!＝見て！ほら。",
+   "ja": "意識して視線を向けるのが mirar、目に入るのが ver。¡Mira!＝見て！ほら。線過去は規則的：不定形の語幹+aba（yo miraba）。",
    "es": "Dirigir la vista; ver es percibir."
   },
   "etymology": {
@@ -2255,7 +2263,7 @@
    ]
   },
   "nuance": {
-   "ja": "注意して聴くのが escuchar、聞こえるのが oír。escuchar música が定番。",
+   "ja": "注意して聴くのが escuchar、聞こえるのが oír。escuchar música が定番。線過去は規則的：不定形の語幹+aba（yo escuchaba）。",
    "es": "Prestar atención; oír es percibir el sonido."
   },
   "etymology": {
@@ -2393,7 +2401,7 @@
    ]
   },
   "nuance": {
-   "ja": "過去分詞は不規則 escrito。escribir un correo／una carta。",
+   "ja": "過去分詞は不規則 escrito。escribir un correo／una carta。線過去は規則的：不定形の語幹+ía（yo escribía）。",
    "es": "Participio irregular: escrito."
   },
   "etymology": {
@@ -2531,7 +2539,7 @@
    ]
   },
   "nuance": {
-   "ja": "tomar（取る・飲む）も飲む意味でよく使う。beber agua／vino。",
+   "ja": "tomar（取る・飲む）も飲む意味でよく使う。beber agua／vino。線過去は規則的：不定形の語幹+ía（yo bebía）。",
    "es": "También se usa tomar para las bebidas."
   },
   "etymology": {
@@ -2669,7 +2677,7 @@
    ]
   },
   "nuance": {
-   "ja": "u→ue の母音変化：juego, juegas, juega。スポーツは jugar al fútbol のように al を付ける。楽器は tocar。",
+   "ja": "u→ue の母音変化：juego, juegas, juega。スポーツは jugar al fútbol のように al を付ける。楽器は tocar。線過去は規則的：不定形の語幹+aba（yo jugaba）。",
    "es": "Cambio u→ue: juego. Con deportes: jugar al fútbol."
   },
   "etymology": {
@@ -2807,7 +2815,7 @@
    ]
   },
   "nuance": {
-   "ja": "llamarse（〜という名前だ）と混同注意。電話は llamar a + 人。¿Cómo te llamas? は再帰形。",
+   "ja": "llamarse（〜という名前だ）と混同注意。電話は llamar a + 人。¿Cómo te llamas? は再帰形。線過去は規則的：不定形の語幹+aba（yo llamaba）。",
    "es": "No confundir con llamarse. Llamar a alguien por teléfono."
   },
   "etymology": {
@@ -2945,7 +2953,7 @@
    ]
   },
   "nuance": {
-   "ja": "necesito + 名詞／不定詞。英語 need 型で、gustar 型ではない。",
+   "ja": "necesito + 名詞／不定詞。英語 need 型で、gustar 型ではない。線過去は規則的：不定形の語幹+aba（yo necesitaba）。",
    "es": "Necesito + sustantivo o infinitivo."
   },
   "etymology": {
@@ -3083,7 +3091,7 @@
    ]
   },
   "nuance": {
-   "ja": "ayudar a + 人、ayudar a + 不定詞（〜するのを手伝う）。",
+   "ja": "ayudar a + 人、ayudar a + 不定詞（〜するのを手伝う）。線過去は規則的：不定形の語幹+aba（yo ayudaba）。",
    "es": "Ayudar a alguien; ayudar a hacer algo."
   },
   "etymology": {
@@ -3221,7 +3229,7 @@
    ]
   },
   "nuance": {
-   "ja": "意味が広い重要動詞：llevar una camisa（シャツを着ている）、llevo dos años aquí（ここに2年いる）。持って来るは traer。",
+   "ja": "意味が広い重要動詞：llevar una camisa（シャツを着ている）、llevo dos años aquí（ここに2年いる）。持って来るは traer。線過去は規則的：不定形の語幹+aba（yo llevaba）。",
    "es": "Muchos sentidos: llevar ropa, llevar tiempo."
   },
   "etymology": {
@@ -3359,7 +3367,7 @@
    ]
   },
   "nuance": {
-   "ja": "aprender español／a + 不定詞（〜できるようになる）。enseñar（教える）と対。",
+   "ja": "aprender español／a + 不定詞（〜できるようになる）。enseñar（教える）と対。線過去は規則的：不定形の語幹+ía（yo aprendía）。",
    "es": "Aprender algo; aprender a hacer algo."
   },
   "etymology": {
@@ -3497,7 +3505,7 @@
    ]
   },
   "nuance": {
-   "ja": "viajar a／por + 場所。名詞は viaje（旅行）。",
+   "ja": "viajar a／por + 場所。名詞は viaje（旅行）。線過去は規則的：不定形の語幹+aba（yo viajaba）。",
    "es": "Viajar a un lugar; viajar por un país."
   },
   "etymology": {
@@ -3633,7 +3641,7 @@
    ]
   },
   "nuance": {
-   "ja": "cantar una canción。名詞 canción（歌）。",
+   "ja": "cantar una canción。名詞 canción（歌）。線過去は規則的：不定形の語幹+aba（yo cantaba）。",
    "es": "Cantar una canción."
   },
   "etymology": {
@@ -3769,7 +3777,7 @@
    ]
   },
   "nuance": {
-   "ja": "bailar salsa／flamenco。名詞 baile（ダンス）。",
+   "ja": "bailar salsa／flamenco。名詞 baile（ダンス）。線過去は規則的：不定形の語幹+aba（yo bailaba）。",
    "es": "Bailar salsa, bailar flamenco."
   },
   "etymology": {
@@ -3907,7 +3915,7 @@
    ]
   },
   "nuance": {
-   "ja": "スポーツとして correr は「ランニングする」。急ぐ意味でも使える。",
+   "ja": "スポーツとして correr は「ランニングする」。急ぐ意味でも使える。線過去は規則的：不定形の語幹+ía（yo corría）。",
    "es": "También significa darse prisa."
   },
   "etymology": {
@@ -4043,7 +4051,7 @@
    ]
   },
   "nuance": {
-   "ja": "andar も「歩く」。caminar は散歩・歩行の動作に寄る。",
+   "ja": "andar も「歩く」。caminar は散歩・歩行の動作に寄る。線過去は規則的：不定形の語幹+aba（yo caminaba）。",
    "es": "También se dice andar."
   },
   "etymology": {
@@ -4181,7 +4189,7 @@
    ]
   },
   "nuance": {
-   "ja": "nadar en la piscina／en el mar。名詞 natación（水泳）。",
+   "ja": "nadar en la piscina／en el mar。名詞 natación（水泳）。線過去は規則的：不定形の語幹+aba（yo nadaba）。",
    "es": "Nadar en la piscina o en el mar."
   },
   "etymology": {
@@ -4317,7 +4325,7 @@
    ]
   },
   "nuance": {
-   "ja": "cocina は「台所・料理」。cocinero は料理人。",
+   "ja": "cocina は「台所・料理」。cocinero は料理人。線過去は規則的：不定形の語幹+aba（yo cocinaba）。",
    "es": "La cocina es el lugar y también la comida."
   },
   "etymology": {
@@ -4455,7 +4463,7 @@
    ]
   },
   "nuance": {
-   "ja": "limpiar la casa／la mesa。形容詞 limpio（きれいな）とセット。",
+   "ja": "limpiar la casa／la mesa。形容詞 limpio（きれいな）とセット。線過去は規則的：不定形の語幹+aba（yo limpiaba）。",
    "es": "Limpiar la casa; limpio es el adjetivo."
   },
   "etymology": {
@@ -4591,7 +4599,7 @@
    ]
   },
   "nuance": {
-   "ja": "「教える」と「見せる」の二義。enseñar español／enseñar una foto。aprender と対。",
+   "ja": "「教える」と「見せる」の二義。enseñar español／enseñar una foto。aprender と対。線過去は規則的：不定形の語幹+aba（yo enseñaba）。",
    "es": "Significa enseñar y también mostrar."
   },
   "etymology": {

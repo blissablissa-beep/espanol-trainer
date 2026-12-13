@@ -117,6 +117,14 @@
           "sois",
           "son"
         ],
+        "Pretérito imperfecto": [
+          "era",
+          "eras",
+          "era",
+          "éramos",
+          "erais",
+          "eran"
+        ],
         "Pretérito indefinido": [
           "fui",
           "fuiste",
@@ -186,7 +194,7 @@
       ]
     },
     "nuance": {
-      "ja": "一時的な状態・場所・進行を表す。serとの使い分けが最重要ポイント。",
+      "ja": "一時的な状態・場所・進行を表す。serとの使い分けが最重要ポイント。線過去は規則的：不定形の語幹+aba（yo estaba）。",
       "es": "Indica estado o ubicación temporales, frente a la esencia de ser."
     },
     "etymology": {
@@ -338,7 +346,7 @@
       ]
     },
     "nuance": {
-      "ja": "所有だけでなく年齢・空腹・寒さなど身体感覚にも使う。tener queで義務。",
+      "ja": "所有だけでなく年齢・空腹・寒さなど身体感覚にも使う。tener queで義務。線過去は規則的：不定形の語幹+ía（yo tenía）。",
       "es": "Además de posesión, expresa edad y sensaciones: tener hambre, frío, años."
     },
     "etymology": {
@@ -490,7 +498,7 @@
       ]
     },
     "nuance": {
-      "ja": "現在形hayは存在、活用形は完了形の助動詞。hay queで「〜しなければならない」。",
+      "ja": "現在形hayは存在、活用形は完了形の助動詞。hay queで「〜しなければならない」。線過去は規則的：不定形の語幹+ía（yo había）。",
       "es": "Hay expresa existencia; las demás formas son el auxiliar del perfecto."
     },
     "etymology": {
@@ -729,6 +737,14 @@
           "vais",
           "van"
         ],
+        "Pretérito imperfecto": [
+          "iba",
+          "ibas",
+          "iba",
+          "íbamos",
+          "ibais",
+          "iban"
+        ],
         "Pretérito indefinido": [
           "fui",
           "fuiste",
@@ -798,7 +814,7 @@
       ]
     },
     "nuance": {
-      "ja": "能力・許可・可能性。過去形pudeは「（実際に）できた」、podíaは「できたはず／能力があった」。",
+      "ja": "能力・許可・可能性。過去形pudeは「（実際に）できた」、podíaは「できたはず／能力があった」。線過去は規則的：不定形の語幹+ía（yo podía）。",
       "es": "Capacidad o permiso; pude implica que se logró, podía solo la capacidad."
     },
     "etymology": {
@@ -947,7 +963,7 @@
       ]
     },
     "nuance": {
-      "ja": "物にはquerer、人にはquerer a。過去形quiseは「しようとした」、no quiseは「拒んだ」。",
+      "ja": "物にはquerer、人にはquerer a。過去形quiseは「しようとした」、no quiseは「拒んだ」。線過去は規則的：不定形の語幹+ía（yo quería）。",
       "es": "Querer a una persona es amarla; no quise significa que se negó."
     },
     "etymology": {
@@ -1099,7 +1115,7 @@
       ]
     },
     "nuance": {
-      "ja": "事実の知識はsaber、面識・土地の熟知はconocer。saber+不定詞は技能。",
+      "ja": "事実の知識はsaber、面識・土地の熟知はconocer。saber+不定詞は技能。線過去は規則的：不定形の語幹+ía（yo sabía）。",
       "es": "Saber es conocimiento de datos o habilidades; conocer, familiaridad."
     },
     "etymology": {
@@ -1249,7 +1265,7 @@
       ]
     },
     "nuance": {
-      "ja": "過去形conocíは「初めて会った」。人に使うときは前置詞aが必須。",
+      "ja": "過去形conocíは「初めて会った」。人に使うときは前置詞aが必須。線過去は規則的：不定形の語幹+ía（yo conocía）。",
       "es": "En pretérito, conocí significa que se conoció a alguien por primera vez."
     },
     "etymology": {
@@ -1398,7 +1414,7 @@
       ]
     },
     "nuance": {
-      "ja": "salir bien/malで結果、salir conで交際。未来形はsaldréと不規則。",
+      "ja": "salir bien/malで結果、salir conで交際。未来形はsaldréと不規則。線過去は規則的：不定形の語幹+ía（yo salía）。",
       "es": "Salir bien o mal expresa el resultado; salir con, tener una relación."
     },
     "etymology": {
@@ -1548,7 +1564,7 @@
       ]
     },
     "nuance": {
-      "ja": "ponerse+形容詞は状態変化（ponerse rojo＝赤くなる）。過去分詞はpuesto。",
+      "ja": "ponerse+形容詞は状態変化（ponerse rojo＝赤くなる）。過去分詞はpuesto。線過去は規則的：不定形の語幹+ía（yo ponía）。",
       "es": "Ponerse + adjetivo indica cambio de estado; el participio es puesto."
     },
     "etymology": {
@@ -1698,7 +1714,7 @@
       ]
     },
     "nuance": {
-      "ja": "hace calor（暑い）、hace dos años（2年前）と非人称用法が多い。分詞hecho。",
+      "ja": "hace calor（暑い）、hace dos años（2年前）と非人称用法が多い。分詞hecho。線過去は規則的：不定形の語幹+ía（yo hacía）。",
       "es": "Usos impersonales: hace calor, hace dos años. Participio: hecho."
     },
     "etymology": {
@@ -1848,7 +1864,7 @@
       ]
     },
     "nuance": {
-      "ja": "内容を伝えるdecirと、話す行為のhablarを区別。分詞はdicho。",
+      "ja": "内容を伝えるdecirと、話す行為のhablarを区別。分詞はdicho。線過去は規則的：不定形の語幹+ía（yo decía）。",
       "es": "Decir transmite un contenido; hablar es la actividad de hablar."
     },
     "etymology": {
@@ -1997,7 +2013,7 @@
       ]
     },
     "nuance": {
-      "ja": "話し手のいる場所への移動。irとの方向の対比が検定頻出。",
+      "ja": "話し手のいる場所への移動。irとの方向の対比が検定頻出。線過去は規則的：不定形の語幹+ía（yo venía）。",
       "es": "Movimiento hacia el lugar del hablante, en contraste con ir."
     },
     "etymology": {
@@ -2145,7 +2161,7 @@
       ]
     },
     "nuance": {
-      "ja": "dar las gracias（感謝する）、dar un paseo（散歩する）など名詞と組む用法が多い。",
+      "ja": "dar las gracias（感謝する）、dar un paseo（散歩する）など名詞と組む用法が多い。線過去は規則的：不定形の語幹+aba（yo daba）。",
       "es": "Forma muchas locuciones: dar las gracias, dar un paseo, darse cuenta."
     },
     "etymology": {
@@ -2293,7 +2309,7 @@
       ]
     },
     "nuance": {
-      "ja": "seguir+現在分詞は継続。e→iの母音変化（sigo, siguió）に注意。",
+      "ja": "seguir+現在分詞は継続。e→iの母音変化（sigo, siguió）に注意。線過去は規則的：不定形の語幹+ía（yo seguía）。",
       "es": "Seguir + gerundio expresa continuidad; hay cambio vocálico e→i."
     },
     "etymology": {
