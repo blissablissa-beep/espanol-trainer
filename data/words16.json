@@ -1,0 +1,4204 @@
+[
+ {
+  "id": "perdon",
+  "sid": "2026-00601",
+  "word": "perdón",
+  "ipa": "/peɾˈðon/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "perdones"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "すみません、ごめんなさい、許し"
+   ],
+   "es": [
+    "Disculpa o perdón que se pide."
+   ]
+  },
+  "nuance": {
+   "ja": "呼びかけ・謝罪の ¡Perdón! が最頻出。pedir perdón＝謝る。con permiso（失礼します、通してください）と使い分ける。",
+   "es": "Disculpa o perdón que se pide."
+  },
+  "etymology": {
+   "ja": "perdonar（許す）から。ラテン語 per-＋donare（与える）で「すっかり与える→許す」。イタリア語 perdono も同源だが、謝罪の決まり文句は伊 scusi／mi dispiace が中心で、西 ¡Perdón! ほど一語で済ませない。",
+   "es": "Disculpa o perdón que se pide."
+  },
+  "minimal": [
+   {
+    "word": "perdón",
+    "ja": "すみません、ごめんなさい、許し",
+    "es": "すみません、ごめんなさい、許し"
+   },
+   {
+    "word": "con permiso",
+    "ja": "失礼します",
+    "es": "失礼します"
+   }
+  ],
+  "synonyms": [
+   "disculpa"
+  ],
+  "equivalents": {
+   "en": [
+    "sorry; pardon"
+   ],
+   "de": [
+    "Entschuldigung; Verzeihung"
+   ],
+   "fr": [
+    "pardon"
+   ],
+   "it": [
+    "scusi; perdono"
+   ],
+   "pt": [
+    "perdão"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "pedir perdón",
+    "ja": "謝る"
+   },
+   {
+    "es": "¡Perdón!",
+    "ja": "すみません！"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Perdón, ¿dónde está la estación?",
+    "ja": "すみません、駅はどこですか。"
+   },
+   {
+    "es": "Te pido perdón por llegar tarde.",
+    "ja": "遅れてごめんなさい。"
+   }
+  ]
+ },
+ {
+  "id": "encontrar",
+  "sid": "2026-00602",
+  "word": "encontrar",
+  "ipa": "/eŋkonˈtɾaɾ/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "verb",
+   "label": {
+    "ja": "動詞",
+    "es": "verbo"
+   },
+   "auxiliary": "haber",
+   "pastParticiple": "encontrado",
+   "gerundPresent": "encontrando",
+   "pattern": "encontrar"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "見つける、出会う"
+   ],
+   "es": [
+    "Hallar algo o a alguien."
+   ]
+  },
+  "nuance": {
+   "ja": "母音変化 o→ue：encuentro。線過去は規則的：語幹+aba（yo encontraba）。encontrarse con〜＝〜に出会う、再帰形も頻出。",
+   "es": "Hallar algo o a alguien."
+  },
+  "etymology": {
+   "ja": "ラテン語 in-＋contra（向かい合って）から「向かい合う→出会う」。イタリア語 trovare はラテン語後期 tropare（修辞の比喩を見出す）系とされ語根が違う。西 encontrar／伊 trovare の対で覚える。",
+   "es": "Hallar algo o a alguien."
+  },
+  "minimal": [
+   {
+    "word": "encontrar",
+    "ja": "見つける、出会う",
+    "es": "見つける、出会う"
+   },
+   {
+    "word": "buscar",
+    "ja": "探す",
+    "es": "探す"
+   }
+  ],
+  "synonyms": [
+   "hallar"
+  ],
+  "equivalents": {
+   "en": [
+    "to find; to meet"
+   ],
+   "de": [
+    "finden; treffen"
+   ],
+   "fr": [
+    "trouver; rencontrer"
+   ],
+   "it": [
+    "trovare; incontrare"
+   ],
+   "pt": [
+    "encontrar"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "encontrar las llaves",
+    "ja": "鍵を見つける"
+   },
+   {
+    "es": "encontrarse con un amigo",
+    "ja": "友達に出会う"
+   }
+  ],
+  "examples": [
+   {
+    "es": "No encuentro mis llaves.",
+    "ja": "鍵が見つかりません。"
+   },
+   {
+    "es": "Ayer encontré a Ana en el mercado.",
+    "ja": "昨日市場でアナに会いました。"
+   }
+  ],
+  "conjugations": {
+   "Indicativo": {
+    "Presente": [
+     "encuentro",
+     "encuentras",
+     "encuentra",
+     "encontramos",
+     "encontráis",
+     "encuentran"
+    ],
+    "Pretérito indefinido": [
+     "encontré",
+     "encontraste",
+     "encontró",
+     "encontramos",
+     "encontrasteis",
+     "encontraron"
+    ],
+    "Futuro simple": [
+     "encontraré",
+     "encontrarás",
+     "encontrará",
+     "encontraremos",
+     "encontraréis",
+     "encontrarán"
+    ]
+   },
+   "Subjuntivo": {
+    "Presente": [
+     "encuentre",
+     "encuentres",
+     "encuentre",
+     "encontremos",
+     "encontréis",
+     "encuentren"
+    ]
+   }
+  }
+ },
+ {
+  "id": "gracias",
+  "sid": "2026-00603",
+  "word": "gracias",
+  "ipa": "/ˈɡɾaθjas/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "間投詞・あいさつ",
+    "es": "interjección"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "ありがとう"
+   ],
+   "es": [
+    "Expresión para dar las gracias."
+   ]
+  },
+  "nuance": {
+   "ja": "muchas gracias＝どうもありがとう。返事は de nada。gracias por + 名詞／不定詞（〜してくれてありがとう）。",
+   "es": "Expresión para dar las gracias."
+  },
+  "etymology": {
+   "ja": "ラテン語 gratia（恵み、好意）の複数形から。イタリア語 grazie も同源・同形に近い。仏 merci はラテン語 merces（報酬）系で別系統。",
+   "es": "Expresión para dar las gracias."
+  },
+  "minimal": [
+   {
+    "word": "gracias",
+    "ja": "ありがとう",
+    "es": "ありがとう"
+   },
+   {
+    "word": "de nada",
+    "ja": "どういたしまして",
+    "es": "どういたしまして"
+   }
+  ],
+  "synonyms": [
+   "muchas gracias"
+  ],
+  "equivalents": {
+   "en": [
+    "thank you"
+   ],
+   "de": [
+    "danke"
+   ],
+   "fr": [
+    "merci"
+   ],
+   "it": [
+    "grazie"
+   ],
+   "pt": [
+    "obrigado / obrigada"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "muchas gracias",
+    "ja": "どうもありがとう"
+   },
+   {
+    "es": "gracias por tu ayuda",
+    "ja": "助けてくれてありがとう"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Gracias por venir.",
+    "ja": "来てくれてありがとう。"
+   },
+   {
+    "es": "Muchas gracias, es muy amable.",
+    "ja": "どうもありがとう、ご親切に。"
+   }
+  ]
+ },
+ {
+  "id": "relojero",
+  "sid": "2026-00604",
+  "word": "relojero",
+  "ipa": "/reloˈxeɾo/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "relojeros"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "時計職人、時計屋"
+   ],
+   "es": [
+    "Persona que vende o repara relojes."
+   ]
+  },
+  "nuance": {
+   "ja": "reloj（時計）＋-ero（〜する人・店）。女性形 relojera。時計店そのものも la relojería。",
+   "es": "Persona que vende o repara relojes."
+  },
+  "etymology": {
+   "ja": "reloj はラテン語 horologium（時計）系で、語頭の ho- が落ちて re- が付いた形。イタリア語 orologiaio は orologio（時計）＋-aio で、こちらは原形に近い。西 relojero／伊 orologiaio の対。",
+   "es": "Persona que vende o repara relojes."
+  },
+  "minimal": [
+   {
+    "word": "relojero",
+    "ja": "時計職人、時計屋",
+    "es": "時計職人、時計屋"
+   },
+   {
+    "word": "reloj",
+    "ja": "時計",
+    "es": "時計"
+   }
+  ],
+  "synonyms": [
+   "reparador de relojes"
+  ],
+  "equivalents": {
+   "en": [
+    "watchmaker"
+   ],
+   "de": [
+    "Uhrmacher"
+   ],
+   "fr": [
+    "horloger"
+   ],
+   "it": [
+    "orologiaio"
+   ],
+   "pt": [
+    "relojoeiro"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "el relojero del barrio",
+    "ja": "町の時計屋さん"
+   },
+   {
+    "es": "llevar el reloj al relojero",
+    "ja": "時計を時計屋に持っていく"
+   }
+  ],
+  "examples": [
+   {
+    "es": "El relojero reparó mi reloj.",
+    "ja": "時計職人が私の時計を修理しました。"
+   },
+   {
+    "es": "Busco un buen relojero.",
+    "ja": "腕のいい時計職人を探しています。"
+   }
+  ]
+ },
+ {
+  "id": "aguja",
+  "sid": "2026-00605",
+  "word": "aguja",
+  "ipa": "/aˈɣuxa/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "agujas"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "針（時計の針・縫い針）"
+   ],
+   "es": [
+    "Pieza fina y puntiaguda; manecilla del reloj."
+   ]
+  },
+  "nuance": {
+   "ja": "las agujas del reloj＝時計の針。aguja de coser＝縫い針。短針 aguja pequeña／horaria、長針 aguja grande／minutero。",
+   "es": "Pieza fina y puntiaguda; manecilla del reloj."
+  },
+  "etymology": {
+   "ja": "ラテン語 acucula（小さな針、acus の指小形）から。イタリア語 ago も acus 系だが短く、時計の針は lancetta（小さな槍）と別語。西 aguja／伊 ago（縫い針）・lancetta（時計の針）の対。",
+   "es": "Pieza fina y puntiaguda; manecilla del reloj."
+  },
+  "minimal": [
+   {
+    "word": "aguja",
+    "ja": "針（時計の針・縫い針）",
+    "es": "針（時計の針・縫い針）"
+   },
+   {
+    "word": "hilo",
+    "ja": "糸",
+    "es": "糸"
+   }
+  ],
+  "synonyms": [
+   "manecilla"
+  ],
+  "equivalents": {
+   "en": [
+    "needle; hand (of a clock)"
+   ],
+   "de": [
+    "Nadel; Zeiger"
+   ],
+   "fr": [
+    "aiguille"
+   ],
+   "it": [
+    "ago; lancetta"
+   ],
+   "pt": [
+    "agulha; ponteiro"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "las agujas del reloj",
+    "ja": "時計の針"
+   },
+   {
+    "es": "aguja e hilo",
+    "ja": "針と糸"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Las agujas del reloj marcan las tres.",
+    "ja": "時計の針は3時を指しています。"
+   },
+   {
+    "es": "Necesito una aguja para coser.",
+    "ja": "縫うための針が必要です。"
+   }
+  ]
+ },
+ {
+  "id": "recordar",
+  "sid": "2026-00606",
+  "word": "recordar",
+  "ipa": "/rekoɾˈðaɾ/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "verb",
+   "label": {
+    "ja": "動詞",
+    "es": "verbo"
+   },
+   "auxiliary": "haber",
+   "pastParticiple": "recordado",
+   "gerundPresent": "recordando",
+   "pattern": "recordar"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "思い出す、覚えている"
+   ],
+   "es": [
+    "Traer algo a la memoria."
+   ]
+  },
+  "nuance": {
+   "ja": "母音変化 o→ue：recuerdo。線過去は規則的：語幹+aba（yo recordaba）。acordarse de〜（再帰）も「思い出す」でほぼ同義。",
+   "es": "Traer algo a la memoria."
+  },
+  "etymology": {
+   "ja": "ラテン語 recordari（re-＋cor「心」＝心に戻す）から。イタリア語 ricordare も同源・同構造。英語 record（記録する）も同源だが意味がずれている。",
+   "es": "Traer algo a la memoria."
+  },
+  "minimal": [
+   {
+    "word": "recordar",
+    "ja": "思い出す、覚えている",
+    "es": "思い出す、覚えている"
+   },
+   {
+    "word": "olvidar",
+    "ja": "忘れる",
+    "es": "忘れる"
+   }
+  ],
+  "synonyms": [
+   "acordarse de"
+  ],
+  "equivalents": {
+   "en": [
+    "to remember"
+   ],
+   "de": [
+    "sich erinnern"
+   ],
+   "fr": [
+    "se souvenir de"
+   ],
+   "it": [
+    "ricordare"
+   ],
+   "pt": [
+    "lembrar"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "recordar un nombre",
+    "ja": "名前を思い出す"
+   },
+   {
+    "es": "recordar que...",
+    "ja": "〜だと思い出す"
+   }
+  ],
+  "examples": [
+   {
+    "es": "No recuerdo su nombre.",
+    "ja": "彼の名前を思い出せません。"
+   },
+   {
+    "es": "Recuerdo muy bien aquel día.",
+    "ja": "あの日をよく覚えています。"
+   }
+  ],
+  "conjugations": {
+   "Indicativo": {
+    "Presente": [
+     "recuerdo",
+     "recuerdas",
+     "recuerda",
+     "recordamos",
+     "recordáis",
+     "recuerdan"
+    ],
+    "Pretérito indefinido": [
+     "recordé",
+     "recordaste",
+     "recordó",
+     "recordamos",
+     "recordasteis",
+     "recordaron"
+    ],
+    "Futuro simple": [
+     "recordaré",
+     "recordarás",
+     "recordará",
+     "recordaremos",
+     "recordaréis",
+     "recordarán"
+    ]
+   },
+   "Subjuntivo": {
+    "Presente": [
+     "recuerde",
+     "recuerdes",
+     "recuerde",
+     "recordemos",
+     "recordéis",
+     "recuerden"
+    ]
+   }
+  }
+ },
+ {
+  "id": "gallina",
+  "sid": "2026-00607",
+  "word": "gallina",
+  "ipa": "/ɡaˈʝina/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "gallinas"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "雌鶏、めんどり"
+   ],
+   "es": [
+    "Ave doméstica hembra que pone huevos."
+   ]
+  },
+  "nuance": {
+   "ja": "雄は gallo。la gallina de los huevos de oro＝金の卵を産む鶏。pata は雌アヒル／脚と多義なので文脈注意。",
+   "es": "Ave doméstica hembra que pone huevos."
+  },
+  "etymology": {
+   "ja": "ラテン語 gallina（gallus「雄鶏」の女性形）から。イタリア語 gallina と綴りまで同一。西伊でそのまま通じる語。",
+   "es": "Ave doméstica hembra que pone huevos."
+  },
+  "minimal": [
+   {
+    "word": "gallina",
+    "ja": "雌鶏、めんどり",
+    "es": "雌鶏、めんどり"
+   },
+   {
+    "word": "gallo",
+    "ja": "雄鶏",
+    "es": "雄鶏"
+   }
+  ],
+  "synonyms": [
+   "ave de corral"
+  ],
+  "equivalents": {
+   "en": [
+    "hen"
+   ],
+   "de": [
+    "Henne"
+   ],
+   "fr": [
+    "poule"
+   ],
+   "it": [
+    "gallina"
+   ],
+   "pt": [
+    "galinha"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "huevos de gallina",
+    "ja": "鶏の卵"
+   },
+   {
+    "es": "la gallina pone huevos",
+    "ja": "雌鶏が卵を産む"
+   }
+  ],
+  "examples": [
+   {
+    "es": "La gallina pone un huevo cada día.",
+    "ja": "雌鶏は毎日卵を産みます。"
+   },
+   {
+    "es": "En el jardín había una gallina.",
+    "ja": "庭に雌鶏が一羽いました。"
+   }
+  ]
+ },
+ {
+  "id": "granjero",
+  "sid": "2026-00608",
+  "word": "granjero",
+  "ipa": "/ɡɾaŋˈxeɾo/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "granjeros"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "農家、農場主"
+   ],
+   "es": [
+    "Persona que trabaja en una granja."
+   ]
+  },
+  "nuance": {
+   "ja": "granja（農場）＋-ero。女性形 granjera。campesino は「農民」で少し古風・階層的な響き。",
+   "es": "Persona que trabaja en una granja."
+  },
+  "etymology": {
+   "ja": "granja はフランス語 grange（納屋）経由で、さらにラテン語 granica（穀物倉）から。イタリア語 contadino は contado（田舎）からで語根が違う。西 granjero／伊 contadino の対。",
+   "es": "Persona que trabaja en una granja."
+  },
+  "minimal": [
+   {
+    "word": "granjero",
+    "ja": "農家、農場主",
+    "es": "農家、農場主"
+   },
+   {
+    "word": "granja",
+    "ja": "農場",
+    "es": "農場"
+   }
+  ],
+  "synonyms": [
+   "campesino",
+   "agricultor"
+  ],
+  "equivalents": {
+   "en": [
+    "farmer"
+   ],
+   "de": [
+    "Bauer"
+   ],
+   "fr": [
+    "fermier; agriculteur"
+   ],
+   "it": [
+    "contadino"
+   ],
+   "pt": [
+    "fazendeiro"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "el granjero y su familia",
+    "ja": "農家とその家族"
+   },
+   {
+    "es": "trabajar de granjero",
+    "ja": "農家として働く"
+   }
+  ],
+  "examples": [
+   {
+    "es": "El granjero cuida las gallinas.",
+    "ja": "農家は雌鶏の世話をします。"
+   },
+   {
+    "es": "Mi abuelo era granjero.",
+    "ja": "祖父は農家でした。"
+   }
+  ]
+ },
+ {
+  "id": "suerte",
+  "sid": "2026-00609",
+  "word": "suerte",
+  "ipa": "/ˈsweɾte/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "suertes"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "運、幸運"
+   ],
+   "es": [
+    "Casualidad favorable o desfavorable."
+   ]
+  },
+  "nuance": {
+   "ja": "¡Buena suerte!＝幸運を祈る。tener suerte＝運がいい。por suerte＝幸運にも。",
+   "es": "Casualidad favorable o desfavorable."
+  },
+  "etymology": {
+   "ja": "ラテン語 sors（くじ、運命）から。イタリア語 sorte は同源だが「運命・種類」の意味が強く、「幸運」は fortuna が中心。西 suerte／伊 fortuna の対で覚える。",
+   "es": "Casualidad favorable o desfavorable."
+  },
+  "minimal": [
+   {
+    "word": "suerte",
+    "ja": "運、幸運",
+    "es": "運、幸運"
+   },
+   {
+    "word": "mala suerte",
+    "ja": "不運",
+    "es": "不運"
+   }
+  ],
+  "synonyms": [
+   "fortuna"
+  ],
+  "equivalents": {
+   "en": [
+    "luck"
+   ],
+   "de": [
+    "Glück"
+   ],
+   "fr": [
+    "chance"
+   ],
+   "it": [
+    "fortuna"
+   ],
+   "pt": [
+    "sorte"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "buena suerte",
+    "ja": "幸運"
+   },
+   {
+    "es": "tener suerte",
+    "ja": "運がいい"
+   }
+  ],
+  "examples": [
+   {
+    "es": "¡Buena suerte en el examen!",
+    "ja": "試験、頑張って（幸運を）！"
+   },
+   {
+    "es": "Por suerte, llegamos a tiempo.",
+    "ja": "幸運にも間に合いました。"
+   }
+  ]
+ },
+ {
+  "id": "cerca-de",
+  "sid": "2026-00610",
+  "word": "cerca de",
+  "ipa": "/ˈθeɾka ðe/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "preposition",
+   "label": {
+    "ja": "前置詞句",
+    "es": "locución preposicional"
+   },
+   "pattern": "cerca de + lugar"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "〜の近くに"
+   ],
+   "es": [
+    "A poca distancia de un lugar."
+   ]
+  },
+  "nuance": {
+   "ja": "前置詞句：cerca de + 場所。反対は lejos de。cerca 単独は副詞「近くに」。物語では a la orilla del río のような位置表現と並ぶ。",
+   "es": "A poca distancia de un lugar."
+  },
+  "etymology": {
+   "ja": "cerca はラテン語 circa（周りに）から。イタリア語 vicino a は vicinus（近所の）からで語根が違う。西 cerca de／伊 vicino a の対。",
+   "es": "A poca distancia de un lugar."
+  },
+  "minimal": [
+   {
+    "word": "cerca de",
+    "ja": "〜の近くに",
+    "es": "〜の近くに"
+   },
+   {
+    "word": "lejos de",
+    "ja": "〜から遠くに",
+    "es": "〜から遠くに"
+   }
+  ],
+  "synonyms": [
+   "junto a",
+   "al lado de"
+  ],
+  "equivalents": {
+   "en": [
+    "near"
+   ],
+   "de": [
+    "in der Nähe von"
+   ],
+   "fr": [
+    "près de"
+   ],
+   "it": [
+    "vicino a"
+   ],
+   "pt": [
+    "perto de"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "cerca de casa",
+    "ja": "家の近くに"
+   },
+   {
+    "es": "cerca del río",
+    "ja": "川の近くに"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Vivo cerca de la estación.",
+    "ja": "駅の近くに住んでいます。"
+   },
+   {
+    "es": "El baile era cerca del río.",
+    "ja": "舞踏会は川の近くでした。"
+   }
+  ]
+ },
+ {
+  "id": "despacio",
+  "sid": "2026-00611",
+  "word": "despacio",
+  "ipa": "/desˈpaθjo/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "ゆっくりと"
+   ],
+   "es": [
+    "Lentamente, sin prisa."
+   ]
+  },
+  "nuance": {
+   "ja": "hablar despacio＝ゆっくり話す。反対は rápido／deprisa。¡Despacio! と注意にも使う。",
+   "es": "Lentamente, sin prisa."
+  },
+  "etymology": {
+   "ja": "des-＋espacio（間隔）から「間隔をあけて→ゆっくり」。イタリア語 piano はラテン語 planus（平らな）からで、音楽の piano と同源。西 despacio／伊 piano の対。",
+   "es": "Lentamente, sin prisa."
+  },
+  "minimal": [
+   {
+    "word": "despacio",
+    "ja": "ゆっくりと",
+    "es": "ゆっくりと"
+   },
+   {
+    "word": "rápido",
+    "ja": "速く",
+    "es": "速く"
+   }
+  ],
+  "synonyms": [
+   "lentamente"
+  ],
+  "equivalents": {
+   "en": [
+    "slowly"
+   ],
+   "de": [
+    "langsam"
+   ],
+   "fr": [
+    "lentement"
+   ],
+   "it": [
+    "piano"
+   ],
+   "pt": [
+    "devagar"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "hablar despacio",
+    "ja": "ゆっくり話す"
+   },
+   {
+    "es": "caminar despacio",
+    "ja": "ゆっくり歩く"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Habla despacio, por favor.",
+    "ja": "ゆっくり話してください。"
+   },
+   {
+    "es": "Caminaba despacio por la orilla.",
+    "ja": "岸をゆっくり歩いていました。"
+   }
+  ]
+ },
+ {
+  "id": "vibora",
+  "sid": "2026-00612",
+  "word": "víbora",
+  "ipa": "/ˈbiβoɾa/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "víboras"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "毒蛇、マムシ類"
+   ],
+   "es": [
+    "Serpiente venenosa."
+   ]
+  },
+  "nuance": {
+   "ja": "物語の las víboras は舞踏会の主催者。víbora de coral＝サンゴヘビ。比喩で「意地悪な人」にも。",
+   "es": "Serpiente venenosa."
+  },
+  "etymology": {
+   "ja": "ラテン語 vipera から。イタリア語 vipera と同源で、綴りの b/v とアクセント位置が違う。英語 viper も同源。",
+   "es": "Serpiente venenosa."
+  },
+  "minimal": [
+   {
+    "word": "víbora",
+    "ja": "毒蛇、マムシ類",
+    "es": "毒蛇、マムシ類"
+   },
+   {
+    "word": "serpiente",
+    "ja": "蛇（一般）",
+    "es": "蛇（一般）"
+   }
+  ],
+  "synonyms": [
+   "serpiente venenosa"
+  ],
+  "equivalents": {
+   "en": [
+    "viper"
+   ],
+   "de": [
+    "Viper"
+   ],
+   "fr": [
+    "vipère"
+   ],
+   "it": [
+    "vipera"
+   ],
+   "pt": [
+    "víbora"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "víbora de coral",
+    "ja": "サンゴヘビ"
+   },
+   {
+    "es": "mordedura de víbora",
+    "ja": "毒蛇の咬み傷"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Las víboras dieron un gran baile.",
+    "ja": "毒蛇たちが大きな舞踏会を開きました。"
+   },
+   {
+    "es": "Ten cuidado con las víboras.",
+    "ja": "毒蛇に気をつけて。"
+   }
+  ]
+ },
+ {
+  "id": "baile",
+  "sid": "2026-00613",
+  "word": "baile",
+  "ipa": "/ˈbajle/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "bailes"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "舞踏会、ダンス"
+   ],
+   "es": [
+    "Fiesta en la que se baila; acción de bailar."
+   ]
+  },
+  "nuance": {
+   "ja": "dar un baile＝舞踏会を開く。bailar（踊る）の名詞形。danza は芸術としての舞踊。",
+   "es": "Fiesta en la que se baila; acción de bailar."
+  },
+  "etymology": {
+   "ja": "bailar は後期ラテン語 ballare（踊る、ギリシャ語 ballizein 系）から。イタリア語 ballo も同源。英語 ball（舞踏会）も同じ仲間だが、球の ball とは別語源。",
+   "es": "Fiesta en la que se baila; acción de bailar."
+  },
+  "minimal": [
+   {
+    "word": "baile",
+    "ja": "舞踏会、ダンス",
+    "es": "舞踏会、ダンス"
+   },
+   {
+    "word": "bailar",
+    "ja": "踊る",
+    "es": "踊る"
+   }
+  ],
+  "synonyms": [
+   "danza"
+  ],
+  "equivalents": {
+   "en": [
+    "dance; ball"
+   ],
+   "de": [
+    "Tanz; Ball"
+   ],
+   "fr": [
+    "bal; danse"
+   ],
+   "it": [
+    "ballo"
+   ],
+   "pt": [
+    "baile"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "dar un baile",
+    "ja": "舞踏会を開く"
+   },
+   {
+    "es": "ir a un baile",
+    "ja": "舞踏会に行く"
+   }
+  ],
+  "examples": [
+   {
+    "es": "El baile era a la orilla del río.",
+    "ja": "舞踏会は川岸で行われました。"
+   },
+   {
+    "es": "Me gusta el baile flamenco.",
+    "ja": "フラメンコの踊りが好きです。"
+   }
+  ]
+ },
+ {
+  "id": "orilla",
+  "sid": "2026-00614",
+  "word": "orilla",
+  "ipa": "/oˈɾiʝa/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "orillas"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "岸、へり"
+   ],
+   "es": [
+    "Borde del río o del mar."
+   ]
+  },
+  "nuance": {
+   "ja": "a la orilla del río＝川岸に。orilla del mar＝海岸。物の「へり」にも使う。",
+   "es": "Borde del río o del mar."
+  },
+  "etymology": {
+   "ja": "ラテン語 ora（縁、岸）の指小形 orilla から。イタリア語 riva はラテン語 ripa からで語根が違う。西 orilla／伊 riva の対。英語 river は ripa 系で伊 riva と親戚。",
+   "es": "Borde del río o del mar."
+  },
+  "minimal": [
+   {
+    "word": "orilla",
+    "ja": "岸、へり",
+    "es": "岸、へり"
+   },
+   {
+    "word": "centro",
+    "ja": "真ん中",
+    "es": "真ん中"
+   }
+  ],
+  "synonyms": [
+   "ribera",
+   "borde"
+  ],
+  "equivalents": {
+   "en": [
+    "bank; shore"
+   ],
+   "de": [
+    "Ufer"
+   ],
+   "fr": [
+    "rive; bord"
+   ],
+   "it": [
+    "riva"
+   ],
+   "pt": [
+    "margem"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "a la orilla del río",
+    "ja": "川岸に"
+   },
+   {
+    "es": "la orilla del mar",
+    "ja": "海岸"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Los peces estaban a la orilla del río.",
+    "ja": "魚たちは川岸にいました。"
+   },
+   {
+    "es": "Caminamos por la orilla del mar.",
+    "ja": "海岸を歩きました。"
+   }
+  ]
+ },
+ {
+  "id": "arena",
+  "sid": "2026-00615",
+  "word": "arena",
+  "ipa": "/aˈɾena/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "arenas"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "砂"
+   ],
+   "es": [
+    "Conjunto de granos pequeños de piedra."
+   ]
+  },
+  "nuance": {
+   "ja": "arena de la playa＝浜の砂。plaza de toros の arena（闘牛場の砂地）から英語 arena（競技場）になった。",
+   "es": "Conjunto de granos pequeños de piedra."
+  },
+  "etymology": {
+   "ja": "ラテン語 arena（砂）から。イタリア語 sabbia はラテン語 sabulum 系で語根が違う。西 arena／伊 sabbia の対。英語 arena は西語経由の借用。",
+   "es": "Conjunto de granos pequeños de piedra."
+  },
+  "minimal": [
+   {
+    "word": "arena",
+    "ja": "砂",
+    "es": "砂"
+   },
+   {
+    "word": "playa",
+    "ja": "浜辺",
+    "es": "浜辺"
+   }
+  ],
+  "synonyms": [
+   "sabbia (it.)"
+  ],
+  "equivalents": {
+   "en": [
+    "sand"
+   ],
+   "de": [
+    "Sand"
+   ],
+   "fr": [
+    "sable"
+   ],
+   "it": [
+    "sabbia"
+   ],
+   "pt": [
+    "areia"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "arena de la playa",
+    "ja": "浜の砂"
+   },
+   {
+    "es": "castillo de arena",
+    "ja": "砂の城"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Los niños juegan con la arena.",
+    "ja": "子供たちは砂で遊びます。"
+   },
+   {
+    "es": "Los peces estaban asomados a la arena.",
+    "ja": "魚たちは砂地に顔を出していました。"
+   }
+  ]
+ },
+ {
+  "id": "cola",
+  "sid": "2026-00616",
+  "word": "cola",
+  "ipa": "/ˈkola/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "colas"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "尾、しっぽ；列"
+   ],
+   "es": [
+    "Parte trasera del cuerpo de un animal; fila."
+   ]
+  },
+  "nuance": {
+   "ja": "aplaudir con la cola＝尾で拍手する。hacer cola＝列に並ぶ。コーラ飲料も cola。",
+   "es": "Parte trasera del cuerpo de un animal; fila."
+  },
+  "etymology": {
+   "ja": "ラテン語 cauda（尾）が俗ラテン語で coda となり、西語で cola に。イタリア語 coda は cauda に近い形を保つ。西 cola／伊 coda の対。",
+   "es": "Parte trasera del cuerpo de un animal; fila."
+  },
+  "minimal": [
+   {
+    "word": "cola",
+    "ja": "尾、しっぽ；列",
+    "es": "尾、しっぽ；列"
+   },
+   {
+    "word": "cabeza",
+    "ja": "頭",
+    "es": "頭"
+   }
+  ],
+  "synonyms": [
+   "rabo",
+   "fila"
+  ],
+  "equivalents": {
+   "en": [
+    "tail; queue"
+   ],
+   "de": [
+    "Schwanz; Schlange (Warteschlange)"
+   ],
+   "fr": [
+    "queue"
+   ],
+   "it": [
+    "coda"
+   ],
+   "pt": [
+    "cauda; fila"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "la cola del perro",
+    "ja": "犬のしっぽ"
+   },
+   {
+    "es": "hacer cola",
+    "ja": "列に並ぶ"
+   }
+  ],
+  "examples": [
+   {
+    "es": "El gato mueve la cola.",
+    "ja": "猫がしっぽを動かします。"
+   },
+   {
+    "es": "Había una cola larga en la tienda.",
+    "ja": "店には長い列がありました。"
+   }
+  ]
+ },
+ {
+  "id": "adornarse",
+  "sid": "2026-00617",
+  "word": "adornarse",
+  "ipa": "/aðoɾˈnaɾse/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "verb",
+   "label": {
+    "ja": "再帰動詞",
+    "es": "verbo pronominal"
+   },
+   "auxiliary": "haber",
+   "pastParticiple": "adornado",
+   "gerundPresent": "adornándose",
+   "pattern": "adornarse"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "着飾る、飾り立てる"
+   ],
+   "es": [
+    "Ponerse adornos para verse bien."
+   ]
+  },
+  "nuance": {
+   "ja": "再帰動詞。adornarse con〜＝〜で着飾る。線過去は規則的：語幹+aba（yo me adornaba）。",
+   "es": "Ponerse adornos para verse bien."
+  },
+  "etymology": {
+   "ja": "adornar はラテン語 adornare（ad-＋ornare「整える」）から。イタリア語 adornarsi と同源・同構造。",
+   "es": "Ponerse adornos para verse bien."
+  },
+  "minimal": [
+   {
+    "word": "adornarse",
+    "ja": "着飾る、飾り立てる",
+    "es": "着飾る、飾り立てる"
+   },
+   {
+    "word": "desnudarse",
+    "ja": "裸になる",
+    "es": "裸になる"
+   }
+  ],
+  "synonyms": [
+   "arreglarse",
+   "engalanarse"
+  ],
+  "equivalents": {
+   "en": [
+    "to adorn oneself"
+   ],
+   "de": [
+    "sich schmücken"
+   ],
+   "fr": [
+    "se parer"
+   ],
+   "it": [
+    "adornarsi"
+   ],
+   "pt": [
+    "enfeitar-se"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "adornarse con flores",
+    "ja": "花で着飾る"
+   },
+   {
+    "es": "adornarse para la fiesta",
+    "ja": "パーティーのために着飾る"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Los yacarés se adornaron para el baile.",
+    "ja": "カイマンたちは舞踏会のために着飾りました。"
+   },
+   {
+    "es": "Se adorna con un collar de bananas.",
+    "ja": "バナナの首飾りで着飾っています。"
+   }
+  ],
+  "conjugations": {
+   "Indicativo": {
+    "Presente": [
+     "me adorno",
+     "te adornas",
+     "se adorna",
+     "nos adornamos",
+     "os adornáis",
+     "se adornan"
+    ],
+    "Pretérito indefinido": [
+     "me adorné",
+     "te adornaste",
+     "se adornó",
+     "nos adornamos",
+     "os adornasteis",
+     "se adornaron"
+    ],
+    "Futuro simple": [
+     "me adornaré",
+     "te adornarás",
+     "se adornará",
+     "nos adornaremos",
+     "os adornaréis",
+     "se adornarán"
+    ]
+   },
+   "Subjuntivo": {
+    "Presente": [
+     "me adorne",
+     "te adornes",
+     "se adorne",
+     "nos adornemos",
+     "os adornéis",
+     "se adornen"
+    ]
+   }
+  }
+ },
+ {
+  "id": "collar",
+  "sid": "2026-00618",
+  "word": "collar",
+  "ipa": "/koˈʝaɾ/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "collares"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "首飾り、ネックレス"
+   ],
+   "es": [
+    "Adorno que se lleva alrededor del cuello."
+   ]
+  },
+  "nuance": {
+   "ja": "collar de bananas＝バナナの首飾り。犬の首輪も collar。動詞形と同形だが名詞。",
+   "es": "Adorno que se lleva alrededor del cuello."
+  },
+  "etymology": {
+   "ja": "ラテン語 collare（首のもの、collum「首」から）。イタリア語 collana は collum 系だが作りが違い、collare は伊では「首輪」の意味が中心。西 collar（首飾り）／伊 collana の対。",
+   "es": "Adorno que se lleva alrededor del cuello."
+  },
+  "minimal": [
+   {
+    "word": "collar",
+    "ja": "首飾り、ネックレス",
+    "es": "首飾り、ネックレス"
+   },
+   {
+    "word": "cuello",
+    "ja": "首",
+    "es": "首"
+   }
+  ],
+  "synonyms": [
+   "gargantilla"
+  ],
+  "equivalents": {
+   "en": [
+    "necklace; collar"
+   ],
+   "de": [
+    "Halskette; Halsband"
+   ],
+   "fr": [
+    "collier"
+   ],
+   "it": [
+    "collana"
+   ],
+   "pt": [
+    "colar"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "collar de perlas",
+    "ja": "真珠の首飾り"
+   },
+   {
+    "es": "ponerse un collar",
+    "ja": "首飾りをつける"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Llevaba un collar de bananas.",
+    "ja": "バナナの首飾りをつけていました。"
+   },
+   {
+    "es": "Este collar es de plata.",
+    "ja": "この首飾りは銀製です。"
+   }
+  ]
+ },
+ {
+  "id": "pescuezo",
+  "sid": "2026-00619",
+  "word": "pescuezo",
+  "ipa": "/pesˈkweθo/",
+  "level": "B1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "pescuezos"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "首（動物の首）"
+   ],
+   "es": [
+    "Cuello de un animal."
+   ]
+  },
+  "nuance": {
+   "ja": "動物の首に使う語。人の首は cuello が普通。en el pescuezo＝首に。",
+   "es": "Cuello de un animal."
+  },
+  "etymology": {
+   "ja": "ラテン語 post（後ろ）＋cuezo 系とされ、「頭の後ろ側」が原義とされる。イタリア語 collo はラテン語 collum からで語根が違う。西 pescuezo（動物）／伊 collo の対。",
+   "es": "Cuello de un animal."
+  },
+  "minimal": [
+   {
+    "word": "pescuezo",
+    "ja": "首（動物の首）",
+    "es": "首（動物の首）"
+   },
+   {
+    "word": "cuello",
+    "ja": "首（人）",
+    "es": "首（人）"
+   }
+  ],
+  "synonyms": [
+   "cuello"
+  ],
+  "equivalents": {
+   "en": [
+    "neck (of an animal)"
+   ],
+   "de": [
+    "Hals (Tier)"
+   ],
+   "fr": [
+    "cou"
+   ],
+   "it": [
+    "collo"
+   ],
+   "pt": [
+    "pescoço"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "en el pescuezo",
+    "ja": "首に"
+   },
+   {
+    "es": "el pescuezo del yacaré",
+    "ja": "カイマンの首"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Se puso el collar en el pescuezo.",
+    "ja": "首飾りを首につけました。"
+   },
+   {
+    "es": "La gallina estira el pescuezo.",
+    "ja": "雌鶏が首を伸ばします。"
+   }
+  ]
+ },
+ {
+  "id": "hoja",
+  "sid": "2026-00620",
+  "word": "hoja",
+  "ipa": "/ˈoxa/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "hojas"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "葉、紙（一枚）"
+   ],
+   "es": [
+    "Parte verde de la planta; lámina de papel."
+   ]
+  },
+  "nuance": {
+   "ja": "hojas secas＝枯れ葉。una hoja de papel＝紙一枚。hoja de afeitar＝カミソリの刃。",
+   "es": "Parte verde de la planta; lámina de papel."
+  },
+  "etymology": {
+   "ja": "ラテン語 folia（葉の複数形）から、f→h の変化を経た形。イタリア語 foglia は folia に近い。西 hoja／伊 foglia の対で、f→h の音変化の好例。",
+   "es": "Parte verde de la planta; lámina de papel."
+  },
+  "minimal": [
+   {
+    "word": "hoja",
+    "ja": "葉、紙（一枚）",
+    "es": "葉、紙（一枚）"
+   },
+   {
+    "word": "árbol",
+    "ja": "木",
+    "es": "木"
+   }
+  ],
+  "synonyms": [
+   "folio"
+  ],
+  "equivalents": {
+   "en": [
+    "leaf; sheet"
+   ],
+   "de": [
+    "Blatt"
+   ],
+   "fr": [
+    "feuille"
+   ],
+   "it": [
+    "foglia"
+   ],
+   "pt": [
+    "folha"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "hojas secas",
+    "ja": "枯れ葉"
+   },
+   {
+    "es": "una hoja de papel",
+    "ja": "紙一枚"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Las ranas se vistieron de hojas secas.",
+    "ja": "カエルたちは枯れ葉を着ました。"
+   },
+   {
+    "es": "Escribe en esta hoja.",
+    "ja": "この紙に書いて。"
+   }
+  ]
+ },
+ {
+  "id": "seco",
+  "sid": "2026-00621",
+  "word": "seco",
+  "ipa": "/ˈseko/",
+  "level": "A1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adjective",
+   "label": {
+    "ja": "形容詞",
+    "es": "adjetivo"
+   },
+   "pattern": "seco / seca"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "乾いた、枯れた"
+   ],
+   "es": [
+    "Sin agua o sin humedad."
+   ]
+  },
+  "nuance": {
+   "ja": "hojas secas＝枯れ葉。estar seco＝乾いている。反対は mojado（濡れた）。性数一致：seco/seca/secos/secas。",
+   "es": "Sin agua o sin humedad."
+  },
+  "etymology": {
+   "ja": "ラテン語 siccus（乾いた）から。イタリア語 secco も同源。英語 dry はゲルマン系で別系統。",
+   "es": "Sin agua o sin humedad."
+  },
+  "minimal": [
+   {
+    "word": "seco",
+    "ja": "乾いた、枯れた",
+    "es": "乾いた、枯れた"
+   },
+   {
+    "word": "mojado",
+    "ja": "濡れた",
+    "es": "濡れた"
+   }
+  ],
+  "synonyms": [
+   "árido"
+  ],
+  "equivalents": {
+   "en": [
+    "dry"
+   ],
+   "de": [
+    "trocken"
+   ],
+   "fr": [
+    "sec"
+   ],
+   "it": [
+    "secco"
+   ],
+   "pt": [
+    "seco"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "hojas secas",
+    "ja": "枯れ葉"
+   },
+   {
+    "es": "estar seco",
+    "ja": "乾いている"
+   }
+  ],
+  "examples": [
+   {
+    "es": "La ropa ya está seca.",
+    "ja": "服はもう乾いています。"
+   },
+   {
+    "es": "En verano el río está seco.",
+    "ja": "夏は川が干上がっています。"
+   }
+  ]
+ },
+ {
+  "id": "duena",
+  "sid": "2026-00622",
+  "word": "dueña",
+  "ipa": "/ˈdweɲa/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "dueñas"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "女主人、持ち主（女性）"
+   ],
+   "es": [
+    "Mujer que es propietaria o anfitriona."
+   ]
+  },
+  "nuance": {
+   "ja": "男性形 dueño。las dueñas de la casa＝家の女主人たち。ser dueño de〜＝〜の持ち主である。",
+   "es": "Mujer que es propietaria o anfitriona."
+  },
+  "etymology": {
+   "ja": "ラテン語 domina（女主人、domus「家」から）が変化した形。イタリア語 padrona は pater（父）系の padrone の女性形で語根が違う。西 dueña／伊 padrona の対。",
+   "es": "Mujer que es propietaria o anfitriona."
+  },
+  "minimal": [
+   {
+    "word": "dueña",
+    "ja": "女主人、持ち主（女性）",
+    "es": "女主人、持ち主（女性）"
+   },
+   {
+    "word": "dueño",
+    "ja": "主人（男性）",
+    "es": "主人（男性）"
+   }
+  ],
+  "synonyms": [
+   "propietaria",
+   "anfitriona"
+  ],
+  "equivalents": {
+   "en": [
+    "owner; hostess"
+   ],
+   "de": [
+    "Besitzerin; Gastgeberin"
+   ],
+   "fr": [
+    "propriétaire; hôtesse"
+   ],
+   "it": [
+    "padrona"
+   ],
+   "pt": [
+    "dona"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "la dueña de la casa",
+    "ja": "家の女主人"
+   },
+   {
+    "es": "dueña de un perro",
+    "ja": "犬の飼い主"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Las víboras eran las dueñas de la casa.",
+    "ja": "毒蛇たちが家の女主人でした。"
+   },
+   {
+    "es": "La dueña del hotel es amable.",
+    "ja": "ホテルの女主人は親切です。"
+   }
+  ]
+ },
+ {
+  "id": "fijo",
+  "sid": "2026-00623",
+  "word": "fijo",
+  "ipa": "/ˈfixo/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adjective",
+   "label": {
+    "ja": "形容詞",
+    "es": "adjetivo"
+   },
+   "pattern": "fijo / fija"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "固定した、じっとした"
+   ],
+   "es": [
+    "Que no se mueve; firme."
+   ]
+  },
+  "nuance": {
+   "ja": "ojos fijos＝じっと見つめる目。mirar fijo＝じっと見る。precio fijo＝定価。性数一致：fijo/fija。",
+   "es": "Que no se mueve; firme."
+  },
+  "etymology": {
+   "ja": "ラテン語 fixus（固定された、figere の過去分詞）から。イタリア語 fisso も同源。英語 fixed も同源。",
+   "es": "Que no se mueve; firme."
+  },
+  "minimal": [
+   {
+    "word": "fijo",
+    "ja": "固定した、じっとした",
+    "es": "固定した、じっとした"
+   },
+   {
+    "word": "móvil",
+    "ja": "動く",
+    "es": "動く"
+   }
+  ],
+  "synonyms": [
+   "firme",
+   "estable"
+  ],
+  "equivalents": {
+   "en": [
+    "fixed; steady"
+   ],
+   "de": [
+    "fest; starr"
+   ],
+   "fr": [
+    "fixe"
+   ],
+   "it": [
+    "fisso"
+   ],
+   "pt": [
+    "fixo"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "ojos fijos",
+    "ja": "じっとした目"
+   },
+   {
+    "es": "precio fijo",
+    "ja": "定価"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Miraban el baile con los ojos fijos.",
+    "ja": "じっとした目で舞踏会を見ていました。"
+   },
+   {
+    "es": "Tiene un trabajo fijo.",
+    "ja": "定職があります。"
+   }
+  ]
+ },
+ {
+  "id": "sapo",
+  "sid": "2026-00624",
+  "word": "sapo",
+  "ipa": "/ˈsapo/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "sapos"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "ヒキガエル"
+   ],
+   "es": [
+    "Anfibio parecido a la rana, de piel rugosa."
+   ]
+  },
+  "nuance": {
+   "ja": "rana（カエル）と対。los sapos y las ranas のように並ぶ。比喩で「意地悪な人」にも。",
+   "es": "Anfibio parecido a la rana, de piel rugosa."
+  },
+  "etymology": {
+   "ja": "起源は不詳で、イベリア半島の古い基層語とされる。イタリア語 rospo はラテン語後期 ruspus 系とされ語根が違う。西 sapo／伊 rospo の対。",
+   "es": "Anfibio parecido a la rana, de piel rugosa."
+  },
+  "minimal": [
+   {
+    "word": "sapo",
+    "ja": "ヒキガエル",
+    "es": "ヒキガエル"
+   },
+   {
+    "word": "rana",
+    "ja": "カエル",
+    "es": "カエル"
+   }
+  ],
+  "synonyms": [
+   "batracio"
+  ],
+  "equivalents": {
+   "en": [
+    "toad"
+   ],
+   "de": [
+    "Kröte"
+   ],
+   "fr": [
+    "crapaud"
+   ],
+   "it": [
+    "rospo"
+   ],
+   "pt": [
+    "sapo"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "los sapos y las ranas",
+    "ja": "ヒキガエルとカエル"
+   },
+   {
+    "es": "un sapo grande",
+    "ja": "大きなヒキガエル"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Los sapos caminaban en dos pies.",
+    "ja": "ヒキガエルたちは二本足で歩いていました。"
+   },
+   {
+    "es": "Hay un sapo en el jardín.",
+    "ja": "庭にヒキガエルがいます。"
+   }
+  ]
+ },
+ {
+  "id": "escama",
+  "sid": "2026-00625",
+  "word": "escama",
+  "ipa": "/esˈkama/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "escamas"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "鱗"
+   ],
+   "es": [
+    "Cada una de las láminas que cubren el cuerpo del pez."
+   ]
+  },
+  "nuance": {
+   "ja": "escamas de pescado＝魚の鱗。escamas de la piel＝皮膚の落屑にも。",
+   "es": "Cada una de las láminas que cubren el cuerpo del pez."
+  },
+  "etymology": {
+   "ja": "ラテン語 squama（鱗）から。イタリア語 squama と同源で、西語は語頭に e- が付く（escuela＝伊 scuola と同じ現象）。英語 scale も squama 系の借用。",
+   "es": "Cada una de las láminas que cubren el cuerpo del pez."
+  },
+  "minimal": [
+   {
+    "word": "escama",
+    "ja": "鱗",
+    "es": "鱗"
+   },
+   {
+    "word": "piel",
+    "ja": "皮膚",
+    "es": "皮膚"
+   }
+  ],
+  "synonyms": [
+   "lámina"
+  ],
+  "equivalents": {
+   "en": [
+    "scale"
+   ],
+   "de": [
+    "Schuppe"
+   ],
+   "fr": [
+    "écaille"
+   ],
+   "it": [
+    "squama"
+   ],
+   "pt": [
+    "escama"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "escamas de pescado",
+    "ja": "魚の鱗"
+   },
+   {
+    "es": "quitar las escamas",
+    "ja": "鱗を取る"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Se pegaron escamas de pescado en el cuerpo.",
+    "ja": "体に魚の鱗を貼り付けました。"
+   },
+   {
+    "es": "Este pez tiene escamas grandes.",
+    "ja": "この魚は大きな鱗を持っています。"
+   }
+  ]
+ },
+ {
+  "id": "pegarse",
+  "sid": "2026-00626",
+  "word": "pegarse",
+  "ipa": "/peˈɣaɾse/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "verb",
+   "label": {
+    "ja": "再帰動詞",
+    "es": "verbo pronominal"
+   },
+   "auxiliary": "haber",
+   "pastParticiple": "pegado",
+   "gerundPresent": "pegándose",
+   "pattern": "pegarse"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "くっつく、貼り付く"
+   ],
+   "es": [
+    "Quedarse adherido a algo."
+   ]
+  },
+  "nuance": {
+   "ja": "再帰動詞。pegarse algo＝〜を自分に貼る。pegar は他動詞「貼る／打つ」。線過去は規則的：語幹+aba（yo me pegaba）。",
+   "es": "Quedarse adherido a algo."
+  },
+  "etymology": {
+   "ja": "pegar はラテン語 picare（ピッチで塗る、pix「松脂」から）。イタリア語 attaccarsi は attaccare（くっつける）系で語根が違う。西 pegarse／伊 attaccarsi の対。",
+   "es": "Quedarse adherido a algo."
+  },
+  "minimal": [
+   {
+    "word": "pegarse",
+    "ja": "くっつく、貼り付く",
+    "es": "くっつく、貼り付く"
+   },
+   {
+    "word": "despegarse",
+    "ja": "はがれる",
+    "es": "はがれる"
+   }
+  ],
+  "synonyms": [
+   "adherirse"
+  ],
+  "equivalents": {
+   "en": [
+    "to stick (to oneself)"
+   ],
+   "de": [
+    "sich ankleben; kleben bleiben"
+   ],
+   "fr": [
+    "se coller"
+   ],
+   "it": [
+    "attaccarsi"
+   ],
+   "pt": [
+    "colar-se"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "pegarse escamas",
+    "ja": "鱗を貼り付ける"
+   },
+   {
+    "es": "pegarse a la pared",
+    "ja": "壁にくっつく"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Se habían pegado escamas en todo el cuerpo.",
+    "ja": "体中に鱗を貼り付けていました。"
+   },
+   {
+    "es": "El papel se pegó a la mesa.",
+    "ja": "紙が机にくっつきました。"
+   }
+  ],
+  "conjugations": {
+   "Indicativo": {
+    "Presente": [
+     "me pego",
+     "te pegas",
+     "se pega",
+     "nos pegamos",
+     "os pegáis",
+     "se pegan"
+    ],
+    "Pretérito indefinido": [
+     "me pegé",
+     "te pegaste",
+     "se pegó",
+     "nos pegamos",
+     "os pegasteis",
+     "se pegaron"
+    ],
+    "Futuro simple": [
+     "me pegaré",
+     "te pegarás",
+     "se pegará",
+     "nos pegaremos",
+     "os pegaréis",
+     "se pegarán"
+    ]
+   },
+   "Subjuntivo": {
+    "Presente": [
+     "me pege",
+     "te peges",
+     "se pege",
+     "nos pegemos",
+     "os pegéis",
+     "se pegen"
+    ]
+   }
+  }
+ },
+ {
+  "id": "menearse",
+  "sid": "2026-00627",
+  "word": "menearse",
+  "ipa": "/meneˈaɾse/",
+  "level": "B1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "verb",
+   "label": {
+    "ja": "再帰動詞",
+    "es": "verbo pronominal"
+   },
+   "auxiliary": "haber",
+   "pastParticiple": "meneado",
+   "gerundPresent": "meneándose",
+   "pattern": "menearse"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "体を揺らす、くねる"
+   ],
+   "es": [
+    "Mover el cuerpo de un lado a otro."
+   ]
+  },
+  "nuance": {
+   "ja": "再帰動詞。meneándose＝体を揺らしながら。線過去は規則的：語幹+aba（yo me meneaba）。",
+   "es": "Mover el cuerpo de un lado a otro."
+  },
+  "etymology": {
+   "ja": "menear はラテン語 minare（追い立てる、手で動かす）系とされる。イタリア語 dondolarsi は dondolo（揺れ）系で語根が違う。西 menearse／伊 dondolarsi の対。",
+   "es": "Mover el cuerpo de un lado a otro."
+  },
+  "minimal": [
+   {
+    "word": "menearse",
+    "ja": "体を揺らす、くねる",
+    "es": "体を揺らす、くねる"
+   },
+   {
+    "word": "quedarse quieto",
+    "ja": "じっとする",
+    "es": "じっとする"
+   }
+  ],
+  "synonyms": [
+   "balancearse",
+   "contonearse"
+  ],
+  "equivalents": {
+   "en": [
+    "to sway; to wiggle"
+   ],
+   "de": [
+    "sich wiegen; wackeln"
+   ],
+   "fr": [
+    "se dandiner"
+   ],
+   "it": [
+    "dondolarsi"
+   ],
+   "pt": [
+    "mexer-se"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "caminar meneándose",
+    "ja": "体を揺らして歩く"
+   },
+   {
+    "es": "menearse al bailar",
+    "ja": "踊りながら体をくねらす"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Caminaban meneándose como si nadaran.",
+    "ja": "泳ぐように体を揺らして歩いていました。"
+   },
+   {
+    "es": "Se menea cuando baila.",
+    "ja": "踊ると体をくねらせます。"
+   }
+  ],
+  "conjugations": {
+   "Indicativo": {
+    "Presente": [
+     "me meneo",
+     "te meneas",
+     "se menea",
+     "nos meneamos",
+     "os meneáis",
+     "se menean"
+    ],
+    "Pretérito indefinido": [
+     "me meneé",
+     "te meneaste",
+     "se meneó",
+     "nos meneamos",
+     "os meneasteis",
+     "se menearon"
+    ],
+    "Futuro simple": [
+     "me menearé",
+     "te menearás",
+     "se meneará",
+     "nos menearemos",
+     "os menearéis",
+     "se menearán"
+    ]
+   },
+   "Subjuntivo": {
+    "Presente": [
+     "me menee",
+     "te menees",
+     "se menee",
+     "nos meneemos",
+     "os meneéis",
+     "se meneen"
+    ]
+   }
+  }
+ },
+ {
+  "id": "perfumarse",
+  "sid": "2026-00628",
+  "word": "perfumarse",
+  "ipa": "/peɾfuˈmaɾse/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "verb",
+   "label": {
+    "ja": "再帰動詞",
+    "es": "verbo pronominal"
+   },
+   "auxiliary": "haber",
+   "pastParticiple": "perfumado",
+   "gerundPresent": "perfumándose",
+   "pattern": "perfumarse"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "香水をつける"
+   ],
+   "es": [
+    "Ponerse perfume."
+   ]
+  },
+  "nuance": {
+   "ja": "再帰動詞。perfumarse todo el cuerpo＝全身に香水をつける。線過去は規則的：語幹+aba（yo me perfumaba）。",
+   "es": "Ponerse perfume."
+  },
+  "etymology": {
+   "ja": "perfume はラテン語 per fumum（煙を通して）から。イタリア語 profumarsi と同源で、語中の f の有無が違う。",
+   "es": "Ponerse perfume."
+  },
+  "minimal": [
+   {
+    "word": "perfumarse",
+    "ja": "香水をつける",
+    "es": "香水をつける"
+   },
+   {
+    "word": "oler mal",
+    "ja": "臭う",
+    "es": "臭う"
+   }
+  ],
+  "synonyms": [
+   "ponerse perfume"
+  ],
+  "equivalents": {
+   "en": [
+    "to put on perfume"
+   ],
+   "de": [
+    "sich parfümieren"
+   ],
+   "fr": [
+    "se parfumer"
+   ],
+   "it": [
+    "profumarsi"
+   ],
+   "pt": [
+    "perfumar-se"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "perfumarse antes de salir",
+    "ja": "出かける前に香水をつける"
+   },
+   {
+    "es": "perfumarse todo el cuerpo",
+    "ja": "全身に香水をつける"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Las ranas se habían perfumado todo el cuerpo.",
+    "ja": "カエルたちは全身に香水をつけていました。"
+   },
+   {
+    "es": "Se perfuma cada mañana.",
+    "ja": "毎朝香水をつけます。"
+   }
+  ],
+  "conjugations": {
+   "Indicativo": {
+    "Presente": [
+     "me perfumo",
+     "te perfumas",
+     "se perfuma",
+     "nos perfumamos",
+     "os perfumáis",
+     "se perfuman"
+    ],
+    "Pretérito indefinido": [
+     "me perfumé",
+     "te perfumaste",
+     "se perfumó",
+     "nos perfumamos",
+     "os perfumasteis",
+     "se perfumaron"
+    ],
+    "Futuro simple": [
+     "me perfumaré",
+     "te perfumarás",
+     "se perfumará",
+     "nos perfumaremos",
+     "os perfumaréis",
+     "se perfumarán"
+    ]
+   },
+   "Subjuntivo": {
+    "Presente": [
+     "me perfume",
+     "te perfumes",
+     "se perfume",
+     "nos perfumemos",
+     "os perfuméis",
+     "se perfumen"
+    ]
+   }
+  }
+ },
+ {
+  "id": "ademas",
+  "sid": "2026-00629",
+  "word": "además",
+  "ipa": "/aðeˈmas/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "adverb",
+   "label": {
+    "ja": "副詞",
+    "es": "adverbio"
+   }
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "さらに、そのうえ"
+   ],
+   "es": [
+    "Además añade información a lo dicho."
+   ]
+  },
+  "nuance": {
+   "ja": "文頭で Además, ... と情報を追加する。además de〜＝〜に加えて。イタリア語 inoltre と同じ働き。",
+   "es": "Además añade información a lo dicho."
+  },
+  "etymology": {
+   "ja": "a＋de＋más（もっと）から「それ以上に」。イタリア語 inoltre は in＋oltre（向こうへ）からで作りが違う。西 además／伊 inoltre の対。",
+   "es": "Además añade información a lo dicho."
+  },
+  "minimal": [
+   {
+    "word": "además",
+    "ja": "さらに、そのうえ",
+    "es": "さらに、そのうえ"
+   },
+   {
+    "word": "sin embargo",
+    "ja": "しかし",
+    "es": "しかし"
+   }
+  ],
+  "synonyms": [
+   "también",
+   "encima"
+  ],
+  "equivalents": {
+   "en": [
+    "besides; moreover"
+   ],
+   "de": [
+    "außerdem"
+   ],
+   "fr": [
+    "en plus; de plus"
+   ],
+   "it": [
+    "inoltre"
+   ],
+   "pt": [
+    "além disso"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "además de eso",
+    "ja": "それに加えて"
+   },
+   {
+    "es": "y además...",
+    "ja": "そしてさらに…"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Además, cada una llevaba una luciérnaga.",
+    "ja": "さらに、どのカエルもホタルを持っていました。"
+   },
+   {
+    "es": "Es barato y además es bueno.",
+    "ja": "安いし、そのうえ良いです。"
+   }
+  ]
+ },
+ {
+  "id": "luciernaga",
+  "sid": "2026-00630",
+  "word": "luciérnaga",
+  "ipa": "/luˈθjeɾnaɣa/",
+  "level": "B1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "luciérnagas"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "ホタル"
+   ],
+   "es": [
+    "Insecto que brilla en la oscuridad."
+   ]
+  },
+  "nuance": {
+   "ja": "como un farolito, una luciérnaga＝小さなランタンのようなホタル。bichito de luz とも言う。",
+   "es": "Insecto que brilla en la oscuridad."
+  },
+  "etymology": {
+   "ja": "ラテン語 lucerna（ランプ）の系統で「小さな明かり」の意。イタリア語 lucciola も lux（光）系だが作りが違う。西 luciérnaga／伊 lucciola の対。",
+   "es": "Insecto que brilla en la oscuridad."
+  },
+  "minimal": [
+   {
+    "word": "luciérnaga",
+    "ja": "ホタル",
+    "es": "ホタル"
+   },
+   {
+    "word": "farol",
+    "ja": "街灯、ランタン",
+    "es": "街灯、ランタン"
+   }
+  ],
+  "synonyms": [
+   "bichito de luz"
+  ],
+  "equivalents": {
+   "en": [
+    "firefly"
+   ],
+   "de": [
+    "Glühwürmchen"
+   ],
+   "fr": [
+    "ver luisant"
+   ],
+   "it": [
+    "lucciola"
+   ],
+   "pt": [
+    "vaga-lume"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "una luciérnaga que se balancea",
+    "ja": "揺れるホタル"
+   },
+   {
+    "es": "luciérnagas en verano",
+    "ja": "夏のホタル"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Cada rana llevaba una luciérnaga.",
+    "ja": "どのカエルもホタルを持っていました。"
+   },
+   {
+    "es": "En verano se ven luciérnagas.",
+    "ja": "夏にはホタルが見られます。"
+   }
+  ]
+ },
+ {
+  "id": "balancearse",
+  "sid": "2026-00631",
+  "word": "balancearse",
+  "ipa": "/balanθeˈaɾse/",
+  "level": "B1",
+  "frequency": "common",
+  "grammar": {
+   "pos": "verb",
+   "label": {
+    "ja": "再帰動詞",
+    "es": "verbo pronominal"
+   },
+   "auxiliary": "haber",
+   "pastParticiple": "balanceado",
+   "gerundPresent": "balanceándose",
+   "pattern": "balancearse"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "揺れる、ぶらぶらする"
+   ],
+   "es": [
+    "Moverse de un lado a otro colgando."
+   ]
+  },
+  "nuance": {
+   "ja": "再帰動詞。que se balanceaba＝揺れていた。線過去は規則的：語幹+aba（yo me balanceaba）。",
+   "es": "Moverse de un lado a otro colgando."
+  },
+  "etymology": {
+   "ja": "balanza（天秤、ラテン語 bilanx「二つの皿」）から「天秤のように揺れる」。イタリア語 dondolare は揺れを表す擬態的な語で語根が違う。西 balancearse／伊 dondolare の対。",
+   "es": "Moverse de un lado a otro colgando."
+  },
+  "minimal": [
+   {
+    "word": "balancearse",
+    "ja": "揺れる、ぶらぶらする",
+    "es": "揺れる、ぶらぶらする"
+   },
+   {
+    "word": "quedarse quieto",
+    "ja": "じっとする",
+    "es": "じっとする"
+   }
+  ],
+  "synonyms": [
+   "menearse",
+   "oscilar"
+  ],
+  "equivalents": {
+   "en": [
+    "to swing; to sway"
+   ],
+   "de": [
+    "schaukeln; hin und her schwingen"
+   ],
+   "fr": [
+    "se balancer"
+   ],
+   "it": [
+    "dondolare"
+   ],
+   "pt": [
+    "balançar"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "balancearse como un farolito",
+    "ja": "小さなランタンのように揺れる"
+   },
+   {
+    "es": "balancearse en una hamaca",
+    "ja": "ハンモックで揺れる"
+   }
+  ],
+  "examples": [
+   {
+    "es": "La luciérnaga se balanceaba.",
+    "ja": "ホタルが揺れていました。"
+   },
+   {
+    "es": "El barco se balancea con las olas.",
+    "ja": "船が波で揺れます。"
+   }
+  ],
+  "conjugations": {
+   "Indicativo": {
+    "Presente": [
+     "me balanceo",
+     "te balanceas",
+     "se balancea",
+     "nos balanceamos",
+     "os balanceáis",
+     "se balancean"
+    ],
+    "Pretérito indefinido": [
+     "me balanceé",
+     "te balanceaste",
+     "se balanceó",
+     "nos balanceamos",
+     "os balanceasteis",
+     "se balancearon"
+    ],
+    "Futuro simple": [
+     "me balancearé",
+     "te balancearás",
+     "se balanceará",
+     "nos balancearemos",
+     "os balancearéis",
+     "se balancearán"
+    ]
+   },
+   "Subjuntivo": {
+    "Presente": [
+     "me balancee",
+     "te balancees",
+     "se balancee",
+     "nos balanceemos",
+     "os balanceéis",
+     "se balanceen"
+    ]
+   }
+  }
+ },
+ {
+  "id": "excepcion",
+  "sid": "2026-00632",
+  "word": "excepción",
+  "ipa": "/eθθepˈθjon/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "excepciones"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "例外"
+   ],
+   "es": [
+    "Cosa que no sigue la regla general."
+   ]
+  },
+  "nuance": {
+   "ja": "sin excepción＝例外なく。con excepción de〜＝〜を除いて。",
+   "es": "Cosa que no sigue la regla general."
+  },
+  "etymology": {
+   "ja": "ラテン語 exceptio（excipere「取り出す」から）。イタリア語 eccezione と同源で、綴りと発音が少し違う。",
+   "es": "Cosa que no sigue la regla general."
+  },
+  "minimal": [
+   {
+    "word": "excepción",
+    "ja": "例外",
+    "es": "例外"
+   },
+   {
+    "word": "regla",
+    "ja": "規則",
+    "es": "規則"
+   }
+  ],
+  "synonyms": [
+   "salvedad"
+  ],
+  "equivalents": {
+   "en": [
+    "exception"
+   ],
+   "de": [
+    "Ausnahme"
+   ],
+   "fr": [
+    "exception"
+   ],
+   "it": [
+    "eccezione"
+   ],
+   "pt": [
+    "exceção"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "sin excepción",
+    "ja": "例外なく"
+   },
+   {
+    "es": "con excepción de...",
+    "ja": "〜を除いて"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Todas, sin excepción, llevaban traje de bailarina.",
+    "ja": "全員例外なく踊り子の衣装を着ていました。"
+   },
+   {
+    "es": "No hay regla sin excepción.",
+    "ja": "例外のない規則はありません。"
+   }
+  ]
+ },
+ {
+  "id": "traje",
+  "sid": "2026-00633",
+  "word": "traje",
+  "ipa": "/ˈtɾaxe/",
+  "level": "A1",
+  "frequency": "very_common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "trajes"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "衣装、スーツ"
+   ],
+   "es": [
+    "Ropa que se lleva puesta, especialmente de fiesta o de trabajo."
+   ]
+  },
+  "nuance": {
+   "ja": "traje de bailarina＝踊り子の衣装。traje de baño＝水着。traje de chaqueta＝スーツ。",
+   "es": "Ropa que se lleva puesta, especialmente de fiesta o de trabajo."
+  },
+  "etymology": {
+   "ja": "traer（持ってくる、ラテン語 trahere「引く」）系で「身につけるもの」。イタリア語 costume は costume（習慣）系で語根が違う。西 traje／伊 costume の対。",
+   "es": "Ropa que se lleva puesta, especialmente de fiesta o de trabajo."
+  },
+  "minimal": [
+   {
+    "word": "traje",
+    "ja": "衣装、スーツ",
+    "es": "衣装、スーツ"
+   },
+   {
+    "word": "ropa",
+    "ja": "服",
+    "es": "服"
+   }
+  ],
+  "synonyms": [
+   "vestido",
+   "uniforme"
+  ],
+  "equivalents": {
+   "en": [
+    "costume; suit"
+   ],
+   "de": [
+    "Kostüm; Anzug"
+   ],
+   "fr": [
+    "costume"
+   ],
+   "it": [
+    "costume"
+   ],
+   "pt": [
+    "traje"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "traje de bailarina",
+    "ja": "踊り子の衣装"
+   },
+   {
+    "es": "traje de baño",
+    "ja": "水着"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Llevaban traje de bailarina.",
+    "ja": "踊り子の衣装を着ていました。"
+   },
+   {
+    "es": "Se puso un traje nuevo.",
+    "ja": "新しいスーツを着ました。"
+   }
+  ]
+ },
+ {
+  "id": "bailarina",
+  "sid": "2026-00634",
+  "word": "bailarina",
+  "ipa": "/bajlaˈɾina/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "bailarinas"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "踊り子、バレリーナ"
+   ],
+   "es": [
+    "Mujer que baila, especialmente ballet."
+   ]
+  },
+  "nuance": {
+   "ja": "男性形 bailarín。traje de bailarina＝踊り子の衣装。bailar（踊る）＋-ina。",
+   "es": "Mujer que baila, especialmente ballet."
+  },
+  "etymology": {
+   "ja": "bailar（後期ラテン語 ballare）＋-ina。イタリア語 ballerina と同源で、こちらは英語・日本語の「バレリーナ」の直接の由来。",
+   "es": "Mujer que baila, especialmente ballet."
+  },
+  "minimal": [
+   {
+    "word": "bailarina",
+    "ja": "踊り子、バレリーナ",
+    "es": "踊り子、バレリーナ"
+   },
+   {
+    "word": "bailarín",
+    "ja": "男性ダンサー",
+    "es": "男性ダンサー"
+   }
+  ],
+  "synonyms": [
+   "danzarina"
+  ],
+  "equivalents": {
+   "en": [
+    "ballerina; dancer"
+   ],
+   "de": [
+    "Ballerina; Tänzerin"
+   ],
+   "fr": [
+    "ballerine; danseuse"
+   ],
+   "it": [
+    "ballerina"
+   ],
+   "pt": [
+    "bailarina"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "traje de bailarina",
+    "ja": "踊り子の衣装"
+   },
+   {
+    "es": "una bailarina famosa",
+    "ja": "有名なバレリーナ"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Sueña con ser bailarina.",
+    "ja": "バレリーナになるのが夢です。"
+   },
+   {
+    "es": "Las víboras parecían bailarinas.",
+    "ja": "毒蛇たちは踊り子のようでした。"
+   }
+  ]
+ },
+ {
+  "id": "colorado",
+  "sid": "2026-00635",
+  "word": "colorado",
+  "ipa": "/koloˈɾaðo/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "adjective",
+   "label": {
+    "ja": "形容詞",
+    "es": "adjetivo"
+   },
+   "pattern": "colorado / colorada"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "赤い、赤らんだ"
+   ],
+   "es": [
+    "De color rojo."
+   ]
+  },
+  "nuance": {
+   "ja": "víboras coloradas＝赤い毒蛇。ponerse colorado＝顔が赤くなる。rojo より口語的で、南米では「赤」の普通の語。性数一致：colorado/colorada。",
+   "es": "De color rojo."
+  },
+  "etymology": {
+   "ja": "color（色）＋-ado で「色づいた」が原義。イタリア語 rosso はラテン語 russus（赤い）からで語根が違う。西 colorado／伊 rosso の対。",
+   "es": "De color rojo."
+  },
+  "minimal": [
+   {
+    "word": "colorado",
+    "ja": "赤い、赤らんだ",
+    "es": "赤い、赤らんだ"
+   },
+   {
+    "word": "rojo",
+    "ja": "赤い",
+    "es": "赤い"
+   }
+  ],
+  "synonyms": [
+   "rojo"
+  ],
+  "equivalents": {
+   "en": [
+    "red"
+   ],
+   "de": [
+    "rot"
+   ],
+   "fr": [
+    "rouge"
+   ],
+   "it": [
+    "rosso"
+   ],
+   "pt": [
+    "vermelho"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "víboras coloradas",
+    "ja": "赤い毒蛇"
+   },
+   {
+    "es": "ponerse colorado",
+    "ja": "顔が赤くなる"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Las víboras coloradas llevaban tul colorado.",
+    "ja": "赤い毒蛇たちは赤いチュールを着ていました。"
+   },
+   {
+    "es": "Se puso colorado de vergüenza.",
+    "ja": "恥ずかしくて顔が赤くなりました。"
+   }
+  ]
+ },
+ {
+  "id": "pollera",
+  "sid": "2026-00636",
+  "word": "pollera",
+  "ipa": "/poˈʝeɾa/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "polleras"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "スカート（南米）"
+   ],
+   "es": [
+    "Falda, especialmente en América del Sur."
+   ]
+  },
+  "nuance": {
+   "ja": "pollerita は指小形「小さなスカート」。スペイン本国では falda が普通で、pollera は南米の語。物語の舞台らしい語彙。",
+   "es": "Falda, especialmente en América del Sur."
+  },
+  "etymology": {
+   "ja": "pollo（鶏）の尾羽に似た形からとも、古い「鶏かご」系ともされる。イタリア語 gonna はラテン語後期 gunna（毛皮の上着）からで語根が違う。西 pollera／伊 gonna の対。",
+   "es": "Falda, especialmente en América del Sur."
+  },
+  "minimal": [
+   {
+    "word": "pollera",
+    "ja": "スカート（南米）",
+    "es": "スカート（南米）"
+   },
+   {
+    "word": "falda",
+    "ja": "スカート（スペイン）",
+    "es": "スカート（スペイン）"
+   }
+  ],
+  "synonyms": [
+   "falda"
+  ],
+  "equivalents": {
+   "en": [
+    "skirt"
+   ],
+   "de": [
+    "Rock"
+   ],
+   "fr": [
+    "jupe"
+   ],
+   "it": [
+    "gonna"
+   ],
+   "pt": [
+    "saia"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "una pollerita de tul",
+    "ja": "チュールの小さなスカート"
+   },
+   {
+    "es": "pollera larga",
+    "ja": "ロングスカート"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Llevaban una pollerita de tul verde.",
+    "ja": "緑のチュールの小さなスカートを着ていました。"
+   },
+   {
+    "es": "La pollera es de color rojo.",
+    "ja": "スカートは赤色です。"
+   }
+  ]
+ },
+ {
+  "id": "raya",
+  "sid": "2026-00637",
+  "word": "raya",
+  "ipa": "/ˈraʝa/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "rayas"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "縞、線"
+   ],
+   "es": [
+    "Línea o franja de otro color."
+   ]
+  },
+  "nuance": {
+   "ja": "con rayas＝縞模様の。a rayas とも。raya del pelo＝分け目。",
+   "es": "Línea o franja de otro color."
+  },
+  "etymology": {
+   "ja": "ラテン語 radius（光線、半径）系とされる。イタリア語 striscia は「細長い切れ端」が原義で語根が違う。西 raya／伊 striscia の対。",
+   "es": "Línea o franja de otro color."
+  },
+  "minimal": [
+   {
+    "word": "raya",
+    "ja": "縞、線",
+    "es": "縞、線"
+   },
+   {
+    "word": "línea",
+    "ja": "線",
+    "es": "線"
+   }
+  ],
+  "synonyms": [
+   "franja",
+   "lista"
+  ],
+  "equivalents": {
+   "en": [
+    "stripe; line"
+   ],
+   "de": [
+    "Streifen; Linie"
+   ],
+   "fr": [
+    "rayure; raie"
+   ],
+   "it": [
+    "striscia"
+   ],
+   "pt": [
+    "listra; risca"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "con rayas",
+    "ja": "縞模様の"
+   },
+   {
+    "es": "camisa a rayas",
+    "ja": "ストライプのシャツ"
+   }
+  ],
+  "examples": [
+   {
+    "es": "La pollerita tenía rayas grises.",
+    "ja": "小さなスカートには灰色の縞がありました。"
+   },
+   {
+    "es": "Lleva una camisa a rayas.",
+    "ja": "ストライプのシャツを着ています。"
+   }
+  ]
+ },
+ {
+  "id": "polvo",
+  "sid": "2026-00638",
+  "word": "polvo",
+  "ipa": "/ˈpolβo/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "polvos"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "粉、ほこり"
+   ],
+   "es": [
+    "Materia reducida a partículas muy pequeñas."
+   ]
+  },
+  "nuance": {
+   "ja": "polvo de ladrillo＝レンガの粉。quitar el polvo＝ほこりを払う。en polvo＝粉末の。",
+   "es": "Materia reducida a partículas muy pequeñas."
+  },
+  "etymology": {
+   "ja": "ラテン語 pulvis（粉、ほこり）から。イタリア語 polvere も同源。英語 powder はフランス語 poudre 経由で同じ pulvis 系。",
+   "es": "Materia reducida a partículas muy pequeñas."
+  },
+  "minimal": [
+   {
+    "word": "polvo",
+    "ja": "粉、ほこり",
+    "es": "粉、ほこり"
+   },
+   {
+    "word": "ceniza",
+    "ja": "灰",
+    "es": "灰"
+   }
+  ],
+  "synonyms": [
+   "harina (粉一般)"
+  ],
+  "equivalents": {
+   "en": [
+    "dust; powder"
+   ],
+   "de": [
+    "Staub; Pulver"
+   ],
+   "fr": [
+    "poussière; poudre"
+   ],
+   "it": [
+    "polvere"
+   ],
+   "pt": [
+    "pó; poeira"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "polvo de ladrillo",
+    "ja": "レンガの粉"
+   },
+   {
+    "es": "quitar el polvo",
+    "ja": "ほこりを払う"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Rayas de polvo de ladrillo y ceniza.",
+    "ja": "レンガの粉と灰の縞。"
+   },
+   {
+    "es": "Hay mucho polvo en la mesa.",
+    "ja": "机にほこりが多いです。"
+   }
+  ]
+ },
+ {
+  "id": "ladrillo",
+  "sid": "2026-00639",
+  "word": "ladrillo",
+  "ipa": "/laˈðɾiʝo/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "masculine",
+   "plural": "ladrillos"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "レンガ"
+   ],
+   "es": [
+    "Pieza de barro cocido para construir."
+   ]
+  },
+  "nuance": {
+   "ja": "polvo de ladrillo＝レンガの粉。casa de ladrillo＝レンガ造りの家。",
+   "es": "Pieza de barro cocido para construir."
+  },
+  "etymology": {
+   "ja": "ladre（石板）系の指小形とされ、さらにラテン語 later（レンガ）との関係も指摘される。イタリア語 mattone は matta（塊）系で語根が違う。西 ladrillo／伊 mattone の対。",
+   "es": "Pieza de barro cocido para construir."
+  },
+  "minimal": [
+   {
+    "word": "ladrillo",
+    "ja": "レンガ",
+    "es": "レンガ"
+   },
+   {
+    "word": "piedra",
+    "ja": "石",
+    "es": "石"
+   }
+  ],
+  "synonyms": [
+   "teja (瓦)"
+  ],
+  "equivalents": {
+   "en": [
+    "brick"
+   ],
+   "de": [
+    "Ziegelstein"
+   ],
+   "fr": [
+    "brique"
+   ],
+   "it": [
+    "mattone"
+   ],
+   "pt": [
+    "tijolo"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "casa de ladrillo",
+    "ja": "レンガ造りの家"
+   },
+   {
+    "es": "polvo de ladrillo",
+    "ja": "レンガの粉"
+   }
+  ],
+  "examples": [
+   {
+    "es": "La casa es de ladrillo rojo.",
+    "ja": "家は赤レンガ造りです。"
+   },
+   {
+    "es": "El color era de polvo de ladrillo.",
+    "ja": "色はレンガの粉のものでした。"
+   }
+  ]
+ },
+ {
+  "id": "ceniza",
+  "sid": "2026-00640",
+  "word": "ceniza",
+  "ipa": "/θeˈniθa/",
+  "level": "A2",
+  "frequency": "common",
+  "grammar": {
+   "pos": "noun",
+   "label": {
+    "ja": "名詞",
+    "es": "sustantivo"
+   },
+   "gender": "feminine",
+   "plural": "cenizas"
+  },
+  "usage": {
+   "register": [
+    "neutral"
+   ],
+   "medium": [
+    "spoken",
+    "written"
+   ],
+   "situations": [
+    "conversation",
+    "exam"
+   ]
+  },
+  "meaning": {
+   "ja": [
+    "灰"
+   ],
+   "es": [
+    "Polvo que queda después de quemar algo."
+   ]
+  },
+  "nuance": {
+   "ja": "rayas de ceniza＝灰の縞。Miércoles de Ceniza＝灰の水曜日。cenicero＝灰皿。",
+   "es": "Polvo que queda después de quemar algo."
+  },
+  "etymology": {
+   "ja": "ラテン語 cinis（灰）から。イタリア語 cenere も同源。英語 cinder（燃えがら）も同源。",
+   "es": "Polvo que queda después de quemar algo."
+  },
+  "minimal": [
+   {
+    "word": "ceniza",
+    "ja": "灰",
+    "es": "灰"
+   },
+   {
+    "word": "fuego",
+    "ja": "火",
+    "es": "火"
+   }
+  ],
+  "synonyms": [
+   "polvo"
+  ],
+  "equivalents": {
+   "en": [
+    "ash"
+   ],
+   "de": [
+    "Asche"
+   ],
+   "fr": [
+    "cendre"
+   ],
+   "it": [
+    "cenere"
+   ],
+   "pt": [
+    "cinza"
+   ]
+  },
+  "collocations": [
+   {
+    "es": "ceniza gris",
+    "ja": "灰色の灰"
+   },
+   {
+    "es": "convertirse en ceniza",
+    "ja": "灰になる"
+   }
+  ],
+  "examples": [
+   {
+    "es": "Quedó solo ceniza del fuego.",
+    "ja": "火のあとには灰だけが残りました。"
+   },
+   {
+    "es": "Las rayas eran de ceniza.",
+    "ja": "縞は灰で描かれていました。"
+   }
+  ]
+ }
+]
