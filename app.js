@@ -3,6 +3,7 @@ const PEOPLE = ["yo", "tú", "él / ella / usted", "nosotros / nosotras", "vosot
 const LEVELS = ["A1", "A2", "B1", "B2", "C1", "C2"];
 const POS_FILTERS = ["all", "verb", "noun", "adjective", "adverb", "other"];
 const GRADE_FILTERS = ["all", "unrated", "again", "hard", "good", "known"];
+const INDEX_PAGE_SIZE = 120;
 const GRADE_ORDER = { again: 0, hard: 1, good: 2, known: 3 };
 const DATA_FILES = ["./data/words.json", "./data/words2.json", "./data/words3.json", "./data/words4.json", "./data/words5.json", "./data/words6.json", "./data/words7.json", "./data/words8.json", "./data/words9.json", "./data/words10.json", "./data/words11.json", "./data/words12.json", "./data/words13.json", "./data/words14.json", "./data/words15.json", "./data/words16.json"];
 
@@ -19,7 +20,7 @@ const I18N = {
     minimal: "Minimal pair", synonyms: "類義語", equiv: "他言語の相当語",
     collocations: "コロケーション", examples: "例文", conjugation: "活用",
     rate: "このカードの理解度", known: "定着", again: "もう一度", hard: "難しい", good: "理解",
-    today: "Today", dictionary: "Dictionary", review: "Review", bookmarks: "ブックマーク", quiz: "Quiz", words: "語",
+    today: "Today", dictionary: "Dictionary", review: "Review", bookmarks: "ブックマーク", quiz: "Quiz", words: "語", showMore: "さらに表示",
     back: "単語一覧へ戻る", allLevels: "全レベル", allTypes: "全品詞",
     allGrades: "すべて", unrated: "未評価", sortAlpha: "ABC順", sortGrade: "理解度順",
     noReview: "今日の復習はありません", noReviewSub: "理解度を付けた単語が、期限の日にここへ並びます。",
@@ -37,7 +38,7 @@ const I18N = {
     minimal: "Contraste mínimo", synonyms: "Sinónimos", equiv: "Equivalentes",
     collocations: "Colocaciones", examples: "Ejemplos", conjugation: "Conjugación",
     rate: "¿Cuánto conoces esta palabra?", known: "Aprendida", again: "Repetir", hard: "Difícil", good: "Entendida",
-    today: "Hoy", dictionary: "Diccionario", review: "Repaso", bookmarks: "Favoritos", quiz: "Quiz", words: "palabras",
+    today: "Hoy", dictionary: "Diccionario", review: "Repaso", bookmarks: "Favoritos", quiz: "Quiz", words: "palabras", showMore: "Mostrar más",
     back: "Volver a la lista", allLevels: "Todos los niveles", allTypes: "Todas las categorías",
     allGrades: "Todas", unrated: "Sin valorar", sortAlpha: "Orden alfabético", sortGrade: "Por nivel de dominio",
     noReview: "No hay repasos para hoy", noReviewSub: "Las palabras valoradas aparecerán aquí cuando llegue su fecha.",
@@ -48,7 +49,7 @@ const I18N = {
 const state = {
   words: [], mode: "today",
   lang: localStorage.getItem("esn_lang") || "ja",
-  query: "", level: "all", pos: "all", grade: "all", sort: "alpha",
+  query: "", level: "all", pos: "all", grade: "all", sort: "alpha", indexLimit: INDEX_PAGE_SIZE,
   todayOverride: null, currentWordId: null,
   bookmarks: new Set(JSON.parse(localStorage.getItem("esn_bookmarks") || "[]")),
   progress: JSON.parse(localStorage.getItem("esn_progress") || "{}")
@@ -203,11 +204,13 @@ function cardHtml(w) {
 function indexHtml(ws) {
   const text = I18N[state.lang];
   if (!ws.length) return $("#emptyTemplate").innerHTML;
-  return `<div class="word-index" role="list">${ws.map((w) => `
+  const shown = ws.slice(0, state.indexLimit);
+  const more = ws.length > shown.length
+    ? `<div class="show-more-row"><button class="show-more" data-show-more type="button">${esc(text.showMore)} (${shown.length} / ${ws.length})</button></div>` : "";
+  return `<div class="word-index" role="list">${shown.map((w) => `
     <a class="word-link" href="#word=${encodeURIComponent(w.id)}" role="listitem">
-      <span class="index-word">${esc(w.word)}</span><span class="index-ipa">${esc(w.ipa)}</span>
-      <span class="index-meta">${gradeOf(w) ? `<span class="grade-badge grade-${gradeOf(w)}">${esc(text[gradeOf(w)])}</span>` : ""}<span class="mini-badge">${esc(w.level)}</span><span>${esc(text.typeLabels[normalizePos(w)])}</span></span>
-      <span class="index-arrow" aria-hidden="true">›</span></a>`).join("")}</div>`;
+      <span class="index-word">${esc(w.word)}</span>
+      <span class="index-meta">${gradeOf(w) ? `<span class="grade-badge grade-${gradeOf(w)}">${esc(text[gradeOf(w)])}</span>` : ""}<span class="mini-badge">${esc(w.level)}</span></span></a>`).join("")}</div>${more}`;
 }
 
 function renderFilters() {
@@ -329,15 +332,16 @@ document.addEventListener("click", (event) => {
     save(); render(); return;
   }
   const tab = event.target.closest(".tab");
-  if (tab) { clearRoute(); state.mode = tab.dataset.mode; state.query = ""; $("#searchInput").value = ""; render(); return; }
+  if (tab) { clearRoute(); state.mode = tab.dataset.mode; state.query = ""; $("#searchInput").value = ""; state.indexLimit = INDEX_PAGE_SIZE; render(); return; }
   const lvl = event.target.closest("[data-level]");
-  if (lvl) { state.level = lvl.dataset.level; render(); return; }
+  if (lvl) { state.level = lvl.dataset.level; state.indexLimit = INDEX_PAGE_SIZE; render(); return; }
   const pos = event.target.closest("[data-pos]");
-  if (pos) { state.pos = pos.dataset.pos; render(); return; }
+  if (pos) { state.pos = pos.dataset.pos; state.indexLimit = INDEX_PAGE_SIZE; render(); return; }
   const gradeFilter = event.target.closest("[data-grade-filter]");
-  if (gradeFilter) { state.grade = gradeFilter.dataset.gradeFilter; render(); return; }
+  if (gradeFilter) { state.grade = gradeFilter.dataset.gradeFilter; state.indexLimit = INDEX_PAGE_SIZE; render(); return; }
   const sort = event.target.closest("[data-sort]");
-  if (sort) { state.sort = sort.dataset.sort; render(); return; }
+  if (sort) { state.sort = sort.dataset.sort; state.indexLimit = INDEX_PAGE_SIZE; render(); return; }
+  if (event.target.closest("[data-show-more]")) { state.indexLimit += INDEX_PAGE_SIZE; render(); return; }
   if (event.target.closest("#backToIndex")) { clearRoute(); render(); }
 });
 
@@ -347,7 +351,7 @@ $("#shuffleBtn").addEventListener("click", () => {
   state.todayOverride = seededShuffle(state.words, Date.now() >>> 0).slice(0, 5).map((w) => w.id);
   render();
 });
-$("#searchInput").addEventListener("input", (e) => { clearRoute(); state.query = e.target.value.trim(); render(); });
+$("#searchInput").addEventListener("input", (e) => { clearRoute(); state.query = e.target.value.trim(); state.indexLimit = INDEX_PAGE_SIZE; render(); });
 window.addEventListener("hashchange", () => { state.currentWordId = routedId(); render(); });
 
 Promise.all(DATA_FILES.map((path) =>

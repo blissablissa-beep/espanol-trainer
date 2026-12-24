@@ -92,3 +92,66 @@ details{margin-top:10px}summary{cursor:pointer;font-weight:600}
 .quiz-feedback.ng .quiz-verdict{color:var(--accent)}
 .quiz-missed{display:grid;gap:8px;margin:0;padding-left:20px;line-height:1.6}
 .quiz-history ul{margin:6px 0 0;padding-left:20px;color:var(--muted);line-height:1.7}
+
+/* Azulejo theme (2026-12-24): Spanish tile geometry, deep teal + terracotta.
+   Light = warm whitewashed wall, dark = night palace in deep teal.
+   Pattern stays on background/edges; text surfaces stay near-plain. */
+:root{
+  --bg:#faf6ec;--card:#fffdf6;--ink:#22312c;--muted:#6d6a5c;--line:#ddd0b4;
+  --accent:#0f5e5c;--gold:#d9a400;--chip:#f0e7d2;--terra:#b85c38;--red:#aa151b;
+  --tile-line:rgba(15,94,92,.16);--tile-dot:rgba(184,92,56,.28);
+}
+html.dark{
+  --bg:#0d2b2a;--card:#123936;--ink:#f2ead6;--muted:#b9c4b4;--line:#2a5a54;
+  --accent:#e0b34c;--gold:#e0b34c;--chip:#1a4742;--terra:#d98a5f;--red:#e05252;
+  --tile-line:rgba(224,179,76,.14);--tile-dot:rgba(217,138,95,.30);
+}
+body{
+  background-color:var(--bg);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%230f5e5c' stroke-opacity='.13'%3E%3Cpath d='M28 4 L52 28 L28 52 L4 28 Z'/%3E%3Cpath d='M28 16 L40 28 L28 40 L16 28 Z'/%3E%3C/g%3E%3Ccircle cx='28' cy='28' r='2.6' fill='%23b85c38' fill-opacity='.22'/%3E%3Ccircle cx='0' cy='0' r='2.2' fill='%230f5e5c' fill-opacity='.13'/%3E%3Ccircle cx='56' cy='0' r='2.2' fill='%230f5e5c' fill-opacity='.13'/%3E%3Ccircle cx='0' cy='56' r='2.2' fill='%230f5e5c' fill-opacity='.13'/%3E%3Ccircle cx='56' cy='56' r='2.2' fill='%230f5e5c' fill-opacity='.13'/%3E%3C/svg%3E");
+}
+html.dark body{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' viewBox='0 0 56 56'%3E%3Cg fill='none' stroke='%23e0b34c' stroke-opacity='.11'%3E%3Cpath d='M28 4 L52 28 L28 52 L4 28 Z'/%3E%3Cpath d='M28 16 L40 28 L28 40 L16 28 Z'/%3E%3C/g%3E%3Ccircle cx='28' cy='28' r='2.6' fill='%23d98a5f' fill-opacity='.26'/%3E%3Ccircle cx='0' cy='0' r='2.2' fill='%23e0b34c' fill-opacity='.11'/%3E%3Ccircle cx='56' cy='0' r='2.2' fill='%23e0b34c' fill-opacity='.11'/%3E%3Ccircle cx='0' cy='56' r='2.2' fill='%23e0b34c' fill-opacity='.11'/%3E%3Ccircle cx='56' cy='56' r='2.2' fill='%23e0b34c' fill-opacity='.11'/%3E%3C/svg%3E");
+}
+.topbar{
+  background-color:var(--bg);
+  border-bottom:6px solid transparent;
+  border-image:repeating-linear-gradient(90deg,var(--accent) 0 16px,var(--gold) 16px 20px,var(--terra) 20px 36px,var(--red) 36px 40px) 1;
+}
+.brand,.intro h1,.word,.index-word,.apx h2{font-family:Georgia,"Hiragino Mincho ProN","Yu Mincho",serif}
+.brand b{color:var(--accent)}
+.eyebrow{color:var(--terra)}
+.intro h1 em{color:var(--terra)}
+.intro{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 24px;
+  box-shadow:inset 0 0 0 4px var(--card),inset 0 0 0 5px var(--tile-line);
+}
+.tab.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+html.dark .tab.active{background:var(--gold);color:#22312c;border-color:var(--gold)}
+.filter-chip.active{background:var(--gold);color:#22312c;border-color:var(--gold)}
+.card{
+  background:linear-gradient(90deg,var(--accent) 0 25%,var(--gold) 25% 30%,var(--terra) 30% 55%,var(--red) 55% 60%,var(--accent) 60% 100%) top/100% 5px no-repeat,var(--card);
+  border-color:var(--line);
+}
+.badge.level,.mini-badge{background:var(--terra);color:#fff}
+.label{color:var(--terra)}
+.back-link{color:var(--accent)}
+.toc a:hover{color:var(--terra)}
+.apx h2{color:var(--accent)}
+.quiz-scope.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+html.dark .quiz-scope.primary{background:var(--gold);color:#22312c;border-color:var(--gold)}
+.quiz-prompt-label{color:var(--terra)}
+.quiz-choice:hover:not(:disabled){border-color:var(--terra)}
+.quiz-feedback.ng .quiz-verdict{color:var(--red)}
+.speech-status{color:var(--terra)}
+
+/* Compact word index: headword-centred two-column grid + show-more paging */
+.word-index{grid-template-columns:1fr 1fr;gap:8px}
+.word-link{padding:10px 12px;border-radius:10px;align-items:center;gap:8px;min-width:0}
+.index-word{font-size:17px;overflow-wrap:anywhere}
+.index-meta{margin-left:auto;flex-wrap:nowrap;gap:5px}
+.index-meta .grade-badge{font-size:11px;padding:1px 7px}
+.mini-badge{font-size:11px;padding:1px 7px}
+.show-more-row{display:flex;justify-content:center;margin-top:14px}
+.show-more{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:10px 22px;cursor:pointer;font:inherit}
+.show-more:hover{border-color:var(--terra)}
