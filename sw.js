@@ -1,11 +1,15 @@
 "use strict";
-const CACHE = "espanol-trainer-v18";
+const CACHE = "espanol-trainer-v19";
 const ASSETS = [
   "./",
   "./index.html",
   "./appendix.html",
-  "./styles.css?v=2",
-  "./app.js?v=2",
+  "./styles.css?v=3",
+  "./app.js?v=3",
+  "./quiz.js?v=1",
+  "./icons/icon-192.svg",
+  "./icons/icon-512.svg",
+  "./icons/apple-touch-icon.svg",
   "./manifest.webmanifest",
   "./icon.svg",
   "./data/words.json?v=1",

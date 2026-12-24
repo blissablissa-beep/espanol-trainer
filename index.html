@@ -6,8 +6,9 @@
 <meta name="theme-color" content="#aa151b">
 <title>Español Trainer</title>
 <link rel="manifest" href="./manifest.webmanifest">
-<link rel="icon" href="./icon.svg">
-<link rel="stylesheet" href="./styles.css?v=2">
+<link rel="icon" type="image/svg+xml" sizes="192x192" href="./icons/icon-192.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.svg">
+<link rel="stylesheet" href="./styles.css?v=3">
 </head>
 <body>
 <header class="topbar">
@@ -33,6 +34,7 @@
       <button class="tab" data-mode="dictionary" type="button"><b class="tab-label" id="dictionaryLabel">Dictionary</b><span class="tab-count" id="dictionaryCount">0</span></button>
       <button class="tab" data-mode="review" type="button"><b class="tab-label" id="reviewLabel">Review</b><span class="tab-count" id="reviewCount">0</span></button>
       <button class="tab" data-mode="bookmarks" type="button">★<b class="tab-label" id="bookmarkLabel">ブックマーク</b><span class="tab-count" id="bookmarkCount">0</span></button>
+      <button class="tab" data-mode="quiz" type="button"><b class="tab-label" id="quizLabel">Quiz</b><span class="tab-count" id="quizCount">10</span></button>
     </nav>
     <div class="tools">
       <label class="search"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="単語・意味・例文を検索" autocomplete="off"></label>
@@ -51,6 +53,7 @@
 <template id="emptyTemplate">
   <div class="empty"><div>◇</div><h2>該当する単語がありません</h2><p>検索条件またはフィルターを変更してください。</p></div>
 </template>
-<script src="./app.js?v=2" defer></script>
+<script src="./app.js?v=3" defer></script>
+<script src="./quiz.js?v=1" defer></script>
 </body>
 </html>

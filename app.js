@@ -19,7 +19,7 @@ const I18N = {
     minimal: "Minimal pair", synonyms: "類義語", equiv: "他言語の相当語",
     collocations: "コロケーション", examples: "例文", conjugation: "活用",
     rate: "このカードの理解度", known: "定着", again: "もう一度", hard: "難しい", good: "理解",
-    today: "Today", dictionary: "Dictionary", review: "Review", bookmarks: "ブックマーク", words: "語",
+    today: "Today", dictionary: "Dictionary", review: "Review", bookmarks: "ブックマーク", quiz: "Quiz", words: "語",
     back: "単語一覧へ戻る", allLevels: "全レベル", allTypes: "全品詞",
     allGrades: "すべて", unrated: "未評価", sortAlpha: "ABC順", sortGrade: "理解度順",
     noReview: "今日の復習はありません", noReviewSub: "理解度を付けた単語が、期限の日にここへ並びます。",
@@ -37,7 +37,7 @@ const I18N = {
     minimal: "Contraste mínimo", synonyms: "Sinónimos", equiv: "Equivalentes",
     collocations: "Colocaciones", examples: "Ejemplos", conjugation: "Conjugación",
     rate: "¿Cuánto conoces esta palabra?", known: "Aprendida", again: "Repetir", hard: "Difícil", good: "Entendida",
-    today: "Hoy", dictionary: "Diccionario", review: "Repaso", bookmarks: "Favoritos", words: "palabras",
+    today: "Hoy", dictionary: "Diccionario", review: "Repaso", bookmarks: "Favoritos", quiz: "Quiz", words: "palabras",
     back: "Volver a la lista", allLevels: "Todos los niveles", allTypes: "Todas las categorías",
     allGrades: "Todas", unrated: "Sin valorar", sortAlpha: "Orden alfabético", sortGrade: "Por nivel de dominio",
     noReview: "No hay repasos para hoy", noReviewSub: "Las palabras valoradas aparecerán aquí cuando llegue su fecha.",
@@ -240,6 +240,8 @@ function render() {
   $("#dictionaryLabel").textContent = text.dictionary;
   $("#reviewLabel").textContent = text.review;
   $("#bookmarkLabel").textContent = text.bookmarks;
+  $("#quizLabel").textContent = text.quiz;
+  $("#quizCount").textContent = Math.min(10, state.words.length);
   $("#todayCount").textContent = Math.min(5, state.words.length);
   $("#dictionaryCount").textContent = state.words.length;
   $("#reviewCount").textContent = reviewWords().length;
@@ -250,6 +252,11 @@ function render() {
   if (detail) {
     $("#filterPanel").hidden = true; $("#shuffleBtn").hidden = true; $("#status").textContent = "";
     $("#cards").innerHTML = `<button class="back-link" id="backToIndex" type="button">← ${text.back}</button>${cardHtml(detail)}`;
+    return;
+  }
+  if (state.mode === "quiz" && !state.query) {
+    $("#filterPanel").hidden = true; $("#shuffleBtn").hidden = true; $("#status").textContent = "";
+    if (window.renderQuiz) window.renderQuiz();
     return;
   }
   const showIndex = state.mode !== "today" || Boolean(state.query);
